@@ -1,0 +1,8 @@
+{
+  "attempts": 1,
+  "failures": [],
+  "source_sha256": "b089a7256e6984d4d3823812f15aa581aa247c67d2f4ffed6fc139c801b9bf7c",
+  "adopted_after_copy_failure": true,
+  "capture_report_sha256": "992442fa8c12c722854acaa9e80569cf1b735b0cac76cd468ccadd0fbbe8fc6e",
+  "release_authorized": false
+}

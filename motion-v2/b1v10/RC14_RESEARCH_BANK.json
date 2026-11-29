@@ -1,0 +1,146 @@
+[
+  {
+    "id": "zip_mismatch",
+    "format": "short",
+    "title": "Python zip can silently drop items",
+    "aliases": [
+      "zip strict",
+      "zip truncation",
+      "zip silently",
+      "zip shortest"
+    ],
+    "source_url": "https://docs.python.org/3.11/library/functions.html#zip",
+    "score": [
+      5,
+      5,
+      5
+    ],
+    "input": [
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        "A",
+        "B"
+      ]
+    ],
+    "op": "zip_mismatch",
+    "head": [
+      "One item disappeared",
+      "The original lists",
+      "Default zip",
+      "Strict mode",
+      "Fix the lengths",
+      "Check your inputs"
+    ],
+    "spoken": [
+      "Where did the final item go?",
+      "The lists have different lengths.",
+      "By default, zip stops at the shorter list.",
+      "Strict mode detects the mismatch.",
+      "Match the lengths before pairing items.",
+      "Check your inputs when every item matters."
+    ],
+    "notes": [
+      "Default zip stops at the shorter input.",
+      "Three values and two labels.",
+      "The third value has no partner.",
+      "Consuming strict zip raises ValueError.",
+      "Equal lengths give three pairs.",
+      "Use strict mode when equal lengths are expected."
+    ]
+  },
+  {
+    "id": "sum_empty",
+    "format": "long",
+    "title": "SQL SUM returns NULL instead of zero",
+    "aliases": [
+      "sum null",
+      "sql sum",
+      "sqlite total",
+      "empty sum"
+    ],
+    "source_url": "https://www.sqlite.org/lang_aggfunc.html",
+    "score": [
+      5,
+      5,
+      5
+    ],
+    "input": [
+      10,
+      20
+    ],
+    "op": "sum_empty",
+    "head": [
+      "Where is the total?",
+      "The source rows",
+      "An empty filter",
+      "Handle an empty result",
+      "Compare the outcomes",
+      "Know what zero means"
+    ],
+    "spoken": [
+      "Why does this report return a missing total?",
+      "Our local table contains two numbers. A normal sum combines these values. But a report might also filter the data and end up with no matching records. That is the case we will examine.",
+      "When the filter matches no rows, SQL sum returns a missing value. That is different from the number zero. It can signal that the report did not find any values to add. Look at the recorded query result.",
+      "If the report should display a numeric zero for an empty result, use coalesce around the sum. In SQLite, the total function is another option that returns a floating point zero when there are no nonmissing inputs.",
+      "Compare the actual values. The ordinary sum returns a missing value. The coalesce expression returns zero. The SQLite total function returns a floating point zero. The original data has not changed.",
+      "Choose the result that matches your report. If a missing value is important evidence that no data arrived, keep it visible. Only substitute zero when that is the intended meaning."
+    ],
+    "notes": [
+      "SUM can return NULL.",
+      "The original table contains two numbers.",
+      "No matching rows is not a numeric zero.",
+      "COALESCE supplies a default; TOTAL is SQLite-specific.",
+      "Compare NULL, 0, and 0.0.",
+      "Do not hide missing data unintentionally."
+    ]
+  },
+  {
+    "id": "dict_none",
+    "format": "short",
+    "title": "Python dict.get cannot distinguish missing from None",
+    "aliases": [
+      "dict get",
+      "missing key",
+      "dict none",
+      "dictionary get"
+    ],
+    "source_url": "https://docs.python.org/3.11/library/stdtypes.html#dict.get",
+    "score": [
+      5,
+      4,
+      5
+    ],
+    "input": {
+      "present": null
+    },
+    "op": "dict_none",
+    "head": [
+      "Same result, different state",
+      "One stored key",
+      "Default lookup",
+      "Check membership",
+      "Two different answers",
+      "Choose the right check"
+    ],
+    "spoken": [
+      "These lookups give the same result.",
+      "Only one key exists in the dictionary.",
+      "The default lookup hides the difference.",
+      "Use membership to check whether a key exists.",
+      "Now the two cases are different.",
+      "Choose membership when existence matters."
+    ],
+    "notes": [
+      "Both default lookups return None.",
+      "Only present is stored.",
+      "A missing key and stored None look alike.",
+      "Use the in operator.",
+      "True versus False.",
+      "Existence is not the same as value."
+    ]
+  }
+]

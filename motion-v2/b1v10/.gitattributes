@@ -271,3 +271,13 @@ RC13_PARTITION_SHORT_QA.json -text
 RC13_PARTITION_CREATIVE_BRIEF.json -text
 RC13_PARTITION_CAPTURE_RECEIPT.json -text
 RC13_PARTITION_EDITORIAL_QA.json -text
+capture_retry_rc14.py -text
+release_handoff_rc14.py -text
+test_ops_rc14.py -text
+RC14_HANDOFF_QA.json -text
+RC14_LEARNING_QA.json -text
+RC14_RESEARCH_BANK.json -text
+replenish_rc14.py -text
+RC14_REPLENISHMENT_QA.json -text
+RC14_RETRY_SMOKE_QA.json -text
+RC14_RETRY_SMOKE_CAPTURE_QA.json -text

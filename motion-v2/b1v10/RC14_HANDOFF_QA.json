@@ -1,0 +1,61 @@
+{
+  "schema": "FLOWMINUTE_RC14_REVIEW_HANDOFF_V1",
+  "channel_id": "UCCcL9Q_jqVq6LJmnYUSAFZA",
+  "source_batch_sha256": "ac026134da4f39b558d31cdf59a35a803d9be7e79ec059933e9304d6872b09b5",
+  "source_sha256": "2beab7a3e0e923f019436e5b8c09c203edd57b12e262b60db9dd670c007fe130",
+  "items": [
+    {
+      "episode_id": "fm_20261201_counter_difference_short",
+      "topic": "counter_difference",
+      "format": "short",
+      "title": "Where did the negative count go? #Shorts",
+      "proposed_publish_at_utc": "2026-12-01T05:30:00Z",
+      "files": {
+        "video.mp4": "8427a4ff9dff4eb3a9d092d97a6e5f89129b3d4ce6a18544c80043cd711c2f47",
+        "captions.srt": "3ae52c2d95dd76f588b9fc71fa85aced5a42fe2ff28db103312f3087435af7aa",
+        "thumbnail.jpg": "95c45f65c5439f591711c10bdf7feaf500b9155720aa09a14a28b4fa09097f5c",
+        "episode.json": "6053ab63c990f4e2832efb5a1e542e38518b20d5affb722cde2e31f83e62e8b2"
+      },
+      "caption_cues": 9,
+      "approval_template_sha256": "d8dde9dd5fea9ebe4656a62c564f3fba60756c4d6c3574068d88c21ac8fac3d0",
+      "release_authorized": false
+    },
+    {
+      "episode_id": "fm_20261201_union_duplicates_long",
+      "topic": "union_duplicates",
+      "format": "long",
+      "title": "SQL UNION vs UNION ALL: The Missing Row",
+      "proposed_publish_at_utc": "2026-12-01T10:30:00Z",
+      "files": {
+        "video.mp4": "b785cc5b06b2abef1bebbf95aa8b5f6756167014e2bebcb3c61e4e965dd91e67",
+        "captions.srt": "f2a3f6e1930a3ee2a11ced687ecfabc9b81a2f9ea72b904074bc105e74a65129",
+        "thumbnail.jpg": "e2d6a3993cb70b17f5e74c4f4be9563ca2899f6dfad92d1cd7405423ec320660",
+        "episode.json": "0dcd04f8ca50f2b41ba8db207e2c5c1d54eaefe5054aa85bac5da339ba539159"
+      },
+      "caption_cues": 57,
+      "approval_template_sha256": "306e63bd7fabf493888d7dd0b0d73363b42262a134fbea618c02b7b87b2888ef",
+      "release_authorized": false
+    },
+    {
+      "episode_id": "fm_20261201_partition_text_short",
+      "topic": "partition_text",
+      "format": "short",
+      "title": "Python split vs partition: Keep the Rest #Shorts",
+      "proposed_publish_at_utc": "2026-12-01T15:00:00Z",
+      "files": {
+        "video.mp4": "e77ce126b3255ffe8469fe72a045667db2545623241bfce7302a184a21b12b3f",
+        "captions.srt": "fa42ff9bd53438c5e91ad180633fd7816abfe0931d8dd5f8f7e86e054211d559",
+        "thumbnail.jpg": "1a02fa76b1fcf9e623bea6d266b7836bace6adf3fbc1e607d5d2a3cbfef62184",
+        "episode.json": "5157de32197c487dc33d293417c5593b3f24a502989962a2b5fe739c1b5597ae"
+      },
+      "caption_cues": 11,
+      "approval_template_sha256": "84a0eb31c4dba38395e853d02f6d07d94aceb4af7c1c272490a9e6dba97814fb",
+      "release_authorized": false
+    }
+  ],
+  "release_ready_count": 0,
+  "owner_inventory_complete": false,
+  "protected_main_artifact_available": false,
+  "youtube_uploads": 0,
+  "youtube_schedules": 0
+}

@@ -1,0 +1,165 @@
+{
+  "version": "1.0.0-rc14",
+  "day": "2026-12-02",
+  "history_rows": 191,
+  "historical_duplicates": 0,
+  "source_sha256": "0f02970755948be5780fbd26807cda03cd48782a292b323dd2739e360cf84b82",
+  "bank_sha256": "7a2887e6ee7b1348d1ad994516feaa6f2e1e8eae626f693028802b605e51ea1f",
+  "selected": [
+    {
+      "topic": "zip_mismatch",
+      "title": "Python zip can silently drop items",
+      "format": "short",
+      "slot": "short_am",
+      "source_url": "https://docs.python.org/3.11/library/functions.html#zip",
+      "topic_sha256": "de06fea8d176b483192499d7f37c3f78c7f0d2e09e2cfdd1bfdc03d1abacb932",
+      "spec_sha256": "f3b40063e8e34b783ddf43d516182613b26c766b405eb88189411a6a17fbc55a",
+      "experiment_sha256": "ba52fba8a15d42469b34a62aef22467c9fdccab23268ef15056469fe40571e1f",
+      "experiment": [
+        {
+          "command": "list(zip(a,b))",
+          "result": [
+            [
+              1,
+              "A"
+            ],
+            [
+              2,
+              "B"
+            ]
+          ]
+        },
+        {
+          "command": "a,b",
+          "result": [
+            [
+              1,
+              2,
+              3
+            ],
+            [
+              "A",
+              "B"
+            ]
+          ]
+        },
+        {
+          "command": "len(list(zip(a,b)))",
+          "result": 2
+        },
+        {
+          "command": "list(zip(a,b,strict=True))",
+          "result": "ValueError"
+        },
+        {
+          "command": "list(zip(a,b+['C'],strict=True))",
+          "result": [
+            [
+              1,
+              "A"
+            ],
+            [
+              2,
+              "B"
+            ],
+            [
+              3,
+              "C"
+            ]
+          ]
+        },
+        {
+          "command": "len(a)==len(b)",
+          "result": false
+        }
+      ]
+    },
+    {
+      "topic": "sum_empty",
+      "title": "SQL SUM returns NULL instead of zero",
+      "format": "long",
+      "slot": "long",
+      "source_url": "https://www.sqlite.org/lang_aggfunc.html",
+      "topic_sha256": "8d5481c821dd3b49e9bcd686c642b6e01c49f2c50de480bc07ea6499a70eb9a5",
+      "spec_sha256": "8cc84d12d613f014e2c5a4224995f6a167713972cc7a21066e02db63fee9e273",
+      "experiment_sha256": "c72ff3eb37da16d95be9c0e5c9b457ad25142025049f0bdebe7e4cd2c199d290",
+      "experiment": [
+        {
+          "command": "SELECT sum(v) FROM t WHERE v<0",
+          "result": null
+        },
+        {
+          "command": "SELECT sum(v) FROM t",
+          "result": 30
+        },
+        {
+          "command": "SELECT count(*) FROM t WHERE v<0",
+          "result": 0
+        },
+        {
+          "command": "SELECT coalesce(sum(v),0) FROM t WHERE v<0",
+          "result": 0
+        },
+        {
+          "command": "SUM / COALESCE / TOTAL",
+          "result": [
+            null,
+            0,
+            0.0
+          ]
+        },
+        {
+          "command": "empty SUM is NULL",
+          "result": true
+        }
+      ]
+    },
+    {
+      "topic": "dict_none",
+      "title": "Python dict.get cannot distinguish missing from None",
+      "format": "short",
+      "slot": "short_pm",
+      "source_url": "https://docs.python.org/3.11/library/stdtypes.html#dict.get",
+      "topic_sha256": "a1915c5a066e1b3a47f56856ff3176d9866cad72d83b516ba8f11ea1a3da5d62",
+      "spec_sha256": "3a333dbd574d82386e08ba6650fd61da9aa34e80f8cb48c39d18e840583194fe",
+      "experiment_sha256": "3cc59f10d412bbb8824c6c6be9c17835940b00b6ade21aad0466a2d70097875f",
+      "experiment": [
+        {
+          "command": "d.get('present'), d.get('missing')",
+          "result": [
+            null,
+            null
+          ]
+        },
+        {
+          "command": "list(d)",
+          "result": [
+            "present"
+          ]
+        },
+        {
+          "command": "d.get('present') == d.get('missing')",
+          "result": true
+        },
+        {
+          "command": "'present' in d",
+          "result": true
+        },
+        {
+          "command": "membership comparison",
+          "result": [
+            true,
+            false
+          ]
+        },
+        {
+          "command": "d.get('present', 'default')",
+          "result": null
+        }
+      ]
+    }
+  ],
+  "live_inventory_complete": false,
+  "capture_and_render_adapter_integrated": false,
+  "release_authorized": false
+}

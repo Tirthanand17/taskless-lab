@@ -266,6 +266,15 @@ def main():
             raise SystemExit("OAuth belongs to wrong/unverifiable YouTube channel; no upload") from None
 
     if schedule:
+        # RC14 exact reviewed candidates require a complete current owner inventory
+        # immediately before creating either upload fence.
+        from autopilot.branch1_ops_inventory_rc14 import require_clear
+        try:
+            require_clear(youtube,meta,schedule,datetime.datetime.now(datetime.timezone.utc))
+        except (ValueError,TypeError,KeyError,AttributeError):
+            raise SystemExit("Current owner inventory incomplete, duplicate or occupied slot; upload blocked") from None
+
+    if schedule:
         # Both barriers are created BEFORE any remote videos.insert:
         # a local O_EXCL crash marker plus persistent GitHub tag refs.
         reserve_local_pending_before_insert(pending_path,{

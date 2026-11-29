@@ -140,3 +140,7 @@ Recovered long-duration Windows recording using DPI-aware dedicated bitmap and d
 ## RC13 phase 4
 
 Complete December 1 review batch using integrated direct-render runner and explicit recovery; both new Shorts and existing UNION verified; identical restart. RC13_DEC01_BATCH_QA.json. Unattended reliability, live inventory and approval remain open.
+
+## RC14 operational handoff
+
+Exact December 1 review packages, protected owner inventory guard, bounded capture retry with real recovery test, age-matched feedback and December 2 researched candidate replenishment implemented. Live inventory, signed release, main artifact transport, fresh-date capture/render integration and unattended backend remain open. No uploads or schedules.
