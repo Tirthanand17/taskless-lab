@@ -1,0 +1,17 @@
+{
+  "schema": "FLOWMINUTE_RC19_COVER_REVISION_V1",
+  "source_sha256": "01c6171199e5c9ab2b6f2c30d4bfde8a7eda2789ab117591b0693309617651db",
+  "prior_handoff_sha256": "261363944cb2fa0afeaac603833f236cf09a03c886024d68dbb0ad1df890b21d",
+  "episode_id": "fm_20261203_all_empty_short",
+  "old_thumbnail_sha256": "a65eeca383ad9ab213d52d919feb66801e888bdd935aa7071cc4604bc4a3831c",
+  "files": {
+    "video.mp4": "31b800c53dc510b1098baf4edfc40a40959d082fecfa5a30af7194bc1a6f180c",
+    "captions.srt": "18a9f223d2f905a3666e0c1a15b33072d03f7bd20395ade552bedbb5ca09ef53",
+    "episode.json": "a3520c37ad681528c0cb1232509ff4d0899d5de6e66598045d27535667424d57",
+    "thumbnail.jpg": "20599a11768a9fda18a0f5a2ca39ee002c6376565234a5e4705899a5a3079490"
+  },
+  "approval_template_sha256": "032e82fc5680c36bad55f25bcabe0252e1a93ea0b4a72636d7cba02da27ff62c",
+  "release_authorized": false,
+  "youtube_uploads": 0,
+  "youtube_schedules": 0
+}
