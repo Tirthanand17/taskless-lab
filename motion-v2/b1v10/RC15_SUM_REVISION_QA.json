@@ -1,0 +1,13 @@
+{
+  "day": "2026-12-02",
+  "topic": "sum_empty",
+  "selection_sha256": "0032b877448d875c1b2ee4312950971d5101ab3dc36ae6fee38f62bd36a2030a",
+  "source_sha256": "4a634b8901021aea7a9029e8a336ca29a42ce482aed8d4ce4237fe9da835c577",
+  "rejected_narration_sha256": "287ed7cab84bfdb4fdddfa274c272443009880221ad9183527b91ee5bdd11033",
+  "topic_sha256": "95e77077ed8679622d22367549bf8e707b7cb1a7e5ae9df53b088349aca91e97",
+  "spec_sha256": "a0e13d13caef12d4dc39f20f51008095086bd7abb0ad1fba546c44e36f15abd8",
+  "experiment_sha256": "c72ff3eb37da16d95be9c0e5c9b457ad25142025049f0bdebe7e4cd2c199d290",
+  "original_topic_sha256": "8d5481c821dd3b49e9bcd686c642b6e01c49f2c50de480bc07ea6499a70eb9a5",
+  "original_spec_sha256": "8cc84d12d613f014e2c5a4224995f6a167713972cc7a21066e02db63fee9e273",
+  "release_authorized": false
+}

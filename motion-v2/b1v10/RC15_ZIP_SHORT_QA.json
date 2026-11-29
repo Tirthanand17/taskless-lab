@@ -1,0 +1,172 @@
+{
+  "version": "1.0.0-rc15",
+  "topic": "zip_mismatch",
+  "episode_id": "fm_20261202_zip_mismatch_short",
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 30,
+  "frames": 378,
+  "duration_seconds": 12.6,
+  "voice": "af_heart",
+  "audio": {
+    "decoded_samples": 604800,
+    "clipped_samples": 0,
+    "loudness": {
+      "input_i": -19.57,
+      "input_tp": -1.35,
+      "input_lra": 4.6
+    }
+  },
+  "pre_master_loudness": {
+    "input_i": -20.2,
+    "input_tp": -1.98,
+    "input_lra": 4.6
+  },
+  "master_gain_db": 0.63,
+  "capture_sha256": "1808ae647cca10298ffcf3121dc4a44d23f977859aadb94da54bdc1c18024475",
+  "capture_report_sha256": "26b640ae9f36614f79ed203fe7d77e600c2bb841b206a79e031e390cb8012389",
+  "narration_report_sha256": "af819f32f4ffc73e6ce99384d45a1653c440ab5bae451a55ba26ea0b894d5731",
+  "spec_sha256": "f3b40063e8e34b783ddf43d516182613b26c766b405eb88189411a6a17fbc55a",
+  "mp4_sha256": "027261990ac4ea777a0d9998b84891523d102105796297fb321e80472a453f79",
+  "render_source_sha256": "a1b41421c263a4407762c8c82cbf057ccd22a21b1bbe0edd24f2d139c2d42236",
+  "topic_sha256": "de06fea8d176b483192499d7f37c3f78c7f0d2e09e2cfdd1bfdc03d1abacb932",
+  "design_dependency_sha256": "b0f5eb8e61672850234e8d2e93874f1f599dbccd1be003a808d0411849dd7ab7",
+  "event_starts_frames": [
+    0,
+    18,
+    68,
+    113,
+    188,
+    248,
+    318
+  ],
+  "source_crop": [
+    0,
+    0,
+    482,
+    248
+  ],
+  "display_rect": [
+    84,
+    902,
+    800,
+    412
+  ],
+  "panel_rect": [
+    72,
+    354,
+    824,
+    390
+  ],
+  "motion_checks": [
+    {
+      "start_frame": 18,
+      "delta": 9.014
+    },
+    {
+      "start_frame": 68,
+      "delta": 17.5869
+    },
+    {
+      "start_frame": 113,
+      "delta": 3.2955
+    },
+    {
+      "start_frame": 188,
+      "delta": 4.7905
+    },
+    {
+      "start_frame": 248,
+      "delta": 10.7332
+    },
+    {
+      "start_frame": 318,
+      "delta": 3.6875
+    }
+  ],
+  "caption_font_px": 58,
+  "visual_source_sha256": "9e27971630a333d1d564e530a0b802a7f23b8cc3873fc8fcf0585defad321ea7",
+  "animation_dependency_sha256": "e526ab9e1c2f6dd27c82146cc42e129e3790ac428bf1c44cb9b760f7f23361be",
+  "landscape_caption_source_sha256": "fe659f72bdddc29a7fd833b0f60af4aaa00fba6f8e908a4cbc7d0763928a9863",
+  "creative_brief_sha256": "3883e58af45ad8490117278ed3c316e697e946b39d56466af4882ba8f9fe0c3d",
+  "receipt_sha256": "4cda6573ab48ab2fce94864235f2c50269252d001394af15db1422e74786bd9e",
+  "identity": {
+    "status": "CREATIVE_BRIEF_VALIDATED_NOT_RELEASE_APPROVED",
+    "episode_id": "fm_20261202_zip_mismatch_short",
+    "format": "short",
+    "series": "python_automation",
+    "duration_seconds": 12.6,
+    "opening_proof_by_seconds": 1.6666666666666667,
+    "first_real_action_at_seconds": 1.6666666666666667,
+    "visible_payoff_at_seconds": 7.966666666666667,
+    "narrative_beats": 6,
+    "owner_approval": false,
+    "youtube_uploads": 0,
+    "capture_status": "EXACT_HASH_VERIFIED_REVIEW_ONLY",
+    "capture_sha256": "1808ae647cca10298ffcf3121dc4a44d23f977859aadb94da54bdc1c18024475"
+  },
+  "observed": [
+    {
+      "frame": 0,
+      "source_frame": 0,
+      "error": 0.3521
+    },
+    {
+      "frame": 25,
+      "source_frame": 5,
+      "error": 0.3282
+    },
+    {
+      "frame": 30,
+      "source_frame": 5,
+      "error": 0.3208
+    },
+    {
+      "frame": 75,
+      "source_frame": 15,
+      "error": 0.3232
+    },
+    {
+      "frame": 140,
+      "source_frame": 27,
+      "error": 0.2516
+    },
+    {
+      "frame": 209,
+      "source_frame": 41,
+      "error": 0.3069
+    },
+    {
+      "frame": 272,
+      "source_frame": 54,
+      "error": 0.3845
+    },
+    {
+      "frame": 342,
+      "source_frame": 69,
+      "error": 0.2833
+    },
+    {
+      "frame": 377,
+      "source_frame": 75,
+      "error": 0.2825
+    }
+  ],
+  "opening_changes": [
+    {
+      "frame": 15,
+      "seconds": 0.5,
+      "delta": 11.896
+    },
+    {
+      "frame": 65,
+      "seconds": 2.1666666666666665,
+      "delta": 9.1666
+    }
+  ],
+  "full_decode_pass": true,
+  "human_playback_approved": false,
+  "release_authorized": false
+}

@@ -1,0 +1,12 @@
+{
+  "schema": "FLOWMINUTE_B1_REAL_CAPTURE_V1",
+  "status": "ACTUAL_FIRST_PARTY_TERMINAL_CAPTURE_REVIEW_ONLY",
+  "episode_id": "fm_20261202_dict_none_short",
+  "capture_method": "xvfb_xterm_ffmpeg_live",
+  "capture_sha256": "ace9ca9a6a67783e7c91ef6f2bb82adc34baae86d1ff1b4d0d2fbe585240363b",
+  "capture_bytes": 185571,
+  "fixture_sha256": "3cc59f10d412bbb8824c6c6be9c17835940b00b6ade21aad0466a2d70097875f",
+  "private_data": false,
+  "release_approved": false,
+  "youtube_uploads": 0
+}

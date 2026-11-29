@@ -1,0 +1,14 @@
+{
+  "schema": "FLOWMINUTE_RC15_NUMERIC_REPRESENTATION_V1",
+  "source_revision_sha256": "2190f53e46079495ac7f466c586f2b6e5aa40792c1983d6bcd996511d4ab9373",
+  "source_report_sha256": "f8fd2ad06827c74633992a39a5e614879df37e18bcbfb459000369675b2c8e5e",
+  "source_sha256": "35782fc57072d18f0ad5f5586656a872a65c20233053f74e03ed3aa48835467e",
+  "derived_report_sha256": "5655a97767ea72f423cd23a6ea5f4264fbe7e934ed9e75ee656b57664dbab715",
+  "topic_sha256": "875c5f75f0734950b79e451c403adb98ff11a4f2f281a50bef9d56952ed3894d",
+  "spec_sha256": "245078573c3560e0c949d54f5bc44f401a4c221ef5cedf494319554fb4cafe86",
+  "experiment_sha256": "c72ff3eb37da16d95be9c0e5c9b457ad25142025049f0bdebe7e4cd2c199d290",
+  "pcm_unchanged": true,
+  "raw_asr_unchanged": true,
+  "correction": "thirty -> 30; only written numeral representation",
+  "release_authorized": false
+}

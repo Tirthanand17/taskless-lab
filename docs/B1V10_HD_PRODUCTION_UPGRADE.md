@@ -144,3 +144,7 @@ Complete December 1 review batch using integrated direct-render runner and expli
 ## RC14 operational handoff
 
 Exact December 1 review packages, protected owner inventory guard, bounded capture retry with real recovery test, age-matched feedback and December 2 researched candidate replenishment implemented. Live inventory, signed release, main artifact transport, fresh-date capture/render integration and unattended backend remain open. No uploads or schedules.
+
+## RC15 isolated capture
+
+Installed free WSL dependencies, verified two actual December 2 Shorts with headless capture and date-driven runner, accepted numeric representation-only SUM narration correction. Long capture rejected twice around 32s; no complete unattended batch or release. See RC15_SHORTS_REVIEW_QA.json.

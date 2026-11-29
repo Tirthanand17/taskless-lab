@@ -1,0 +1,206 @@
+{
+  "version": "1.0.0-rc15",
+  "method": "xvfb_xterm_ffmpeg_live",
+  "capture_backend": "isolated Xvfb / xterm / FFmpeg x11grab",
+  "continuous": true,
+  "scripted_demo": true,
+  "dimensions": [
+    900,
+    540
+  ],
+  "fps": 6,
+  "frames": 76,
+  "capture_sha256": "1808ae647cca10298ffcf3121dc4a44d23f977859aadb94da54bdc1c18024475",
+  "events": [
+    {
+      "id": "hook",
+      "planned_seconds": 0.4,
+      "actual_seconds": 0.4082,
+      "result": [
+        [
+          1,
+          "A"
+        ],
+        [
+          2,
+          "B"
+        ]
+      ]
+    },
+    {
+      "id": "demonstration",
+      "planned_seconds": 2.0,
+      "actual_seconds": 2.0083,
+      "result": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          "A",
+          "B"
+        ]
+      ]
+    },
+    {
+      "id": "cause",
+      "planned_seconds": 3.5166666666666666,
+      "actual_seconds": 3.5218,
+      "result": 2
+    },
+    {
+      "id": "fix",
+      "planned_seconds": 6.116666666666667,
+      "actual_seconds": 6.1252,
+      "result": "ValueError"
+    },
+    {
+      "id": "payoff",
+      "planned_seconds": 8.116666666666667,
+      "actual_seconds": 8.1258,
+      "result": [
+        [
+          1,
+          "A"
+        ],
+        [
+          2,
+          "B"
+        ],
+        [
+          3,
+          "C"
+        ]
+      ]
+    },
+    {
+      "id": "takeaway",
+      "planned_seconds": 10.35,
+      "actual_seconds": 10.3577,
+      "result": false
+    }
+  ],
+  "narration_report_sha256": "af819f32f4ffc73e6ce99384d45a1653c440ab5bae451a55ba26ea0b894d5731",
+  "topic": "zip_mismatch",
+  "topic_sha256": "de06fea8d176b483192499d7f37c3f78c7f0d2e09e2cfdd1bfdc03d1abacb932",
+  "changes": [
+    {
+      "frame": 3,
+      "seconds": 0.5,
+      "delta": 2.3064
+    },
+    {
+      "frame": 13,
+      "seconds": 2.1666666666666665,
+      "delta": 2.2131
+    },
+    {
+      "frame": 22,
+      "seconds": 3.6666666666666665,
+      "delta": 2.2164
+    },
+    {
+      "frame": 37,
+      "seconds": 6.166666666666667,
+      "delta": 1.4569
+    },
+    {
+      "frame": 49,
+      "seconds": 8.166666666666666,
+      "delta": 1.8635
+    },
+    {
+      "frame": 63,
+      "seconds": 10.5,
+      "delta": 2.5568
+    }
+  ],
+  "capture_times_seconds": [
+    0.00246,
+    0.16236,
+    0.32701,
+    0.49348,
+    0.65866,
+    0.82495,
+    0.99329,
+    1.1588,
+    1.32713,
+    1.52026,
+    1.65842,
+    1.84063,
+    1.99179,
+    2.15863,
+    2.32504,
+    2.49232,
+    2.659,
+    2.82519,
+    2.99174,
+    3.15896,
+    3.32532,
+    3.4921,
+    3.65831,
+    3.82511,
+    3.99196,
+    4.16241,
+    4.32516,
+    4.4916,
+    4.65862,
+    4.82861,
+    4.9928,
+    5.15899,
+    5.32516,
+    5.49293,
+    5.65861,
+    5.82591,
+    5.99208,
+    6.15857,
+    6.32536,
+    6.49203,
+    6.65816,
+    6.82663,
+    6.99269,
+    7.16067,
+    7.32484,
+    7.49143,
+    7.65907,
+    7.8259,
+    7.99169,
+    8.15824,
+    8.32488,
+    8.49186,
+    8.65864,
+    8.82458,
+    8.99155,
+    9.15897,
+    9.32563,
+    9.49275,
+    9.6584,
+    9.82498,
+    9.99319,
+    10.16025,
+    10.326,
+    10.49636,
+    10.65827,
+    10.82421,
+    10.99188,
+    11.16224,
+    11.32584,
+    11.49277,
+    11.65983,
+    11.8249,
+    11.99154,
+    12.15763,
+    12.32492,
+    12.49214
+  ],
+  "transient_blank_frames": [],
+  "grab_retries": [],
+  "max_sample_lag_seconds": 0.02026,
+  "source_sha256": {
+    "capture_headless_rc15.py": "73b286501716f02916c5cf1328b31f0fb24e89b980d0ea7f42769b3c0303b737",
+    "replenish_rc14.py": "0f02970755948be5780fbd26807cda03cd48782a292b323dd2739e360cf84b82",
+    "select_topics_rc12.py": "ecb1b38f22df8a7c4479d49fb8341084ecdb3d667c91a0913bdf936dd7796d52"
+  },
+  "release_authorized": false
+}

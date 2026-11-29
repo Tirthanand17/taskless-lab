@@ -1,0 +1,13 @@
+{
+  "error": "capture timing drift",
+  "frames_sampled": 4,
+  "times": [
+    0.00358,
+    0.01927,
+    0.055,
+    0.10341
+  ],
+  "changes": [],
+  "blank": [],
+  "release_authorized": false
+}

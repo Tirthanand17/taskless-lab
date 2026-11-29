@@ -1,0 +1,143 @@
+{
+  "version": "1.0.0-rc9",
+  "voice": "af_heart",
+  "synthetic": true,
+  "model_sha256": "6e742170d309016e5891a994e1ce1559c702a2ccd0075e67ef7157974f6406cb",
+  "voices_sha256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d",
+  "sample_rate": 48000,
+  "samples": 4363200,
+  "duration_seconds": 90.9,
+  "frames_at_30fps": 2727,
+  "narration_sha256": "204d4c4955de8b85d48e3026630531cce6edc44d2064247cf12beee2127a389e",
+  "captions_sha256": "0f4031071b18be6edde5147c020e6b67e835a553d4fdac2cbe4abc750b257856",
+  "word_captions_sha256": "a09d4a6bb4935990158dc6a8440ef3ed5f856e51be496a4e9715ec3c1abc2dd5",
+  "spec_sha256": "245078573c3560e0c949d54f5bc44f401a4c221ef5cedf494319554fb4cafe86",
+  "script_sha256": "dc4a83e3b93989b20060a0fed20b9ba17cded6e8bdeb65939b76a7d29c62f20a",
+  "scene_timeline": [
+    {
+      "id": "hook",
+      "start_frame": 0,
+      "end_frame": 44,
+      "expected": "This total disappeared.",
+      "recognized": "This total disappeared.",
+      "token_similarity": 1.0,
+      "exact_token_match": true,
+      "word_count": 3,
+      "first_word_seconds": 0,
+      "tail_seconds": 0.407,
+      "energy": {
+        "peak_dbfs": -2.03,
+        "rms_dbfs": -18.38,
+        "clipped_samples": 0
+      },
+      "wav_sha256": "129a076b40b86a55297311f8127e97fde0585d15ea5db78eaf7c1b6cc8b6b633"
+    },
+    {
+      "id": "demonstration",
+      "start_frame": 44,
+      "end_frame": 604,
+      "expected": "Our local table contains two numbers. Adding them gives 30. Reports often filter data before calculating a total. For example, a store might look for transactions that match a particular condition. Sometimes the filter matches no records. Look at the table and the result before the filter changes.",
+      "recognized": "Our local table contains two numbers, adding them gives 30. Reports often filter data before calculating a total. For example, a store might look for transactions that match a particular condition. Sometimes the filter matches no records. Look at the table and the result before the filter changes.",
+      "token_similarity": 1.0,
+      "exact_token_match": true,
+      "word_count": 48,
+      "first_word_seconds": 0,
+      "tail_seconds": 0.547,
+      "energy": {
+        "peak_dbfs": -1.96,
+        "rms_dbfs": -16.93,
+        "clipped_samples": 0
+      },
+      "wav_sha256": "c9c81c602d422cbd4479adb6c0ef2213688e4964403c8e206f6c7731899a0d0e"
+    },
+    {
+      "id": "cause",
+      "start_frame": 604,
+      "end_frame": 1092,
+      "expected": "When no records match, there is nothing to add. The aggregate returns a missing value, not the number zero. The missing result can tell you something important about your data. It does not mean that the records added up to zero. Look at the actual count of matching rows.",
+      "recognized": "When no records match, there is nothing to add. The aggregate returns a missing value, not the number zero. The missing result can tell you something important about your data. It does not mean that the records added up to zero. Look at the actual count of matching rows.",
+      "token_similarity": 1.0,
+      "exact_token_match": true,
+      "word_count": 49,
+      "first_word_seconds": 0,
+      "tail_seconds": 0.567,
+      "energy": {
+        "peak_dbfs": -2.0,
+        "rms_dbfs": -16.76,
+        "clipped_samples": 0
+      },
+      "wav_sha256": "d544ff0f05801d58839a4c67a8543d6898b325eb08cc9a97777d5c3ef9e61029"
+    },
+    {
+      "id": "fix",
+      "start_frame": 1092,
+      "end_frame": 1656,
+      "expected": "If you want a numeric zero, use the coalesce function around the aggregate, as shown here. It returns the first value that is not missing. The total function in this database offers another option. Both can supply a zero for an empty result, although the total function returns a floating point value.",
+      "recognized": "If you want a numeric zero, use the coalesce function around the aggregate, as shown here. It returns the first value that is not missing. The total function in this database offers another option. Both can supply a zero for an empty result, although the total function returns a floating point value.",
+      "token_similarity": 1.0,
+      "exact_token_match": true,
+      "word_count": 52,
+      "first_word_seconds": 0,
+      "tail_seconds": 0.38,
+      "energy": {
+        "peak_dbfs": -2.0,
+        "rms_dbfs": -16.84,
+        "clipped_samples": 0
+      },
+      "wav_sha256": "e1c1c28c161be29aaec63f5c23a6e449aeb46f71b7266bc58d7bb88615a2b83b"
+    },
+    {
+      "id": "payoff",
+      "start_frame": 1656,
+      "end_frame": 2192,
+      "expected": "Compare the three results. The first is missing, the second is an integer zero, and the third is a floating point zero. The queries use the same table and the same empty filter. Only the calculation changes. That is why the result can change without any change in the source data.",
+      "recognized": "Compare the three results. The first is missing, the second is an integer zero, and the third is a floating point zero. The queries use the same table and the same empty filter. Only the calculation changes. That is why the result can change without any change in the source data.",
+      "token_similarity": 1.0,
+      "exact_token_match": true,
+      "word_count": 51,
+      "first_word_seconds": 0,
+      "tail_seconds": 0.407,
+      "energy": {
+        "peak_dbfs": -2.0,
+        "rms_dbfs": -16.69,
+        "clipped_samples": 0
+      },
+      "wav_sha256": "fbb11f719849e9716fb33eebca4faaefda25a49a8c46f16415ffffaa8ae52c26"
+    },
+    {
+      "id": "takeaway",
+      "start_frame": 2192,
+      "end_frame": 2727,
+      "expected": "Think about what the report should mean. When you expect data and no rows arrive, a missing result can help you catch the problem. When an empty group should count as zero, a default can make the report clearer. Make that choice deliberately. Do not hide missing information just to make a report look tidy.",
+      "recognized": "Think about what the report should mean. When you expect data and no rows arrive, a missing result can help you catch the problem. When an empty group should count as zero, a default can make the report clearer. Make that choice deliberately. Do not hide missing information just to make a report look tidy.",
+      "token_similarity": 1.0,
+      "exact_token_match": true,
+      "word_count": 55,
+      "first_word_seconds": 0,
+      "tail_seconds": 0.433,
+      "energy": {
+        "peak_dbfs": -1.99,
+        "rms_dbfs": -16.72,
+        "clipped_samples": 0
+      },
+      "wav_sha256": "9f3afc2490100a3cb7cd57845f27d5f8ab100e9379339f0b4040ae0a5152df3b"
+    }
+  ],
+  "caption_cues": 54,
+  "recognized_words": 258,
+  "all_exact_token_matches": true,
+  "asr_screen_pass": true,
+  "energy": {
+    "peak_dbfs": -1.96,
+    "rms_dbfs": -16.81,
+    "clipped_samples": 0
+  },
+  "human_listening_approved": false,
+  "rights_approved": false,
+  "visual_sync_reviewed": false,
+  "release_authorized": false,
+  "review_derivation": "representation_only_thirty_to_30_no_new_audio_or_asr",
+  "original_observed_report_sha256": "f8fd2ad06827c74633992a39a5e614879df37e18bcbfb459000369675b2c8e5e",
+  "original_spoken_spec_sha256": "a0e13d13caef12d4dc39f20f51008095086bd7abb0ad1fba546c44e36f15abd8",
+  "derivation_source_sha256": "35782fc57072d18f0ad5f5586656a872a65c20233053f74e03ed3aa48835467e"
+}

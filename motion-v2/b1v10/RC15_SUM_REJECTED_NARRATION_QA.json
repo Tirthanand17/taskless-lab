@@ -1,0 +1,139 @@
+{
+  "version": "1.0.0-rc9",
+  "voice": "af_heart",
+  "synthetic": true,
+  "model_sha256": "6e742170d309016e5891a994e1ce1559c702a2ccd0075e67ef7157974f6406cb",
+  "voices_sha256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d",
+  "sample_rate": 48000,
+  "samples": 3176000,
+  "duration_seconds": 66.16666666666667,
+  "frames_at_30fps": 1985,
+  "narration_sha256": "6991af6fde46e19ea689b90caeecdcb73f1648d039902308024de73aa40be4f7",
+  "captions_sha256": "5217574b5daa1705b12822999d45ada3b7fc8f07ff96910cb7812b44f6c0b46e",
+  "word_captions_sha256": "f59475180847aaf3a43d0ef46bd41d528ecaaf72bfcf2a3379ed57372f4fd39d",
+  "spec_sha256": "8cc84d12d613f014e2c5a4224995f6a167713972cc7a21066e02db63fee9e273",
+  "script_sha256": "dc4a83e3b93989b20060a0fed20b9ba17cded6e8bdeb65939b76a7d29c62f20a",
+  "scene_timeline": [
+    {
+      "id": "hook",
+      "start_frame": 0,
+      "end_frame": 76,
+      "expected": "Why does this report return a missing total?",
+      "recognized": "Why does this report return a missing total?",
+      "token_similarity": 1.0,
+      "exact_token_match": true,
+      "word_count": 8,
+      "first_word_seconds": 0,
+      "tail_seconds": 0.333,
+      "energy": {
+        "peak_dbfs": -2.03,
+        "rms_dbfs": -17.88,
+        "clipped_samples": 0
+      },
+      "wav_sha256": "e2ce0ec9e99854dea757d61e93c63094d6e6cfca63524a7821ad222839302fee"
+    },
+    {
+      "id": "demonstration",
+      "start_frame": 76,
+      "end_frame": 434,
+      "expected": "Our local table contains two numbers. A normal sum combines these values. But a report might also filter the data and end up with no matching records. That is the case we will examine.",
+      "recognized": "Our local table contains two numbers. A normal sum combines these values, but a report might also filter the data and end up with no matching records. That is the case we will examine.",
+      "token_similarity": 1.0,
+      "exact_token_match": true,
+      "word_count": 34,
+      "first_word_seconds": 0,
+      "tail_seconds": 0.433,
+      "energy": {
+        "peak_dbfs": -2.0,
+        "rms_dbfs": -16.8,
+        "clipped_samples": 0
+      },
+      "wav_sha256": "eb74820220ac9ae508e0b79d2dc78942128fc4794a732ce2621668a02dcf74c5"
+    },
+    {
+      "id": "cause",
+      "start_frame": 434,
+      "end_frame": 821,
+      "expected": "When the filter matches no rows, SQL sum returns a missing value. That is different from the number zero. It can signal that the report did not find any values to add. Look at the recorded query result.",
+      "recognized": "When the filter matches no rows, SQL some returns a missing value. That is different from the number zero. It can signal that the report did not find any values to add. Look at the recorded query result.",
+      "token_similarity": 0.9737,
+      "exact_token_match": false,
+      "word_count": 38,
+      "first_word_seconds": 0,
+      "tail_seconds": 0.52,
+      "energy": {
+        "peak_dbfs": -2.0,
+        "rms_dbfs": -17.22,
+        "clipped_samples": 0
+      },
+      "wav_sha256": "562a3c176b8d0e0aa3204acf7a81e30f4e8de85d947417b9f179160e9200863f"
+    },
+    {
+      "id": "fix",
+      "start_frame": 821,
+      "end_frame": 1240,
+      "expected": "If the report should display a numeric zero for an empty result, use coalesce around the sum. In SQLite, the total function is another option that returns a floating point zero when there are no nonmissing inputs.",
+      "recognized": "If the report should display a numeric zero for an empty result, use coalesce around the sum. In SQLite, the total function is another option that returns a floating point zero when there are no non -missing inputs.",
+      "token_similarity": 0.96,
+      "exact_token_match": false,
+      "word_count": 38,
+      "first_word_seconds": 0,
+      "tail_seconds": 0.547,
+      "energy": {
+        "peak_dbfs": -2.0,
+        "rms_dbfs": -16.23,
+        "clipped_samples": 0
+      },
+      "wav_sha256": "bdf4a43105f67991c2f75b85b03b7e314430023376ed50836e1f630f4a803b23"
+    },
+    {
+      "id": "payoff",
+      "start_frame": 1240,
+      "end_frame": 1641,
+      "expected": "Compare the actual values. The ordinary sum returns a missing value. The coalesce expression returns zero. The SQLite total function returns a floating point zero. The original data has not changed.",
+      "recognized": "Compare the actual values. The ordinary some returns a missing value. The coalesce expression returns zero. The SQ light total function returns a floating point zero. The original data has not changed.",
+      "token_similarity": 0.9206,
+      "exact_token_match": false,
+      "word_count": 32,
+      "first_word_seconds": 0,
+      "tail_seconds": 0.407,
+      "energy": {
+        "peak_dbfs": -2.0,
+        "rms_dbfs": -16.77,
+        "clipped_samples": 0
+      },
+      "wav_sha256": "aff8a937039cc819b341a2254666a633ceb2cc58a9fb83eae95dc147b5bcd161"
+    },
+    {
+      "id": "takeaway",
+      "start_frame": 1641,
+      "end_frame": 1985,
+      "expected": "Choose the result that matches your report. If a missing value is important evidence that no data arrived, keep it visible. Only substitute zero when that is the intended meaning.",
+      "recognized": "Choose the result that matches your report. If a missing value is important evidence that no data arrived, keep it visible. Only substitute zero when that is the intended meaning.",
+      "token_similarity": 1.0,
+      "exact_token_match": true,
+      "word_count": 30,
+      "first_word_seconds": 0,
+      "tail_seconds": 0.447,
+      "energy": {
+        "peak_dbfs": -2.0,
+        "rms_dbfs": -16.76,
+        "clipped_samples": 0
+      },
+      "wav_sha256": "e3f9b0ac81a7eef467a6eca882ba6b91f32c08ceb6a0d505b088f78ba7f67c77"
+    }
+  ],
+  "caption_cues": 38,
+  "recognized_words": 180,
+  "all_exact_token_matches": false,
+  "asr_screen_pass": true,
+  "energy": {
+    "peak_dbfs": -2.0,
+    "rms_dbfs": -16.77,
+    "clipped_samples": 0
+  },
+  "human_listening_approved": false,
+  "rights_approved": false,
+  "visual_sync_reviewed": false,
+  "release_authorized": false
+}

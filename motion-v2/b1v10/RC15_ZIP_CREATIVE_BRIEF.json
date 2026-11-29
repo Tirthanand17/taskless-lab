@@ -1,0 +1,75 @@
+{
+  "schema": "FLOWMINUTE_B1_RETENTION_FIRST_V1",
+  "episode_id": "fm_20261202_zip_mismatch_short",
+  "format": "short",
+  "series": "python_automation",
+  "duration_seconds": 12.6,
+  "title": "Python zip can silently drop items",
+  "viewer_problem": "Unexpected result from a real software operation",
+  "viewer_promise": "See the actual operation and verify its effect",
+  "source_url": "https://docs.python.org/3.11/library/functions.html#zip",
+  "demo": {
+    "mode": "real_software_capture",
+    "application": "Python terminal",
+    "fixture_only": true,
+    "recording_provenance": "first_party_executed_software",
+    "local_only": true
+  },
+  "approval": {
+    "owner_watched_exact_video": false,
+    "rights_reviewed": false,
+    "facts_reviewed": false,
+    "release_signed": false,
+    "youtube_scheduled": false
+  },
+  "beats": [
+    {
+      "role": "hook",
+      "start_seconds": 0.0,
+      "end_seconds": 1.6666666666666667,
+      "visual_evidence": "actual_executed_software_frame",
+      "spoken_purpose": "Default zip stops at the shorter input.",
+      "action_or_result": "Inspect hook result."
+    },
+    {
+      "role": "demonstration",
+      "start_seconds": 1.6666666666666667,
+      "end_seconds": 3.3666666666666667,
+      "visual_evidence": "actual_executed_software_frame",
+      "spoken_purpose": "Three values and two labels.",
+      "action_or_result": "Inspect demonstration result."
+    },
+    {
+      "role": "cause",
+      "start_seconds": 3.3666666666666667,
+      "end_seconds": 5.966666666666667,
+      "visual_evidence": "actual_executed_software_frame",
+      "spoken_purpose": "The third value has no partner.",
+      "action_or_result": "Inspect cause result."
+    },
+    {
+      "role": "fix",
+      "start_seconds": 5.966666666666667,
+      "end_seconds": 7.966666666666667,
+      "visual_evidence": "actual_executed_software_frame",
+      "spoken_purpose": "Consuming strict zip raises ValueError.",
+      "action_or_result": "Inspect fix result."
+    },
+    {
+      "role": "payoff",
+      "start_seconds": 7.966666666666667,
+      "end_seconds": 10.2,
+      "visual_evidence": "actual_executed_software_frame",
+      "spoken_purpose": "Equal lengths give three pairs.",
+      "action_or_result": "Inspect payoff result."
+    },
+    {
+      "role": "takeaway",
+      "start_seconds": 10.2,
+      "end_seconds": 12.6,
+      "visual_evidence": "actual_executed_software_frame",
+      "spoken_purpose": "Use strict mode when equal lengths are expected.",
+      "action_or_result": "Inspect takeaway result."
+    }
+  ]
+}

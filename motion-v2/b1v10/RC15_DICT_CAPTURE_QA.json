@@ -1,0 +1,187 @@
+{
+  "version": "1.0.0-rc15",
+  "method": "xvfb_xterm_ffmpeg_live",
+  "capture_backend": "isolated Xvfb / xterm / FFmpeg x11grab",
+  "continuous": true,
+  "scripted_demo": true,
+  "dimensions": [
+    900,
+    540
+  ],
+  "fps": 6,
+  "frames": 81,
+  "capture_sha256": "ace9ca9a6a67783e7c91ef6f2bb82adc34baae86d1ff1b4d0d2fbe585240363b",
+  "events": [
+    {
+      "id": "hook",
+      "planned_seconds": 0.4,
+      "actual_seconds": 0.4077,
+      "result": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "demonstration",
+      "planned_seconds": 2.0,
+      "actual_seconds": 2.0113,
+      "result": [
+        "present"
+      ]
+    },
+    {
+      "id": "cause",
+      "planned_seconds": 4.416666666666667,
+      "actual_seconds": 4.4236,
+      "result": true
+    },
+    {
+      "id": "fix",
+      "planned_seconds": 6.583333333333334,
+      "actual_seconds": 6.5931,
+      "result": true
+    },
+    {
+      "id": "payoff",
+      "planned_seconds": 9.216666666666667,
+      "actual_seconds": 9.2252,
+      "result": [
+        true,
+        false
+      ]
+    },
+    {
+      "id": "takeaway",
+      "planned_seconds": 11.216666666666667,
+      "actual_seconds": 11.2239,
+      "result": null
+    }
+  ],
+  "narration_report_sha256": "5106f8913c21003e7deb04c877c2dc38a2a45ee4c563d3bcf8e97a703a5bfbbf",
+  "topic": "dict_none",
+  "topic_sha256": "a1915c5a066e1b3a47f56856ff3176d9866cad72d83b516ba8f11ea1a3da5d62",
+  "changes": [
+    {
+      "frame": 3,
+      "seconds": 0.5,
+      "delta": 2.7728
+    },
+    {
+      "frame": 13,
+      "seconds": 2.1666666666666665,
+      "delta": 2.6706
+    },
+    {
+      "frame": 27,
+      "seconds": 4.5,
+      "delta": 2.1525
+    },
+    {
+      "frame": 40,
+      "seconds": 6.666666666666667,
+      "delta": 1.6964
+    },
+    {
+      "frame": 56,
+      "seconds": 9.333333333333334,
+      "delta": 1.972
+    },
+    {
+      "frame": 68,
+      "seconds": 11.333333333333334,
+      "delta": 2.4287
+    }
+  ],
+  "capture_times_seconds": [
+    0.00216,
+    0.16102,
+    0.32018,
+    0.4818,
+    0.65002,
+    0.81733,
+    0.98252,
+    1.14786,
+    1.31596,
+    1.48204,
+    1.6484,
+    1.8178,
+    1.99146,
+    2.14808,
+    2.31711,
+    2.48138,
+    2.64829,
+    2.81533,
+    2.98187,
+    3.14863,
+    3.31527,
+    3.48192,
+    3.64856,
+    3.81537,
+    3.9854,
+    4.14877,
+    4.31543,
+    4.48189,
+    4.64887,
+    4.81486,
+    4.98517,
+    5.15096,
+    5.31708,
+    5.48553,
+    5.65205,
+    5.81824,
+    5.98463,
+    6.14854,
+    6.31771,
+    6.48394,
+    6.65086,
+    6.81586,
+    6.98107,
+    7.14781,
+    7.31495,
+    7.48161,
+    7.64824,
+    7.81511,
+    7.9815,
+    8.1484,
+    8.31965,
+    8.4824,
+    8.64782,
+    8.81469,
+    8.98162,
+    9.14805,
+    9.31538,
+    9.48098,
+    9.64818,
+    9.81445,
+    9.98105,
+    10.14807,
+    10.31678,
+    10.4859,
+    10.6502,
+    10.82005,
+    10.98254,
+    11.15075,
+    11.31687,
+    11.48292,
+    11.65114,
+    11.81931,
+    11.9823,
+    12.15389,
+    12.31459,
+    12.48141,
+    12.64748,
+    12.81481,
+    12.9814,
+    13.14748,
+    13.31484
+  ],
+  "transient_blank_frames": [],
+  "grab_retries": [],
+  "max_sample_lag_seconds": 0.01919,
+  "source_sha256": {
+    "capture_headless_rc15.py": "73b286501716f02916c5cf1328b31f0fb24e89b980d0ea7f42769b3c0303b737",
+    "replenish_rc14.py": "0f02970755948be5780fbd26807cda03cd48782a292b323dd2739e360cf84b82",
+    "select_topics_rc12.py": "ecb1b38f22df8a7c4479d49fb8341084ecdb3d667c91a0913bdf936dd7796d52"
+  },
+  "release_authorized": false
+}
