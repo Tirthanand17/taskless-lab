@@ -1,0 +1,8 @@
+{
+  "topic": "counter_difference",
+  "audio_report_sha256": "84080d8887faba541544baf07879db9e632288a96706b545c773f125edd5148b",
+  "failed_capture_sha256": "62fc4ed0eaeb15e286acc20bf190cca7f314786768075badc15c7477cbd0adfd",
+  "release_authorized": false,
+  "capture_report_sha256": "11f5bfd13f771e86a3da20dcb81d33cadd0a31a7cf229b7d9ec344f3da2c35ca",
+  "render_report_sha256": "a91a9a59a394a57111132d96874f562210ae54909c0b8db2366fcf671fb4e878"
+}

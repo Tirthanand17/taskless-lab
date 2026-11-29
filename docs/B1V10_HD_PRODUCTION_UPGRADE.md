@@ -136,3 +136,7 @@ Direct animated renderer supports six topic layouts and correct overlay metadata
 ## RC13 phase 3
 
 Recovered long-duration Windows recording using DPI-aware dedicated bitmap and delayed compression; fresh 96.57s UNION landscape export and audit passed. RC13_UNION_GDI_AUDIT_QA.json. Daily integration, December 1 Shorts, live inventory, unattended scheduling and approval remain open.
+
+## RC13 phase 4
+
+Complete December 1 review batch using integrated direct-render runner and explicit recovery; both new Shorts and existing UNION verified; identical restart. RC13_DEC01_BATCH_QA.json. Unattended reliability, live inventory and approval remain open.

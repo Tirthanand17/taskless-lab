@@ -1,0 +1,139 @@
+{
+  "version": "1.0.0-rc9",
+  "voice": "af_heart",
+  "synthetic": true,
+  "model_sha256": "6e742170d309016e5891a994e1ce1559c702a2ccd0075e67ef7157974f6406cb",
+  "voices_sha256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d",
+  "sample_rate": 48000,
+  "samples": 646400,
+  "duration_seconds": 13.466666666666667,
+  "frames_at_30fps": 404,
+  "narration_sha256": "148a7de9fdef08e188f6338f7fc807cdbabe0972a3fcb899b99e880d2d4de477",
+  "captions_sha256": "fa42ff9bd53438c5e91ad180633fd7816abfe0931d8dd5f8f7e86e054211d559",
+  "word_captions_sha256": "1953ef3613ff9ed74a1ca1b8adb74eefb5b1dbe0766949d0532edb7f7b02bf81",
+  "spec_sha256": "3cd8318fb84295ff5ecf2566db9e5857825514a157aca770009a9b0f0cdd2ed7",
+  "script_sha256": "dc4a83e3b93989b20060a0fed20b9ba17cded6e8bdeb65939b76a7d29c62f20a",
+  "scene_timeline": [
+    {
+      "id": "hook",
+      "start_frame": 0,
+      "end_frame": 55,
+      "expected": "This split made too many pieces.",
+      "recognized": "This split made too many pieces.",
+      "token_similarity": 1.0,
+      "exact_token_match": true,
+      "word_count": 6,
+      "first_word_seconds": 0,
+      "tail_seconds": 0.453,
+      "energy": {
+        "peak_dbfs": -2.06,
+        "rms_dbfs": -18.28,
+        "clipped_samples": 0
+      },
+      "wav_sha256": "39625271b012cbd29fec7c30c0763ae6087714614de4442de0a4bd19c4e24779"
+    },
+    {
+      "id": "demonstration",
+      "start_frame": 55,
+      "end_frame": 129,
+      "expected": "The text contains repeated separators.",
+      "recognized": "The text contains repeated separators.",
+      "token_similarity": 1.0,
+      "exact_token_match": true,
+      "word_count": 5,
+      "first_word_seconds": 0,
+      "tail_seconds": 0.427,
+      "energy": {
+        "peak_dbfs": -2.02,
+        "rms_dbfs": -20.74,
+        "clipped_samples": 0
+      },
+      "wav_sha256": "4ebfff7f6904627cd3133b5c7da61102a805d902b796c05d3c73b8d9ffa0cb1a"
+    },
+    {
+      "id": "cause",
+      "start_frame": 129,
+      "end_frame": 205,
+      "expected": "A regular split divides at each match.",
+      "recognized": "A regular split divides at each match.",
+      "token_similarity": 1.0,
+      "exact_token_match": true,
+      "word_count": 7,
+      "first_word_seconds": 0,
+      "tail_seconds": 0.513,
+      "energy": {
+        "peak_dbfs": -2.0,
+        "rms_dbfs": -19.37,
+        "clipped_samples": 0
+      },
+      "wav_sha256": "d1899e6bbe508215f5d8d6b4205901ead6c181c34ca81400aa0960a3f503c590"
+    },
+    {
+      "id": "fix",
+      "start_frame": 205,
+      "end_frame": 277,
+      "expected": "Partition separates at the first match.",
+      "recognized": "Partition separates at the first match.",
+      "token_similarity": 1.0,
+      "exact_token_match": true,
+      "word_count": 6,
+      "first_word_seconds": 0,
+      "tail_seconds": 0.54,
+      "energy": {
+        "peak_dbfs": -2.0,
+        "rms_dbfs": -19.6,
+        "clipped_samples": 0
+      },
+      "wav_sha256": "28d82c8519edf21c9c025f8b1de85f2ef2eafd54f4ab3a96e843e17647b20fe0"
+    },
+    {
+      "id": "payoff",
+      "start_frame": 277,
+      "end_frame": 323,
+      "expected": "The rest stays together.",
+      "recognized": "The rest stays together.",
+      "token_similarity": 1.0,
+      "exact_token_match": true,
+      "word_count": 4,
+      "first_word_seconds": 0,
+      "tail_seconds": 0.533,
+      "energy": {
+        "peak_dbfs": -2.05,
+        "rms_dbfs": -18.38,
+        "clipped_samples": 0
+      },
+      "wav_sha256": "f8554b373962ab9cc7c521c394074273bbf1b2332a4a85efa0285e51f2feedcf"
+    },
+    {
+      "id": "takeaway",
+      "start_frame": 323,
+      "end_frame": 404,
+      "expected": "Without a match, the remaining parts are empty.",
+      "recognized": "Without a match, the remaining parts are empty.",
+      "token_similarity": 1.0,
+      "exact_token_match": true,
+      "word_count": 8,
+      "first_word_seconds": 0,
+      "tail_seconds": 0.48,
+      "energy": {
+        "peak_dbfs": -2.17,
+        "rms_dbfs": -17.13,
+        "clipped_samples": 0
+      },
+      "wav_sha256": "4da80dabb8ea5ed1e540a0ffd63b527acda9936d9fc8d91fd68426463cb320e2"
+    }
+  ],
+  "caption_cues": 11,
+  "recognized_words": 36,
+  "all_exact_token_matches": true,
+  "asr_screen_pass": true,
+  "energy": {
+    "peak_dbfs": -2.0,
+    "rms_dbfs": -18.78,
+    "clipped_samples": 0
+  },
+  "human_listening_approved": false,
+  "rights_approved": false,
+  "visual_sync_reviewed": false,
+  "release_authorized": false
+}

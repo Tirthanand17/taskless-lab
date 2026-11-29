@@ -1,0 +1,12 @@
+{
+  "schema": "FLOWMINUTE_B1_WINDOWS_CONTINUOUS_CAPTURE_V2",
+  "episode_id": "fm_20261201_partition_text_short",
+  "capture_method": "windows_classic_console_window_only_live",
+  "capture_sha256": "099f1e4b580e01741c489eff5f270d3c2c1e4acc25e69122d5cb19ab2c0ff31c",
+  "capture_bytes": 159299,
+  "brief_sha256": "0c6ee7508920f9ecb7e25a3cc6959a2ac8bf8b0c05aba863d7c9b4a3f99dee5a",
+  "evidence_sha256": "ab0b1973f9e0f4654d20132a0b8c7e5c3ba0e596872993c8d5b2384a10523362",
+  "private_data": false,
+  "release_approved": false,
+  "youtube_uploads": 0
+}

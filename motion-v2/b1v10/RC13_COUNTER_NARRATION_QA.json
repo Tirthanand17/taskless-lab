@@ -1,0 +1,139 @@
+{
+  "version": "1.0.0-rc9",
+  "voice": "af_heart",
+  "synthetic": true,
+  "model_sha256": "6e742170d309016e5891a994e1ce1559c702a2ccd0075e67ef7157974f6406cb",
+  "voices_sha256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d",
+  "sample_rate": 48000,
+  "samples": 633600,
+  "duration_seconds": 13.2,
+  "frames_at_30fps": 396,
+  "narration_sha256": "6d4b6a8e3e38d67f309b3ee2c18289ec1a0bf75a961e08089833bfbf22a833cb",
+  "captions_sha256": "3ae52c2d95dd76f588b9fc71fa85aced5a42fe2ff28db103312f3087435af7aa",
+  "word_captions_sha256": "54aba329b37d6b5952695dc0b1d8489570ded55bd71c13b87947a8c7eb10d116",
+  "spec_sha256": "081df7870cba5825e1ba33afabff4bf3bcb4f62e2751a856e18e3b93cf919720",
+  "script_sha256": "dc4a83e3b93989b20060a0fed20b9ba17cded6e8bdeb65939b76a7d29c62f20a",
+  "scene_timeline": [
+    {
+      "id": "hook",
+      "start_frame": 0,
+      "end_frame": 45,
+      "expected": "Where did the deficit go?",
+      "recognized": "Where did the deficit go?",
+      "token_similarity": 1.0,
+      "exact_token_match": true,
+      "word_count": 5,
+      "first_word_seconds": 0,
+      "tail_seconds": 0.38,
+      "energy": {
+        "peak_dbfs": -2.02,
+        "rms_dbfs": -18.88,
+        "clipped_samples": 0
+      },
+      "wav_sha256": "0086fbd0379fc7d5e61a9620a996190a7876f27a2cb17d4907e7b497b2466a78"
+    },
+    {
+      "id": "demonstration",
+      "start_frame": 45,
+      "end_frame": 109,
+      "expected": "We remove more than we started with.",
+      "recognized": "We remove more than we started with.",
+      "token_similarity": 1.0,
+      "exact_token_match": true,
+      "word_count": 7,
+      "first_word_seconds": 0,
+      "tail_seconds": 0.373,
+      "energy": {
+        "peak_dbfs": -2.01,
+        "rms_dbfs": -17.58,
+        "clipped_samples": 0
+      },
+      "wav_sha256": "807451675def1c8b4acf42063d84b83f43c81a68acd9ae0833badd1926a6036b"
+    },
+    {
+      "id": "cause",
+      "start_frame": 109,
+      "end_frame": 204,
+      "expected": "The subtraction operator keeps positive counts only.",
+      "recognized": "The subtraction operator keeps positive counts only.",
+      "token_similarity": 1.0,
+      "exact_token_match": true,
+      "word_count": 7,
+      "first_word_seconds": 0,
+      "tail_seconds": 0.447,
+      "energy": {
+        "peak_dbfs": -2.02,
+        "rms_dbfs": -18.93,
+        "clipped_samples": 0
+      },
+      "wav_sha256": "4213aece26df75b4baa01e075495c00be6f7ec462b91c07f7db4f90f722e1f12"
+    },
+    {
+      "id": "fix",
+      "start_frame": 204,
+      "end_frame": 266,
+      "expected": "Use the subtract method instead.",
+      "recognized": "Use the Subtract method instead.",
+      "token_similarity": 1.0,
+      "exact_token_match": true,
+      "word_count": 5,
+      "first_word_seconds": 0,
+      "tail_seconds": 0.547,
+      "energy": {
+        "peak_dbfs": -2.03,
+        "rms_dbfs": -18.97,
+        "clipped_samples": 0
+      },
+      "wav_sha256": "3d0118fca2130e91adcf16c48fa2898ee1e6f898e849847cab792149e876b981"
+    },
+    {
+      "id": "payoff",
+      "start_frame": 266,
+      "end_frame": 322,
+      "expected": "Now the deficit is visible.",
+      "recognized": "Now the deficit is visible.",
+      "token_similarity": 1.0,
+      "exact_token_match": true,
+      "word_count": 5,
+      "first_word_seconds": 0,
+      "tail_seconds": 0.487,
+      "energy": {
+        "peak_dbfs": -2.02,
+        "rms_dbfs": -19.18,
+        "clipped_samples": 0
+      },
+      "wav_sha256": "cbe04c947e485e815e71fd0a5f62530d6dfcc0abda41a15024217467587ad8ff"
+    },
+    {
+      "id": "takeaway",
+      "start_frame": 322,
+      "end_frame": 396,
+      "expected": "Choose the operation that matches your goal.",
+      "recognized": "Choose the operation that matches your goal.",
+      "token_similarity": 1.0,
+      "exact_token_match": true,
+      "word_count": 7,
+      "first_word_seconds": 0,
+      "tail_seconds": 0.427,
+      "energy": {
+        "peak_dbfs": -2.05,
+        "rms_dbfs": -22.26,
+        "clipped_samples": 0
+      },
+      "wav_sha256": "bb693f7404cb6e8edac687167afacea25ea64893275e7cbd6cae2c1e8bfec38d"
+    }
+  ],
+  "caption_cues": 9,
+  "recognized_words": 36,
+  "all_exact_token_matches": true,
+  "asr_screen_pass": true,
+  "energy": {
+    "peak_dbfs": -2.01,
+    "rms_dbfs": -19.15,
+    "clipped_samples": 0
+  },
+  "human_listening_approved": false,
+  "rights_approved": false,
+  "visual_sync_reviewed": false,
+  "release_authorized": false
+}

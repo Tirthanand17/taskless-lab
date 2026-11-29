@@ -1,0 +1,75 @@
+{
+  "schema": "FLOWMINUTE_B1_RETENTION_FIRST_V1",
+  "episode_id": "fm_20261201_partition_text_short",
+  "format": "short",
+  "series": "python_automation",
+  "duration_seconds": 13.466666666666667,
+  "title": "Python partition Splits Only at the First Separator",
+  "viewer_problem": "Unexpected result from a real software operation",
+  "viewer_promise": "See the actual operation and verify its effect",
+  "source_url": "https://docs.python.org/3/library/stdtypes.html#str.partition",
+  "demo": {
+    "mode": "real_software_capture",
+    "application": "Python terminal",
+    "fixture_only": true,
+    "recording_provenance": "first_party_executed_software",
+    "local_only": true
+  },
+  "approval": {
+    "owner_watched_exact_video": false,
+    "rights_reviewed": false,
+    "facts_reviewed": false,
+    "release_signed": false,
+    "youtube_scheduled": false
+  },
+  "beats": [
+    {
+      "role": "hook",
+      "start_seconds": 0.0,
+      "end_seconds": 1.8333333333333333,
+      "visual_evidence": "actual_executed_software_frame",
+      "spoken_purpose": "Regular split gives three pieces.",
+      "action_or_result": "Inspect hook result."
+    },
+    {
+      "role": "demonstration",
+      "start_seconds": 1.8333333333333333,
+      "end_seconds": 4.3,
+      "visual_evidence": "actual_executed_software_frame",
+      "spoken_purpose": "Input has two colons.",
+      "action_or_result": "Inspect demonstration result."
+    },
+    {
+      "role": "cause",
+      "start_seconds": 4.3,
+      "end_seconds": 6.833333333333333,
+      "visual_evidence": "actual_executed_software_frame",
+      "spoken_purpose": "Split uses every match.",
+      "action_or_result": "Inspect cause result."
+    },
+    {
+      "role": "fix",
+      "start_seconds": 6.833333333333333,
+      "end_seconds": 9.233333333333333,
+      "visual_evidence": "actual_executed_software_frame",
+      "spoken_purpose": "Partition uses the first match.",
+      "action_or_result": "Inspect fix result."
+    },
+    {
+      "role": "payoff",
+      "start_seconds": 9.233333333333333,
+      "end_seconds": 10.766666666666667,
+      "visual_evidence": "actual_executed_software_frame",
+      "spoken_purpose": "The remainder is preserved.",
+      "action_or_result": "Inspect payoff result."
+    },
+    {
+      "role": "takeaway",
+      "start_seconds": 10.766666666666667,
+      "end_seconds": 13.466666666666667,
+      "visual_evidence": "actual_executed_software_frame",
+      "spoken_purpose": "Missing separators give empty parts.",
+      "action_or_result": "Inspect takeaway result."
+    }
+  ]
+}

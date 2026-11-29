@@ -464,3 +464,15 @@ python render_generic_rc13p3.py --topic union_duplicates --day 2026-12-01 --fold
 python audit_gdi_union_rc13.py --source <December-1-selection> --folder <lesson> --capture <capture> --render <render> --output <new-audit>
 ```
 See RC13_CAPTURE_RECOVERY_QA.json and RC13_UNION_GDI_AUDIT_QA.json. Review only.
+
+## RC13 phase 4 — December 1 direct-render review batch
+
+run_direct_rc13.py integrates the recovered dedicated-window capture and direct animation renderer for the two December 1 Shorts. It verifies the immutable selection, explicitly simplified spoken scripts, actual fixture results, narration, capture, renderer dependencies, creative/Windows receipt and exact MP4 identity. It adopts the previously audited extended UNION landscape export by exact hash without altering that video. New capture_gdi_rc13p4.py restores the unique disposable console before geometry measurement and performs bounded post-allocation readiness checks; the recording still rejects any mid-capture minimization. Historical capture_gdi_rc13.py is unchanged.
+
+Initial Counter runs failed due to minimization before allocation, after allocation and after 24 recorded frames. Their evidence is retained locally. The standalone retry succeeded; a fresh recovery workspace explicitly copied and reverified the Counter's three completed stages. Partition's three stages were generated inside the runner on the actual completed run. Both new Shorts have six exact narration scenes (36 recognized words each), 396 and 404 native 1080x1920 frames at 30fps, 41.67ms maximum capture timing deviation, zero blank frames/retries, zero clipped audio samples, full decode and six animation checks each. Both contact sheets inspected. The final batch includes 3697 video frames, three distinct topic/capture/narration/video identities, and the existing UNION 2897-frame video. Restart verified all six Short stages and adopted UNION, reproducing the identical batch report hash. Three stages generated inside the successful integrated run, three recovered and one previously verified landscape video adopted. This is not a clean unattended run; the runner is specific to the December 1 selection and recovery needs explicit operator intervention. Mid-capture minimization remains a risk. Static panel space, partially cropped redundant console headings and short duration remain design limitations. Human playback, complete live channel inventory and release approval remain open. No new uploads or schedules.
+
+Run with the existing December 1 selection, extended UNION workspace, assets and FFmpeg:
+```powershell
+python run_direct_rc13.py --source <selection-folder> --workspace <review-workspace> --union <extended-union-folder> --assets <kokoro-assets> --ffmpeg <ffmpeg>
+```
+The successful recovery used --recover-from <prior-failed-workspace> containing verified standalone Counter artifacts. Resume without that option. Review manifest RC13_BATCH_QA.json; committed copy RC13_DEC01_BATCH_QA.json. No publishing.

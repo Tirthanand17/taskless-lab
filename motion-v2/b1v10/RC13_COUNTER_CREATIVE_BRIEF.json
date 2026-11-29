@@ -1,0 +1,75 @@
+{
+  "schema": "FLOWMINUTE_B1_RETENTION_FIRST_V1",
+  "episode_id": "fm_20261201_counter_difference_short",
+  "format": "short",
+  "series": "python_automation",
+  "duration_seconds": 13.2,
+  "title": "Python Counter Subtraction Can Hide Negative Counts",
+  "viewer_problem": "Unexpected result from a real software operation",
+  "viewer_promise": "See the actual operation and verify its effect",
+  "source_url": "https://docs.python.org/3/library/collections.html#collections.Counter",
+  "demo": {
+    "mode": "real_software_capture",
+    "application": "Python terminal",
+    "fixture_only": true,
+    "recording_provenance": "first_party_executed_software",
+    "local_only": true
+  },
+  "approval": {
+    "owner_watched_exact_video": false,
+    "rights_reviewed": false,
+    "facts_reviewed": false,
+    "release_signed": false,
+    "youtube_scheduled": false
+  },
+  "beats": [
+    {
+      "role": "hook",
+      "start_seconds": 0.0,
+      "end_seconds": 1.5,
+      "visual_evidence": "actual_executed_software_frame",
+      "spoken_purpose": "The deficit is missing.",
+      "action_or_result": "Inspect hook result."
+    },
+    {
+      "role": "demonstration",
+      "start_seconds": 1.5,
+      "end_seconds": 3.6333333333333333,
+      "visual_evidence": "actual_executed_software_frame",
+      "spoken_purpose": "Two minus five.",
+      "action_or_result": "Inspect demonstration result."
+    },
+    {
+      "role": "cause",
+      "start_seconds": 3.6333333333333333,
+      "end_seconds": 6.8,
+      "visual_evidence": "actual_executed_software_frame",
+      "spoken_purpose": "The operator keeps positive results.",
+      "action_or_result": "Inspect cause result."
+    },
+    {
+      "role": "fix",
+      "start_seconds": 6.8,
+      "end_seconds": 8.866666666666667,
+      "visual_evidence": "actual_executed_software_frame",
+      "spoken_purpose": "The method retains negative counts.",
+      "action_or_result": "Inspect fix result."
+    },
+    {
+      "role": "payoff",
+      "start_seconds": 8.866666666666667,
+      "end_seconds": 10.733333333333333,
+      "visual_evidence": "actual_executed_software_frame",
+      "spoken_purpose": "A negative count remains.",
+      "action_or_result": "Inspect payoff result."
+    },
+    {
+      "role": "takeaway",
+      "start_seconds": 10.733333333333333,
+      "end_seconds": 13.2,
+      "visual_evidence": "actual_executed_software_frame",
+      "spoken_purpose": "Select the correct operation.",
+      "action_or_result": "Inspect takeaway result."
+    }
+  ]
+}
