@@ -1,0 +1,163 @@
+[
+  {
+    "id": "strip_suffix",
+    "day": "2026-12-06",
+    "format": "short",
+    "title": "Python rstrip can remove more than a file suffix",
+    "aliases": [
+      "rstrip suffix",
+      "removesuffix filename",
+      "strip character set"
+    ],
+    "source_url": "https://docs.python.org/3.11/library/stdtypes.html#str.rstrip",
+    "score": [
+      5,
+      5,
+      5
+    ],
+    "input": "report.txt",
+    "op": "strip_suffix",
+    "head": [
+      "Unexpected result",
+      "Original filename",
+      "Character set",
+      "Remove exact suffix",
+      "Compare results",
+      "Keep the name"
+    ],
+    "spoken": [
+      "The filename loses a letter.",
+      "Start with this text file.",
+      "Strip removes matching characters from the end.",
+      "Remove the exact suffix instead.",
+      "The original name stays intact.",
+      "Use the right method for suffixes."
+    ],
+    "notes": [
+      "The result loses more than the extension.",
+      "The sample ends in dot txt.",
+      "Strip tests characters rather than a complete suffix.",
+      "Remove a literal suffix with removesuffix.",
+      "The intended base name is preserved.",
+      "Choose exact suffix removal for filenames."
+    ],
+    "alternatives": [
+      "Watch the missing letter.",
+      "This is the original file name.",
+      "Matching characters can disappear from the end.",
+      "Remove only the complete ending.",
+      "Compare both results on screen.",
+      "Choose exact removal for file names."
+    ]
+  },
+  {
+    "id": "rank_ties",
+    "day": "2026-12-06",
+    "format": "long",
+    "title": "SQL ranking: why tied scores leave gaps",
+    "aliases": [
+      "rank ties",
+      "dense rank gaps",
+      "sql ranking functions"
+    ],
+    "source_url": "https://www.sqlite.org/windowfunctions.html",
+    "score": [
+      5,
+      5,
+      5
+    ],
+    "input": [
+      100,
+      100,
+      80
+    ],
+    "op": "rank_ties",
+    "head": [
+      "Ranking surprise",
+      "Three scores",
+      "Rank leaves gaps",
+      "Dense rank",
+      "Compare ranks",
+      "Choose deliberately"
+    ],
+    "spoken": [
+      "Two equal scores share first place.",
+      "Imagine a small leaderboard with three scores. Two players have one hundred points, and the third player has eighty points. We will run an actual query against this local table.",
+      "The rank function assigns the same rank to rows with equal ordering values. The next distinct score gets third place because two rows came before it. That is why second place is missing from the result.",
+      "Dense rank works differently. It counts the distinct peer groups rather than leaving a gap after a tie. We can run a second query against the very same table and compare the positions.",
+      "The first two scores both receive rank one. With ordinary rank, the last score receives three. With dense rank, the last score receives two. Notice that we did not change the underlying scores at all.",
+      "Choose rank when the number of preceding rows matters. Choose dense rank when consecutive positions for distinct scores are what you need. Always define the window ordering to match the meaning of your leaderboard."
+    ],
+    "notes": [
+      "Tied scores share a position.",
+      "Use the same three scores in both queries.",
+      "Rank counts preceding rows, producing a gap after a tie.",
+      "Dense rank counts distinct peer groups.",
+      "Both methods preserve the original scores.",
+      "Select the function based on the ranking rule."
+    ],
+    "alternatives": [
+      "Equal scores share first place.",
+      "The local table has three scores. The two highest scores are equal, and the final score is lower. Both examples use exactly the same rows.",
+      "Ordinary rank leaves a gap after equal scores. Two rows share the first position, so the next distinct score has position three rather than position two.",
+      "Dense rank also gives equal scores the same position. But it counts groups of equal scores, so the next distinct score gets position two instead of position three.",
+      "Compare the two outputs. The first group has position one in both queries. The lower score has position three in the first query and position two in the second query.",
+      "Use ordinary rank when you need gaps after ties. Use dense rank when distinct score groups should have consecutive positions. The window ordering determines which rows are peers."
+    ]
+  },
+  {
+    "id": "groupby_runs",
+    "day": "2026-12-06",
+    "format": "short",
+    "title": "Python groupby groups adjacent runs, not all equal values",
+    "aliases": [
+      "itertools groupby",
+      "groupby adjacent runs",
+      "groupby consecutive keys"
+    ],
+    "source_url": "https://docs.python.org/3.11/library/itertools.html#itertools.groupby",
+    "score": [
+      5,
+      5,
+      5
+    ],
+    "input": [
+      "A",
+      "B",
+      "A"
+    ],
+    "op": "groupby_runs",
+    "head": [
+      "Three groups?",
+      "Input order",
+      "Consecutive runs",
+      "Sort first",
+      "Two groups",
+      "Order matters"
+    ],
+    "spoken": [
+      "Why does this make three groups?",
+      "The first and last values match.",
+      "Only consecutive matches share a group.",
+      "Sort the data before grouping by value.",
+      "Now equal values appear together.",
+      "Remember that grouping follows the input order."
+    ],
+    "notes": [
+      "Identical values can be separate runs.",
+      "The input has two separate A values.",
+      "A new group starts when the key changes.",
+      "Sorting puts equal keys next to each other.",
+      "This fixture now has two groups.",
+      "Sort only when changing order is acceptable."
+    ],
+    "alternatives": [
+      "Look at these three groups.",
+      "The same value appears at both ends.",
+      "A group ends when the key changes.",
+      "Sort first when order can change.",
+      "The matching values now sit together.",
+      "This operation groups neighboring equal keys."
+    ]
+  }
+]

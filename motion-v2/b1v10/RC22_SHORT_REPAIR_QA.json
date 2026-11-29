@@ -1,0 +1,27 @@
+{
+  "schema": "FLOWMINUTE_RC22_MULTI_SCENE_REPAIR_V1",
+  "day": "2026-12-06",
+  "topic": "strip_suffix",
+  "source_sha256": "491e5fea872fe2ad0ccd667f6982a8d327f68f297457f1d51c6a6dee6005a5db",
+  "selection_sha256": "626ba7bdc6ed23d91777d0a63a38f1806beac09b61d78695872f9ed19028a11e",
+  "original_report_sha256": "4a3a8d769cbfae5449f4883fa0ecd966279ab4f6d655740bb654856771254c2b",
+  "topic_sha256": "f6d69ad429d6edf25804966724f396a05b9c2f8140f7a90ed2c0f881a52dc516",
+  "spec_sha256": "107ab57d29081d86b62a1eaea640d7062df09a287673f0870736fd5f7a8a8263",
+  "derived_report_sha256": "e21af596eed4d2db751e42412479ce0040c07a39a2a2b131967f6c14f3262f60",
+  "repairs": [
+    {
+      "index": 0,
+      "role": "hook",
+      "text": "Watch the missing letter.",
+      "report_sha256": "9e47dd253348e59eca7b999db6de88f9515896766ba310a63d387777b2f46be1"
+    }
+  ],
+  "preserved_scene_hashes": [
+    "814e128e4b6cc585446c9120d99847646d4994b6707777b16ae86decf3256f86",
+    "d46f21e3cb1002931f83e1624ac3682e3437fd75749d0e0f40bc14b800d65aa1",
+    "511b30585feb4db383dad888aeae2f68b1981e4577aac0370e80c952fefaeb3a",
+    "75c7ea31c985030ea341ba311b1c69266a44fc53c880012877dd8905f277964c",
+    "5d9de0c7a44a5cbc63710d5ee8bd9a21ad5b988c3b9ae73c6d1f2cfc7991dd0e"
+  ],
+  "release_authorized": false
+}

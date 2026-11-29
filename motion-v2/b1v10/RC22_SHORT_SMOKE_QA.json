@@ -1,0 +1,13 @@
+{
+  "topic": "strip_suffix",
+  "format": "short",
+  "episode_id": "fm_20261206_strip_suffix_short",
+  "frames": 362,
+  "duration_seconds": 12.066666666666666,
+  "video_sha256": "cb2bce23d23029141c7a8bf1a685037568c02ae4185a41b457cb45ae7827253d",
+  "capture_sha256": "475e09d6a95c120a8420501999e6db0415ec6d90774f9e40e184521a89be7ab3",
+  "narration_sha256": "49e0025c2d90a49b0915970458e2ae054f79eb0aeb4bc64feeebfb4b589dc266",
+  "render_report_sha256": "4c7fb64b9fdf88e3be3a5416f9c13c7963e19257bb0c2162284d257ab4afa123",
+  "video_relative_path": "rc22-short-smoke-repair/render/NEW_DAILY_SHORT_REVIEW.mp4",
+  "release_authorized": false
+}

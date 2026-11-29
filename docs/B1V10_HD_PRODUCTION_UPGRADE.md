@@ -174,3 +174,7 @@ December 4 scheduled job verified two of three outputs; 291-frame repaired narra
 ## RC21 reconciliation and review handoff
 
 Recovered Dec 4 queue reconciled with exact media hashes and original failure evidence, repeat invocation verified. Three unsigned review packages generated; queue health reports one remaining fresh registered date. Twelve targeted regression tests passed. Continuous replenishment, fresh unattended queue completion, live inventory and protected approval/release remain open.
+
+## RC22 replenishment and credential recovery path
+
+Three new source-backed December 6 topics registered, 203 historical/reserved records screened, actual first Short recovered from ASR rejection and technically verified. Two fresh queue batches, six topics. 31 targeted and inventory tests passed. Protected read-only RC22 OAuth diagnostic workflow and owner runbook added; actual reauthorization, main integration and full unattended production remain open. No publishing.

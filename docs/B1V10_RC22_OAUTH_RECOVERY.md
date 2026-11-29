@@ -1,0 +1,10 @@
+# RC22 owner OAuth recovery (read-only first)
+
+Actual historical blocker: RC19 OAuthRefreshError, corroborated by the November 16 protected owner audit. The specific Google server error reason and OAuth app status were not observed. Do not assume the token failed because of seven-day expiry. Google documents several causes including revocation, inactivity and external apps in Testing (seven-day token expiry for most scopes). Sources: https://developers.google.com/identity/protocols/oauth2 and https://developers.google.com/identity/protocols/oauth2/native-app .
+
+1. Owner verifies the OAuth client's correct Google Cloud project and consent-screen status, and reconnects the intended FlowMinute Lab channel through Google's official browser consent flow. Use the existing authorized client and required scopes; do not blindly change app publishing status, bypass verification or grant unrelated permissions.
+2. Put the renewed authorized-user credential in the existing protected GitHub environment secret YOUTUBE_TOKEN_JSON, via repository settings only. Never share it in chat, commits, logs or artifacts. For local diagnostics, use an isolated Python venv outside the repo instead of installing conflicting dependencies globally.
+3. Once reviewed and merged to protected main, dispatch the new flowminute-rc22-owner-inventory workflow with a registered future date. It requires the existing read-only enable flag, forces PUBLISH_ENABLED=false, verifies exact channel identity and exhaustively reads upload states. It fails closed on incomplete inventory, stale dates or authorization problems. No write action is exposed.
+4. Refresh errors require owner reauthorization; HTTP 403 requires scope/API/quota diagnosis; 429/5xx/transport requires a bounded later read-only check. Successful readback is not release approval. Independent exact-media approval and protected main artifact transport remain mandatory.
+
+The new workflow is not yet on main and has not used live credentials. No token or Google Cloud configuration changed in RC22.

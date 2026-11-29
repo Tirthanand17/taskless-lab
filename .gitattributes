@@ -1,3 +1,5 @@
 autopilot/branch1_monotonic_capture_rc16.py -text
 autopilot/branch1_monotonic_capture_rc17.py -text
 autopilot/branch1_monotonic_capture_rc19.py -text
+autopilot/branch1_monotonic_capture_rc22.py -text
+autopilot/branch1_ops_inventory_rc22.py -text

@@ -1,0 +1,232 @@
+{
+  "schema": "FLOWMINUTE_RC18_REVIEW_QUEUE_V1",
+  "review_only": true,
+  "reserved": [
+    {
+      "id": "strip_chars",
+      "title": "Python strip Can Remove More Than You Expect",
+      "aliases": [
+        "str strip",
+        "strip characters",
+        "removeprefix",
+        "strip prefix"
+      ]
+    },
+    {
+      "id": "bounded_deque",
+      "title": "Keep Only the Latest Three Items With Python deque",
+      "aliases": [
+        "bounded deque",
+        "deque maxlen",
+        "recent three items",
+        "rolling queue"
+      ]
+    },
+    {
+      "id": "counter_difference",
+      "title": "Python Counter Subtraction Can Hide Negative Counts",
+      "aliases": [
+        "counter subtraction",
+        "counter subtract",
+        "negative counts",
+        "collections counter"
+      ]
+    },
+    {
+      "id": "partition_text",
+      "title": "Python partition Splits Only at the First Separator",
+      "aliases": [
+        "str partition",
+        "partition separator",
+        "first separator",
+        "string partition"
+      ]
+    },
+    {
+      "id": "count_missing",
+      "title": "SQL COUNT: Why Your Report Misses Rows",
+      "aliases": [
+        "count null",
+        "count column",
+        "count star",
+        "sql count"
+      ]
+    },
+    {
+      "id": "union_duplicates",
+      "title": "SQL UNION Can Remove Real Transactions",
+      "aliases": [
+        "union all",
+        "sql union",
+        "union duplicate",
+        "compound select"
+      ]
+    },
+    {
+      "id": "zip_mismatch",
+      "title": "Python zip can silently drop items",
+      "aliases": [
+        "zip strict",
+        "zip truncation",
+        "zip silently",
+        "zip shortest"
+      ]
+    },
+    {
+      "id": "sum_empty",
+      "title": "SQL SUM returns NULL instead of zero",
+      "aliases": [
+        "sum null",
+        "sql sum",
+        "sqlite total",
+        "empty sum"
+      ]
+    },
+    {
+      "id": "dict_none",
+      "title": "Python dict.get cannot distinguish missing from None",
+      "aliases": [
+        "dict get",
+        "missing key",
+        "dict none",
+        "dictionary get"
+      ]
+    },
+    {
+      "id": "all_empty",
+      "title": "Python all returns True for empty input",
+      "aliases": [
+        "all empty",
+        "empty iterable",
+        "vacuous truth"
+      ]
+    },
+    {
+      "id": "left_join_filter",
+      "title": "SQL LEFT JOIN loses unmatched rows after WHERE",
+      "aliases": [
+        "left join where",
+        "left join filter",
+        "outer join filter",
+        "left join on"
+      ]
+    },
+    {
+      "id": "list_shared_rows",
+      "title": "Python list multiplication shares nested rows",
+      "aliases": [
+        "list multiplication",
+        "nested list alias",
+        "list repetition",
+        "shared rows"
+      ]
+    }
+  ],
+  "jobs": [
+    {
+      "day": "2026-12-04",
+      "adapter": "rc19",
+      "anchor": "RC19_SELECTION_20261204.json",
+      "anchor_sha256": "f94b488f806f93427fe5f4b9754dac7cce51b1574d0fd0844b88753f5774fea8",
+      "topics": [
+        {
+          "id": "sort_numeric_text",
+          "title": "Python sorted puts 10 before 2 when values are text",
+          "aliases": [
+            "lexicographic sort",
+            "numeric strings",
+            "sort strings numerically"
+          ]
+        },
+        {
+          "id": "not_in_null",
+          "title": "SQL NOT IN with NULL can return no records",
+          "aliases": [
+            "not in null",
+            "not exists null",
+            "sql not in"
+          ]
+        },
+        {
+          "id": "round_even",
+          "title": "Python round chooses even integer at exact ties",
+          "aliases": [
+            "ties to even",
+            "bankers rounding",
+            "python round"
+          ]
+        }
+      ]
+    },
+    {
+      "day": "2026-12-05",
+      "adapter": "rc19",
+      "anchor": "RC19_SELECTION_20261205.json",
+      "anchor_sha256": "ffbdef28c6487a58ca9ee7da2fc4242b5768a0f59278b449db339f5faefbb2cd",
+      "topics": [
+        {
+          "id": "eager_default",
+          "title": "Python setdefault evaluates its default early",
+          "aliases": [
+            "setdefault eager",
+            "setdefault default",
+            "eager default"
+          ]
+        },
+        {
+          "id": "having_groups",
+          "title": "SQL HAVING filters groups after aggregation",
+          "aliases": [
+            "having versus where",
+            "sql having",
+            "group filter"
+          ]
+        },
+        {
+          "id": "chain_compare",
+          "title": "Python chained comparisons are not left grouped comparisons",
+          "aliases": [
+            "chained comparison",
+            "comparison chain",
+            "python comparison chain"
+          ]
+        }
+      ]
+    },
+    {
+      "day": "2026-12-06",
+      "adapter": "rc22",
+      "anchor": "RC22_SELECTION_20261206.json",
+      "anchor_sha256": "626ba7bdc6ed23d91777d0a63a38f1806beac09b61d78695872f9ed19028a11e",
+      "topics": [
+        {
+          "id": "strip_suffix",
+          "title": "Python rstrip can remove more than a file suffix",
+          "aliases": [
+            "rstrip suffix",
+            "removesuffix filename",
+            "strip character set"
+          ]
+        },
+        {
+          "id": "rank_ties",
+          "title": "SQL ranking: why tied scores leave gaps",
+          "aliases": [
+            "rank ties",
+            "dense rank gaps",
+            "sql ranking functions"
+          ]
+        },
+        {
+          "id": "groupby_runs",
+          "title": "Python groupby groups adjacent runs, not all equal values",
+          "aliases": [
+            "itertools groupby",
+            "groupby adjacent runs",
+            "groupby consecutive keys"
+          ]
+        }
+      ]
+    }
+  ]
+}

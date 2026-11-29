@@ -1,0 +1,191 @@
+{
+  "version": "1.0.0-rc22",
+  "day": "2026-12-06",
+  "history_rows": 203,
+  "historical_duplicates": 0,
+  "source_sha256": "c38c034b3681fb7da98f93f86cb9ce9fa0130261b4334e34724629092311a7bf",
+  "bank_sha256": "ad24413154a95cd1e314e94af39a7ce11c5b721ab4444c8332f8c2e308d70bb9",
+  "selected": [
+    {
+      "topic": "strip_suffix",
+      "title": "Python rstrip can remove more than a file suffix",
+      "format": "short",
+      "slot": "short_am",
+      "source_url": "https://docs.python.org/3.11/library/stdtypes.html#str.rstrip",
+      "topic_sha256": "2506edc254b407ca190568426c48a5980e4aec57dcfbc16b303a72f52c2fabb5",
+      "spec_sha256": "77f34b548494aff2b2b2325eeef26792ed187cb8c84e5d70c25a0707c1a53684",
+      "experiment_sha256": "015aeb04a80daccd3a350f42a7872c84a7673fc0efe2d675fc6b759f74225fe9",
+      "experiment": [
+        {
+          "command": "x.rstrip('.txt')",
+          "result": "repor"
+        },
+        {
+          "command": "x",
+          "result": "report.txt"
+        },
+        {
+          "command": "sorted(set('.txt'))",
+          "result": [
+            ".",
+            "t",
+            "x"
+          ]
+        },
+        {
+          "command": "x.removesuffix('.txt')",
+          "result": "report"
+        },
+        {
+          "command": "rstrip / removesuffix",
+          "result": [
+            "repor",
+            "report"
+          ]
+        },
+        {
+          "command": "x.endswith('.txt')",
+          "result": true
+        }
+      ]
+    },
+    {
+      "topic": "rank_ties",
+      "title": "SQL ranking: why tied scores leave gaps",
+      "format": "long",
+      "slot": "long",
+      "source_url": "https://www.sqlite.org/windowfunctions.html",
+      "topic_sha256": "e6cdab1b2ea5d16352bd0a00e38c083c5f2bcac45e72b564237568fca0e5f034",
+      "spec_sha256": "cbda88f0cdd097c75f69ab037c44ba8215080bc5783f920a4c8c78972a4fa3b1",
+      "experiment_sha256": "d3352e6182cb2e2c2606c730b07c2f76a3d1dbd0c36a198ba522f27df9d61cce",
+      "experiment": [
+        {
+          "command": "rank() OVER(ORDER BY score DESC)",
+          "result": [
+            1,
+            1,
+            3
+          ]
+        },
+        {
+          "command": "SELECT score FROM s ORDER BY score DESC",
+          "result": [
+            100,
+            100,
+            80
+          ]
+        },
+        {
+          "command": "rank positions",
+          "result": [
+            1,
+            1,
+            3
+          ]
+        },
+        {
+          "command": "dense_rank() OVER(ORDER BY score DESC)",
+          "result": [
+            1,
+            1,
+            2
+          ]
+        },
+        {
+          "command": "rank / dense rank",
+          "result": [
+            [
+              1,
+              1,
+              3
+            ],
+            [
+              1,
+              1,
+              2
+            ]
+          ]
+        },
+        {
+          "command": "SELECT count(*) FROM s",
+          "result": 3
+        }
+      ]
+    },
+    {
+      "topic": "groupby_runs",
+      "title": "Python groupby groups adjacent runs, not all equal values",
+      "format": "short",
+      "slot": "short_pm",
+      "source_url": "https://docs.python.org/3.11/library/itertools.html#itertools.groupby",
+      "topic_sha256": "d8e7f85b7cea613fa65f9de4b20b2d98f208c52e144136789435c8f96b89657d",
+      "spec_sha256": "43f224f82bf2e7b3c4a8bfe680f54fbb25e4a20b34796986ea85621edcd02a23",
+      "experiment_sha256": "fd085ce38ca257480800ad91ce057fec330df81733b97d334df0a04f9d8612f9",
+      "experiment": [
+        {
+          "command": "groups(x)",
+          "result": [
+            [
+              "A",
+              1
+            ],
+            [
+              "B",
+              1
+            ],
+            [
+              "A",
+              1
+            ]
+          ]
+        },
+        {
+          "command": "x",
+          "result": [
+            "A",
+            "B",
+            "A"
+          ]
+        },
+        {
+          "command": "group keys",
+          "result": [
+            "A",
+            "B",
+            "A"
+          ]
+        },
+        {
+          "command": "sorted(x)",
+          "result": [
+            "A",
+            "A",
+            "B"
+          ]
+        },
+        {
+          "command": "groups(sorted(x))",
+          "result": [
+            [
+              "A",
+              2
+            ],
+            [
+              "B",
+              1
+            ]
+          ]
+        },
+        {
+          "command": "group counts",
+          "result": [
+            3,
+            2
+          ]
+        }
+      ]
+    }
+  ],
+  "live_inventory_complete": false,
+  "release_authorized": false
+}
