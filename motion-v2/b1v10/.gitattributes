@@ -415,3 +415,8 @@ RC19_SORT_TAKEAWAY_REPLACEMENT_QA.json -text
 RC19_OAUTH_QA.json -text
 cover_revision_rc19.py -text
 RC19_COVER_REVISION_QA.json -text
+
+repair_multi_rc20.py -text
+batch_recovery_rc20.py -text
+review_queue_rc20.py -text
+test_rc20_recovery.py -text

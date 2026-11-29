@@ -166,3 +166,7 @@ RC18 fresh task result: actual unattended three-video regression completed, two 
 ## RC19 multi-day fresh queue
 
 Two date-bound research selections registered, actual nonempty scheduled job launched, multi-scene audio recovery verified with exact PCM and ASR, 15-candidate inventory guard. Full fresh production outcome pending; real OAuth refresh failed. No release.
+
+## RC20 recovery preflight
+
+December 4 scheduled job verified two of three outputs; 291-frame repaired narration failed the existing capture minimum. Versioned multi-scene recovery now checks duration before capture and uses equivalent longer sorting narration. Eight targeted tests passed. Full recovered batch, queue reconciliation, live OAuth and signed handoff remain open until independently verified. No release.
