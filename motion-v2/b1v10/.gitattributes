@@ -420,3 +420,4 @@ repair_multi_rc20.py -text
 batch_recovery_rc20.py -text
 review_queue_rc20.py -text
 test_rc20_recovery.py -text
+RC20_DEC04_BATCH_QA.json -text
