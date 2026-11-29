@@ -124,3 +124,7 @@ Six researched bounded candidates, two disjoint date selections and one newly ge
 ## RC12 phase 3
 
 Complete November 30 generic review batch, explicit narration revisions, restartable runner and exact resume verified. RC12_GENERIC_BATCH_QA.json. Live inventory, richer visual storytelling, finite pool replenishment, unattended scheduling and release approval remain.
+
+## RC13 phase 1
+
+Animated results on all three November 30 review exports; exact audio retained, 18 entrance-motion and 21 sampled source/caption checks passed. Corrected RC12 overlay-coordinate metadata in new reports only. RC13_ANIMATED_BATCH_QA.json. New renderer integration, richer pacing, live inventory, unattended scheduling and release approval remain open.

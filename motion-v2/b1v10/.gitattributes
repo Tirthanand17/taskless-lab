@@ -223,3 +223,10 @@ RC12_DEQUE_CAPTURE_QA.json -text
 RC12_DEQUE_SHORT_QA.json -text
 RC12_DEQUE_CREATIVE_BRIEF.json -text
 RC12_DEQUE_CAPTURE_RECEIPT.json -text
+animate_results_rc13.py -text
+audit_animation_rc13.py -text
+test_animation_rc13.py -text
+RC13_STRIP_ANIMATION_QA.json -text
+RC13_COUNT_ANIMATION_QA.json -text
+RC13_DEQUE_ANIMATION_QA.json -text
+RC13_ANIMATED_BATCH_QA.json -text

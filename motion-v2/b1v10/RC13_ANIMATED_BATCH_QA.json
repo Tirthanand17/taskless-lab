@@ -1,0 +1,49 @@
+{
+  "version": "1.0.0-rc13-phase1",
+  "day": "2026-11-30",
+  "prior_batch_sha256": "c555047fb60b8dc842880b7fb2d65bf066c51f6c1f0df7478d585e2e3a3c889f",
+  "audit_source_sha256": "ea498880d8ad324c0018880214e84a285b02490cf02745781709c581d2f70985",
+  "slots": [
+    {
+      "topic": "strip_chars",
+      "format": "short",
+      "frames": 415,
+      "video_relative_path": "strip_chars/animation-rc13/RC13_ANIMATED_SHORT.mp4",
+      "video_sha256": "8f63a1f72cdf1c21e7e3e097b2754b6137dbbef40c011d46a802af32bbbe587c",
+      "animation_report_sha256": "7e46b3fba7536405574a8dbbc414bb0d00f09fe64d13e89705f95f21a176f3fb",
+      "prior_video_sha256": "c1e8965dddb6bf989e572c77e1b5d75d6bcfa2f635dd44a54108e634f2a6a9c2",
+      "release_authorized": false,
+      "disposition": "HOLD_NOT_SCHEDULED"
+    },
+    {
+      "topic": "count_missing",
+      "format": "long",
+      "frames": 1416,
+      "video_relative_path": "count_missing/animation-rc13/RC13_ANIMATED_LONG.mp4",
+      "video_sha256": "eabba5f8c78e8aa306b294cc68efa0a7814bfd865816ba648f69f1f88525ea05",
+      "animation_report_sha256": "96bc22073f51761bb5250e656f60f10cab906e4a7ce0bdfdab2fd9072552ba73",
+      "prior_video_sha256": "7e0396dfe6e94f1d89622fe1e80a766ae9205a2399fb3e0faee4b7a1a2475a74",
+      "release_authorized": false,
+      "disposition": "HOLD_NOT_SCHEDULED"
+    },
+    {
+      "topic": "bounded_deque",
+      "format": "short",
+      "frames": 396,
+      "video_relative_path": "bounded_deque/animation-rc13/RC13_ANIMATED_SHORT.mp4",
+      "video_sha256": "99df40a3991f97fb3a53ec2826761dba7a66d3e79b4d8c4995f9eb69761b0648",
+      "animation_report_sha256": "ace562b2ee51d97107701eff6132f0791b97666daa3e74461f5f58df4a926d54",
+      "prior_video_sha256": "8583db985e224b5b62a39bcc7d9d3ce3cf0bdc8c2b05b25d9d696516c6b63681",
+      "release_authorized": false,
+      "disposition": "HOLD_NOT_SCHEDULED"
+    }
+  ],
+  "verified_frames": 2227,
+  "motion_checks": 18,
+  "sampled_source_checks": 21,
+  "release_ready_count": 0,
+  "live_inventory_complete": false,
+  "scheduler_verified": false,
+  "youtube_uploads": 0,
+  "youtube_schedules": 0
+}

@@ -1,0 +1,128 @@
+{
+  "version": "1.0.0-rc13-phase1",
+  "topic": "count_missing",
+  "format": "long",
+  "prior_batch_sha256": "c555047fb60b8dc842880b7fb2d65bf066c51f6c1f0df7478d585e2e3a3c889f",
+  "prior_report_sha256": "3620bc18ef94c9b40cef3784070625f84a41f91a75cbe8cf5409e5c6fd9acb49",
+  "prior_sha256": "7e0396dfe6e94f1d89622fe1e80a766ae9205a2399fb3e0faee4b7a1a2475a74",
+  "capture_sha256": "f02a77e9b9156e60f74983913f4b539246fe93c359ca10b09c07e8ac9b206b3e",
+  "source_sha256": "e526ab9e1c2f6dd27c82146cc42e129e3790ac428bf1c44cb9b760f7f23361be",
+  "video_sha256": "eabba5f8c78e8aa306b294cc68efa0a7814bfd865816ba648f69f1f88525ea05",
+  "resolution": [
+    1920,
+    1080
+  ],
+  "frames": 1416,
+  "fps": 30,
+  "audio": {
+    "decoded_samples": 2265600,
+    "clipped_samples": 0,
+    "loudness": {
+      "input_i": -16.53,
+      "input_tp": -1.96,
+      "input_lra": 1.6
+    }
+  },
+  "pcm_identical": true,
+  "source_rect": [
+    208,
+    350,
+    776,
+    440
+  ],
+  "prior_reported_rect": [
+    208,
+    882,
+    776,
+    440
+  ],
+  "panel_rect": [
+    1120,
+    294,
+    704,
+    510
+  ],
+  "event_starts_frames": [
+    0,
+    18,
+    68,
+    383,
+    593,
+    928,
+    1168
+  ],
+  "actual_event_times_seconds": [
+    0.422,
+    2.016,
+    12.579,
+    19.485,
+    30.75,
+    38.735
+  ],
+  "source_checks": [
+    {
+      "frame": 0,
+      "source_error": 0.3263,
+      "caption_error": 0.0947
+    },
+    {
+      "frame": 30,
+      "source_error": 0.2905,
+      "caption_error": 0.044
+    },
+    {
+      "frame": 80,
+      "source_error": 0.3262,
+      "caption_error": 0.0519
+    },
+    {
+      "frame": 395,
+      "source_error": 0.2505,
+      "caption_error": 0.0407
+    },
+    {
+      "frame": 605,
+      "source_error": 0.2346,
+      "caption_error": 0.0317
+    },
+    {
+      "frame": 940,
+      "source_error": 0.3184,
+      "caption_error": 0.0358
+    },
+    {
+      "frame": 1180,
+      "source_error": 0.2742,
+      "caption_error": 0.0337
+    }
+  ],
+  "motion_checks": [
+    {
+      "start_frame": 18,
+      "delta": 2.1111
+    },
+    {
+      "start_frame": 68,
+      "delta": 12.3937
+    },
+    {
+      "start_frame": 383,
+      "delta": 2.1054
+    },
+    {
+      "start_frame": 593,
+      "delta": 2.0658
+    },
+    {
+      "start_frame": 928,
+      "delta": 6.4061
+    },
+    {
+      "start_frame": 1168,
+      "delta": 2.5257
+    }
+  ],
+  "full_decode_pass": true,
+  "human_playback_approved": false,
+  "release_authorized": false
+}

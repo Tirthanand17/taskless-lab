@@ -425,3 +425,18 @@ Reproduce using the existing selected workspace and Windows dependencies:
 python run_generic_rc12.py --day 2026-11-30 --workspace C:\path\to\selected-workspace --local C:\path\to\historical-workspace --assets C:\path\to\kokoro-assets --ffmpeg C:\path\to\ffmpeg.exe --adopt-existing
 ```
 Resume without --adopt-existing. New workspaces invoke the curated selector; later dates require prior selection receipts. The finite six-candidate pool remains a limitation, and a completely unattended fresh-date run and scheduler have not been verified. Revision CLI applies only to the designated November 30 topics before capture, preserving originals. The output is GENERIC_BATCH_QA.json, with exact paths to the review media. No publishing or scheduling.
+
+## RC13 phase 1 — evidence-timed animated result panels
+
+All three November 30 RC12 review videos now have separate animated review exports. animate_results_rc13.py revalidates the exact base render, selected topic, original capture and recorded results, then overlays a native resolution result panel. Shared token-card layout, staggered six-frame entrances and continuous local progress support string characters, queue entries, missing values and before/after comparisons; topic-specific labels remain explicitly authored. Panels begin at the RC12 observed-event-linked start frames, never before the recorded action. The original footage area and caption region remain outside the overlay. The prior MP4 is re-encoded for video while its AAC soundtrack is stream-copied; exact decoded PCM comparison passed for all three. No new software capture or narration is claimed.
+
+Found an RC12 report metadata defect: the contact-sheet loop reused the y coordinate variable and overwrote display_rect.y in the report, despite the actual source ROI comparisons using the correct position before that loop. RC13 reconstructs the placement from the prior crop math (902 portrait, 350 landscape), independently checks the actual source pixels and records both the old reported rectangle and corrected rectangle. Historical hash-bound RC12 reports remain untouched. This does not repair the old renderer for future new exports; that report-field bug still needs fixing in the next renderer revision.
+
+All 63 panel layout samples passed. Final exports total 2227 frames (415 strip, 1416 count, 396 deque); 21 source/caption sample comparisons and 18 entrance-motion comparisons passed. All three contact sheets inspected. No clipping; audio measurements unchanged. The animation is limited to result-card entrances and progress, not continuous motion storytelling. Static reading periods, small landscape captions, unused space and short landscape duration remain; no audience-retention improvement has been measured. The adapter currently supports the three November 30 topics only. The audit binds exact new media identities and leaves all three on review hold; human playback and release approval, complete live channel inventory, unattended generation and scheduling remain open.
+
+Reproduce from motion-v2/b1v10 with the existing November 30 workspace:
+```powershell
+python animate_results_rc13.py --workspace C:\path\to\rc12-nov30-r2 --topic bounded_deque --out C:\path\to\new-review --ffmpeg C:\path\to\ffmpeg.exe
+python audit_animation_rc13.py --workspace C:\path\to\rc12-nov30-r2 --output C:\path\to\new-report.json
+```
+Repeat animation for strip_chars and count_missing. The audit expects animation-rc13 folders under each selected topic. See RC13_ANIMATED_BATCH_QA.json. No uploads or schedule changes.
