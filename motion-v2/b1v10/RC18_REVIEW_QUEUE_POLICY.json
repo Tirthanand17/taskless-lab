@@ -1,0 +1,126 @@
+{
+  "schema": "FLOWMINUTE_RC18_REVIEW_QUEUE_V1",
+  "review_only": true,
+  "reserved": [
+    {
+      "id": "strip_chars",
+      "title": "Python strip Can Remove More Than You Expect",
+      "aliases": [
+        "str strip",
+        "strip characters",
+        "removeprefix",
+        "strip prefix"
+      ]
+    },
+    {
+      "id": "bounded_deque",
+      "title": "Keep Only the Latest Three Items With Python deque",
+      "aliases": [
+        "bounded deque",
+        "deque maxlen",
+        "recent three items",
+        "rolling queue"
+      ]
+    },
+    {
+      "id": "counter_difference",
+      "title": "Python Counter Subtraction Can Hide Negative Counts",
+      "aliases": [
+        "counter subtraction",
+        "counter subtract",
+        "negative counts",
+        "collections counter"
+      ]
+    },
+    {
+      "id": "partition_text",
+      "title": "Python partition Splits Only at the First Separator",
+      "aliases": [
+        "str partition",
+        "partition separator",
+        "first separator",
+        "string partition"
+      ]
+    },
+    {
+      "id": "count_missing",
+      "title": "SQL COUNT: Why Your Report Misses Rows",
+      "aliases": [
+        "count null",
+        "count column",
+        "count star",
+        "sql count"
+      ]
+    },
+    {
+      "id": "union_duplicates",
+      "title": "SQL UNION Can Remove Real Transactions",
+      "aliases": [
+        "union all",
+        "sql union",
+        "union duplicate",
+        "compound select"
+      ]
+    },
+    {
+      "id": "zip_mismatch",
+      "title": "Python zip can silently drop items",
+      "aliases": [
+        "zip strict",
+        "zip truncation",
+        "zip silently",
+        "zip shortest"
+      ]
+    },
+    {
+      "id": "sum_empty",
+      "title": "SQL SUM returns NULL instead of zero",
+      "aliases": [
+        "sum null",
+        "sql sum",
+        "sqlite total",
+        "empty sum"
+      ]
+    },
+    {
+      "id": "dict_none",
+      "title": "Python dict.get cannot distinguish missing from None",
+      "aliases": [
+        "dict get",
+        "missing key",
+        "dict none",
+        "dictionary get"
+      ]
+    },
+    {
+      "id": "all_empty",
+      "title": "Python all returns True for empty input",
+      "aliases": [
+        "all empty",
+        "empty iterable",
+        "vacuous truth"
+      ]
+    },
+    {
+      "id": "left_join_filter",
+      "title": "SQL LEFT JOIN loses unmatched rows after WHERE",
+      "aliases": [
+        "left join where",
+        "left join filter",
+        "outer join filter",
+        "left join on"
+      ]
+    },
+    {
+      "id": "list_shared_rows",
+      "title": "Python list multiplication shares nested rows",
+      "aliases": [
+        "list multiplication",
+        "nested list alias",
+        "list repetition",
+        "shared rows"
+      ]
+    }
+  ],
+  "jobs": []
+}

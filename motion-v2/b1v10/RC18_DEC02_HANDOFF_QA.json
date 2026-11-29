@@ -1,0 +1,89 @@
+{
+  "schema": "FLOWMINUTE_RC18_REVIEW_HANDOFF_V1",
+  "day": "2026-12-02",
+  "channel_id": "UCCcL9Q_jqVq6LJmnYUSAFZA",
+  "source_batch_sha256": "86e27915ca87a424f7628c553c89a92e9c53d8884ca83b7d7eff8d30dc300993",
+  "source_sha256": "56a3799a0bcebc47b6d52e8f9021ec56a677ee1bb504cef6dc3af119e768314a",
+  "items": [
+    {
+      "episode_id": "fm_20261202_zip_mismatch_short",
+      "topic": "zip_mismatch",
+      "title": "Python zip: Where Did the Last Item Go? #Shorts",
+      "format": "short",
+      "proposed_publish_at_utc": "2026-12-02T05:30:00Z",
+      "files": {
+        "video.mp4": "027261990ac4ea777a0d9998b84891523d102105796297fb321e80472a453f79",
+        "captions.srt": "5d3f6a4855f6e4db233853618458bd46054c1d836bba0aa2fb70b8496afe0811",
+        "thumbnail.jpg": "24d1c2a850c8de2a1a4f3062249ac6301bc17747c2948c9711a5c711a45a7aa5",
+        "episode.json": "82eace61bb808a9d92d24b3b391851075b443ef1444703489e2326f8f54c80aa"
+      },
+      "caption_cues": 10,
+      "audio": {
+        "decoded_samples": 604800,
+        "clipped_samples": 0,
+        "loudness": {
+          "input_i": -19.57,
+          "input_tp": -1.35,
+          "input_lra": 4.6
+        }
+      },
+      "approval_template_sha256": "f8cc11920b1664df8b06805e21113c91b2cb146774b11e5df09842f7d9e6ba1b",
+      "release_authorized": false
+    },
+    {
+      "episode_id": "fm_20261202_sum_empty_long",
+      "topic": "sum_empty",
+      "title": "SQL SUM: Why Your Total Is NULL",
+      "format": "long",
+      "proposed_publish_at_utc": "2026-12-02T10:30:00Z",
+      "files": {
+        "video.mp4": "91ec3344c6532b5a0b73d4e141e6a44701298c8a805040a8f30dbb7c8b4645fa",
+        "captions.srt": "0f4031071b18be6edde5147c020e6b67e835a553d4fdac2cbe4abc750b257856",
+        "thumbnail.jpg": "d8a14dba1b08790a07c6095d1891d65240568fc9c58424a5b7e846d4fc9192de",
+        "episode.json": "7fc4ecd262199dcd49e6c499b2c32cdeb16f8143294bb71cfd69b30bc18af892"
+      },
+      "caption_cues": 54,
+      "audio": {
+        "decoded_samples": 4363200,
+        "clipped_samples": 0,
+        "loudness": {
+          "input_i": -16.71,
+          "input_tp": -1.94,
+          "input_lra": 2.2
+        }
+      },
+      "approval_template_sha256": "b2144943d80c5730edb0a9c2a6ec5484798f2c3348522f040273e1bdf2517bb6",
+      "release_authorized": false
+    },
+    {
+      "episode_id": "fm_20261202_dict_none_short",
+      "topic": "dict_none",
+      "title": "Python dict.get: Missing or None? #Shorts",
+      "format": "short",
+      "proposed_publish_at_utc": "2026-12-02T15:00:00Z",
+      "files": {
+        "video.mp4": "5212da1d6740fd9492781483a7278faac39fc9b9e30e64860949f432b7008333",
+        "captions.srt": "58139ec260e7dab1004f53be3545979253b3de6c56845235e1a5d96af109ff72",
+        "thumbnail.jpg": "f034da6599c241a3dc6cdc597d17c5e603335e4347bf4c2509e98ddb5c9eea30",
+        "episode.json": "ae809030c6b1f22db99b39e8d8d7f866bac853151a27f5824efd6a5d876a1a06"
+      },
+      "caption_cues": 12,
+      "audio": {
+        "decoded_samples": 641600,
+        "clipped_samples": 0,
+        "loudness": {
+          "input_i": -17.94,
+          "input_tp": -1.98,
+          "input_lra": 1.6
+        }
+      },
+      "approval_template_sha256": "4e87a0010ea56916d6420a50fa514dff6971b6154c7f86e80fba936445d4fa95",
+      "release_authorized": false
+    }
+  ],
+  "release_ready_count": 0,
+  "owner_inventory_complete": false,
+  "protected_main_artifact_available": false,
+  "youtube_uploads": 0,
+  "youtube_schedules": 0
+}

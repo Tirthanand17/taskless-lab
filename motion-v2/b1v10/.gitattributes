@@ -362,3 +362,12 @@ RC17_LIST_REPLACEMENT_NARRATION_QA.json -text
 RC17_LIST_CAPTURE_QA.json -text
 RC17_LIST_REPAIR_QA.json -text
 RC17_LIST_RENDER_QA.json -text
+release_handoff_rc18.py -text
+review_queue_rc18.py -text
+test_rc18_ops.py -text
+RC18_REVIEW_QUEUE_POLICY.json -text
+RC18_DEC02_HANDOFF_QA.json -text
+RC18_DEC03_HANDOFF_QA.json -text
+RC18_QUEUE_NOOP_QA.json -text
+RC18_DAILY_TASK_QA.json -text
+RC18_OWNER_SCAN_BLOCKED_QA.json -text

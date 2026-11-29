@@ -156,3 +156,7 @@ Full 90.9s SQL capture and landscape render verified; December 2 complete mixed-
 ## RC17 scheduled review and scene repair
 
 Actual Task Scheduler production failed closed on ASR after one accepted Short. Two explicit single-scene repairs and final scheduled recovery audit completed all three December 3 review videos. See RC17_BATCH_QA.json. No recurring activation or release.
+
+## RC18 review queue and release handoff
+
+Six exact review packages for Dec 2–3, nine-candidate live owner guard, daily review-only 06:30 IST queue registered and verified empty no-op. Fresh automatic regression task launched, final outcome pending. No YouTube mutation. Live OAuth and approved fresh selection adapters remain open.

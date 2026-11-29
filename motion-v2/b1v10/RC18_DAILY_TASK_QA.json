@@ -1,0 +1,14 @@
+{
+    "task_name":  "FlowMinuteRC18DailyReviewQueue",
+    "youtube_schedules":  0,
+    "last_task_result":  0,
+    "queue_status_sha256":  "b69544ff29905d903987a9854d479ceb2e9bddf1372871d2478641b9c5f4dc64",
+    "next_run_local":  "2026-11-30T06:30:00",
+    "last_run_local":  "2026-11-29T18:22:50",
+    "logon_type":  "Interactive",
+    "state":  "Ready",
+    "timezone":  "Asia/Kolkata",
+    "youtube_uploads":  0,
+    "publisher_enabled":  false,
+    "review_only":  true
+}

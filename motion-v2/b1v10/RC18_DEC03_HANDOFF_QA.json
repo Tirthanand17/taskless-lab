@@ -1,0 +1,89 @@
+{
+  "schema": "FLOWMINUTE_RC18_REVIEW_HANDOFF_V1",
+  "day": "2026-12-03",
+  "channel_id": "UCCcL9Q_jqVq6LJmnYUSAFZA",
+  "source_batch_sha256": "900942b4f2a65612773421ba72a044de3ace6474b0b66be3ead0794e76d139c6",
+  "source_sha256": "56a3799a0bcebc47b6d52e8f9021ec56a677ee1bb504cef6dc3af119e768314a",
+  "items": [
+    {
+      "episode_id": "fm_20261203_all_empty_short",
+      "topic": "all_empty",
+      "title": "Python all(): Why an Empty List Passes #Shorts",
+      "format": "short",
+      "proposed_publish_at_utc": "2026-12-03T05:30:00Z",
+      "files": {
+        "video.mp4": "31b800c53dc510b1098baf4edfc40a40959d082fecfa5a30af7194bc1a6f180c",
+        "captions.srt": "18a9f223d2f905a3666e0c1a15b33072d03f7bd20395ade552bedbb5ca09ef53",
+        "thumbnail.jpg": "a65eeca383ad9ab213d52d919feb66801e888bdd935aa7071cc4604bc4a3831c",
+        "episode.json": "a3520c37ad681528c0cb1232509ff4d0899d5de6e66598045d27535667424d57"
+      },
+      "caption_cues": 7,
+      "audio": {
+        "decoded_samples": 500800,
+        "clipped_samples": 0,
+        "loudness": {
+          "input_i": -18.01,
+          "input_tp": -2.0,
+          "input_lra": 1.1
+        }
+      },
+      "approval_template_sha256": "032e82fc5680c36bad55f25bcabe0252e1a93ea0b4a72636d7cba02da27ff62c",
+      "release_authorized": false
+    },
+    {
+      "episode_id": "fm_20261203_left_join_filter_long",
+      "topic": "left_join_filter",
+      "title": "SQL LEFT JOIN: Where Did the Customer Go?",
+      "format": "long",
+      "proposed_publish_at_utc": "2026-12-03T10:30:00Z",
+      "files": {
+        "video.mp4": "ddf3e0abc2333c1de10bb8648d9898d09ab40cdddb7e3ebad9d3feeda97f4cae",
+        "captions.srt": "73be5c6601b4138ce8aeeb18de52d72480de01b95a4bf472550fa62ee0dd9927",
+        "thumbnail.jpg": "eb846ceb9e54073617134357e882d6bd4966b301e1e545f1f11c714308113953",
+        "episode.json": "abb57c78a42b63fe28cd3848d8797b4b7b9dd310b539508ddb43a18559fc1d6a"
+      },
+      "caption_cues": 50,
+      "audio": {
+        "decoded_samples": 3940800,
+        "clipped_samples": 0,
+        "loudness": {
+          "input_i": -16.49,
+          "input_tp": -1.96,
+          "input_lra": 1.8
+        }
+      },
+      "approval_template_sha256": "b92c9f5834610e2e959db41f91e4fc2e88711670b509e41ec92edb5c365cb9d8",
+      "release_authorized": false
+    },
+    {
+      "episode_id": "fm_20261203_list_shared_rows_short",
+      "topic": "list_shared_rows",
+      "title": "Python Lists: Why Did Both Rows Change? #Shorts",
+      "format": "short",
+      "proposed_publish_at_utc": "2026-12-03T15:00:00Z",
+      "files": {
+        "video.mp4": "441d4dfa3a34a130afac9e778894e3e609e65fd0fe0f552b71a45ba2d6dfc346",
+        "captions.srt": "ce5475eb6d15d75726574403b5ec8ac9c86cc7e49a6780045424565ae8dbbfb3",
+        "thumbnail.jpg": "52b22dbaef18ee167c76140993e51d5eb056ffc3029ff51007131ec75c2ca33b",
+        "episode.json": "e000e676ad12f6bf06cb4e40c9cad2a09509d02c3c2f2419ab70c87175c03eda"
+      },
+      "caption_cues": 7,
+      "audio": {
+        "decoded_samples": 560000,
+        "clipped_samples": 0,
+        "loudness": {
+          "input_i": -17.66,
+          "input_tp": -1.96,
+          "input_lra": 0.8
+        }
+      },
+      "approval_template_sha256": "f17af7f9ebf695b1d8d11d584f09c478a17f63d394128daf70af8af414502d03",
+      "release_authorized": false
+    }
+  ],
+  "release_ready_count": 0,
+  "owner_inventory_complete": false,
+  "protected_main_artifact_available": false,
+  "youtube_uploads": 0,
+  "youtube_schedules": 0
+}

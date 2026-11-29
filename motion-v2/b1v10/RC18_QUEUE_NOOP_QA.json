@@ -1,0 +1,11 @@
+{
+  "schema": "FLOWMINUTE_RC18_QUEUE_STATUS_V1",
+  "checked_at_utc": "2026-11-29T12:52:52.374460+00:00",
+  "clock_ist": "2026-11-29",
+  "policy_sha256": "5ba95d6a810dee4052f22f1eeafe3b6d7fb3bc8493ca93b820b3ae0472815189",
+  "review_only": true,
+  "youtube_uploads": 0,
+  "youtube_schedules": 0,
+  "status": "NO_FRESH_REGISTERED_SELECTION",
+  "queued_jobs": 0
+}
