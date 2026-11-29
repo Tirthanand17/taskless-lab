@@ -1,0 +1,49 @@
+{
+  "version": "1.0.0-rc9",
+  "voice": "af_heart",
+  "synthetic": true,
+  "model_sha256": "6e742170d309016e5891a994e1ce1559c702a2ccd0075e67ef7157974f6406cb",
+  "voices_sha256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d",
+  "sample_rate": 48000,
+  "samples": 89600,
+  "duration_seconds": 1.8666666666666667,
+  "frames_at_30fps": 56,
+  "narration_sha256": "84185f356f04a24220880e99e8baf20ab14097ef07f6f5b79021784065e78275",
+  "captions_sha256": "c070b7e25f9d72f6cca490b69895b29270e1f8ff161b320077b2a6c07b3a0a88",
+  "word_captions_sha256": "f6c180b53be5ea09e1ccf6316f363baec7ded7bd6b67f47956fc5c4a82db6a45",
+  "spec_sha256": "eeb294116cf43dbbb8f6d1f0facc1ac24b929a69fbafff0d141e81b949b2c965",
+  "script_sha256": "dc4a83e3b93989b20060a0fed20b9ba17cded6e8bdeb65939b76a7d29c62f20a",
+  "scene_timeline": [
+    {
+      "id": "cause",
+      "start_frame": 0,
+      "end_frame": 56,
+      "expected": "Characters determine the order.",
+      "recognized": "Characters determine the order.",
+      "token_similarity": 1.0,
+      "exact_token_match": true,
+      "word_count": 4,
+      "first_word_seconds": 0,
+      "tail_seconds": 0.467,
+      "energy": {
+        "peak_dbfs": -2.02,
+        "rms_dbfs": -17.76,
+        "clipped_samples": 0
+      },
+      "wav_sha256": "84185f356f04a24220880e99e8baf20ab14097ef07f6f5b79021784065e78275"
+    }
+  ],
+  "caption_cues": 1,
+  "recognized_words": 4,
+  "all_exact_token_matches": true,
+  "asr_screen_pass": true,
+  "energy": {
+    "peak_dbfs": -2.02,
+    "rms_dbfs": -17.76,
+    "clipped_samples": 0
+  },
+  "human_listening_approved": false,
+  "rights_approved": false,
+  "visual_sync_reviewed": false,
+  "release_authorized": false
+}

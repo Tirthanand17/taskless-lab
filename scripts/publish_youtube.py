@@ -266,9 +266,9 @@ def main():
             raise SystemExit("OAuth belongs to wrong/unverifiable YouTube channel; no upload") from None
 
     if schedule:
-        # RC14/18 exact reviewed candidates require a complete current owner inventory
+        # RC14/18/19 exact reviewed candidates require a complete current owner inventory
         # immediately before creating either upload fence.
-        from autopilot.branch1_ops_inventory_rc18 import require_clear
+        from autopilot.branch1_ops_inventory_rc19 import require_clear
         try:
             require_clear(youtube,meta,schedule,datetime.datetime.now(datetime.timezone.utc))
         except (ValueError,TypeError,KeyError,AttributeError):

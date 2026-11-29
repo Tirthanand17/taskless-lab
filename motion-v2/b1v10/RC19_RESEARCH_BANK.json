@@ -1,0 +1,327 @@
+[
+  {
+    "id": "sort_numeric_text",
+    "day": "2026-12-04",
+    "format": "short",
+    "title": "Python sorted puts 10 before 2 when values are text",
+    "aliases": [
+      "lexicographic sort",
+      "numeric strings",
+      "sort strings numerically"
+    ],
+    "source_url": "https://docs.python.org/3.11/howto/sorting.html",
+    "score": [
+      5,
+      5,
+      5
+    ],
+    "input": [
+      "2",
+      "10",
+      "1"
+    ],
+    "op": "sort_numeric_text",
+    "head": [
+      "Unexpected order",
+      "Text values",
+      "Compare as text",
+      "Use a numeric key",
+      "Correct numeric order",
+      "Keep original text"
+    ],
+    "spoken": [
+      "This order looks wrong.",
+      "These values are text.",
+      "Text uses character order.",
+      "Use an integer key.",
+      "Now the order is correct.",
+      "The original values stay as text."
+    ],
+    "notes": [
+      "Text sorts by characters.",
+      "The input contains strings.",
+      "The first character decides this comparison.",
+      "The key converts values for comparison.",
+      "Numeric order without changing values.",
+      "Use a numeric key for valid integer strings."
+    ],
+    "alternatives": [
+      "This result looks wrong.",
+      "The input contains text.",
+      "Characters determine the order.",
+      "Compare integer values.",
+      "The new order is correct.",
+      "The values remain text."
+    ]
+  },
+  {
+    "id": "not_in_null",
+    "day": "2026-12-04",
+    "format": "long",
+    "title": "SQL NOT IN with NULL can return no records",
+    "aliases": [
+      "not in null",
+      "not exists null",
+      "sql not in"
+    ],
+    "source_url": "https://www.sqlite.org/lang_expr.html",
+    "score": [
+      5,
+      5,
+      5
+    ],
+    "input": [
+      "A",
+      "B"
+    ],
+    "op": "not_in_null",
+    "head": [
+      "Why no records?",
+      "The source data",
+      "Unknown comparison",
+      "Use a matching check",
+      "One record remains",
+      "Check missing values"
+    ],
+    "spoken": [
+      "Where did the result go?",
+      "Imagine a list of customers and another list of customers who should be excluded. Our first customer appears in both lists. The second customer appears only in the main list. The exclusion list also contains a missing value. We want to keep the customer who is not excluded.",
+      "The first query uses a membership test with a negative condition. The missing value makes the test unknown for the customer who has no match. A filter keeps only results that are true. This explains why the query can return nothing even though one customer should remain.",
+      "Use a correlated existence check instead. For each customer, look for an exclusion record with an equal identifier. A missing identifier cannot provide an equal match in this example. The negative existence check keeps the customer without a matching exclusion.",
+      "Compare the output of both queries. The first result is empty. The second result contains the customer who has no matching exclusion. The original data is unchanged. The difference comes from the logic used to test for a matching record.",
+      "Be careful when the exclusion list can contain missing values. Choose the query that expresses the intended treatment of missing data. This example assumes the main customer identifiers are present. If those identifiers can also be missing, decide how to handle that separately."
+    ],
+    "notes": [
+      "The first filter returns no records.",
+      "A is excluded; B is not; an exclusion is NULL.",
+      "An unmatched comparison becomes unknown.",
+      "NOT EXISTS checks for a matching record.",
+      "B survives the existence check.",
+      "Handle nullable main identifiers explicitly."
+    ],
+    "alternatives": [
+      "The result disappeared.",
+      "The main table contains two customers. The exclusion table contains one matching customer and a missing value. We want to keep the customer without a match.",
+      "An unknown condition is not true. A filter removes it. The missing value makes the negative membership test unknown for the unmatched customer.",
+      "Check whether an equal identifier exists in the exclusion table. Keep a customer when no equal record exists.",
+      "The first query returns nothing. The second keeps the customer without a match. Both queries use the same data.",
+      "Choose the condition that handles missing values as intended. Decide separately what to do with missing customer identifiers."
+    ]
+  },
+  {
+    "id": "round_even",
+    "day": "2026-12-04",
+    "format": "short",
+    "title": "Python round chooses even integer at exact ties",
+    "aliases": [
+      "ties to even",
+      "bankers rounding",
+      "python round"
+    ],
+    "source_url": "https://docs.python.org/3.11/library/functions.html#round",
+    "score": [
+      5,
+      5,
+      5
+    ],
+    "input": [
+      2.5,
+      3.5
+    ],
+    "op": "round_even",
+    "head": [
+      "Two ties, two outcomes",
+      "Exact halfway values",
+      "Nearest even integer",
+      "Choose an explicit policy",
+      "Half up comparison",
+      "Know the rounding rule"
+    ],
+    "spoken": [
+      "These results may surprise you.",
+      "Both values are halfway.",
+      "Python chooses the even integer.",
+      "Choose a rule when needed.",
+      "This rule rounds ties upward.",
+      "Check the policy before rounding."
+    ],
+    "notes": [
+      "At exact ties, Python uses even rounding.",
+      "Both values are exact binary halves.",
+      "Two and four are even.",
+      "Decimal supports an explicit half-up rule.",
+      "Positive ties round up under this rule.",
+      "Choose a rule suited to the application."
+    ],
+    "alternatives": [
+      "Look at these results.",
+      "Both inputs are halfway.",
+      "The even integer wins.",
+      "Select a different rule.",
+      "Positive ties go upward.",
+      "Use the intended rule."
+    ]
+  },
+  {
+    "id": "eager_default",
+    "day": "2026-12-05",
+    "format": "short",
+    "title": "Python setdefault evaluates its default early",
+    "aliases": [
+      "setdefault eager",
+      "setdefault default",
+      "eager default"
+    ],
+    "source_url": "https://docs.python.org/3.11/reference/expressions.html#calls",
+    "score": [
+      5,
+      5,
+      5
+    ],
+    "input": [
+      "A"
+    ],
+    "op": "eager_default",
+    "head": [
+      "Unneeded work happens",
+      "The existing key",
+      "Arguments run first",
+      "Check before building",
+      "No extra call",
+      "Avoid unnecessary work"
+    ],
+    "spoken": [
+      "This function ran anyway.",
+      "The key already exists.",
+      "Arguments run before the call.",
+      "Check the key before building.",
+      "The extra call is gone.",
+      "Avoid work you do not need."
+    ],
+    "notes": [
+      "Default argument evaluation happens first.",
+      "The key already exists.",
+      "The existing value is returned.",
+      "Use a conditional membership check.",
+      "No builder call on the existing key.",
+      "Use this when building is expensive."
+    ],
+    "alternatives": [
+      "The function still ran.",
+      "The key is present.",
+      "The argument runs first.",
+      "Check membership before building.",
+      "No extra work occurs.",
+      "Build only when needed."
+    ]
+  },
+  {
+    "id": "having_groups",
+    "day": "2026-12-05",
+    "format": "long",
+    "title": "SQL HAVING filters groups after aggregation",
+    "aliases": [
+      "having versus where",
+      "sql having",
+      "group filter"
+    ],
+    "source_url": "https://www.sqlite.org/lang_select.html",
+    "score": [
+      5,
+      5,
+      5
+    ],
+    "input": [
+      "A",
+      "B"
+    ],
+    "op": "having_groups",
+    "head": [
+      "Filter the groups",
+      "The source records",
+      "A filter on records",
+      "A filter on totals",
+      "Compare the results",
+      "Choose the right stage"
+    ],
+    "spoken": [
+      "Which group should remain?",
+      "Imagine a small sales table with two product categories. One category has several records and the other has just one. We want to keep categories whose combined sales exceed our chosen limit. The source records show why a filter on a single sale does not answer the same question.",
+      "A filter on the original data acts before the groups are formed. When we remove individual sales that do not exceed the limit, we can lose a category whose combined sales would have exceeded the limit. The total is then calculated from a different set of records.",
+      "Instead, group the records by category. Apply a condition to the total after aggregation. The query can now keep a category because its combined sales exceed the limit, even if each individual sale is smaller than the limit.",
+      "Compare the two actual outputs. The first query does not find a qualifying individual sale. The second finds a qualifying group. The difference is not caused by a change in the original table. It is caused by the stage at which we apply the condition.",
+      "Use a filter on source records when you want to decide which records contribute. Use a group filter when you want to decide which aggregated results remain. Sometimes a report needs both. Think about the meaning of the result before placing the condition."
+    ],
+    "notes": [
+      "The goal is a group total.",
+      "A has two sales; B has one.",
+      "WHERE removes small individual sales.",
+      "HAVING applies after grouping.",
+      "Only A meets the total threshold.",
+      "Choose the stage according to the report."
+    ],
+    "alternatives": [
+      "Which category remains?",
+      "Our table has two product categories. One contains several sales and the other contains a single sale. We need to compare their combined totals.",
+      "A filter on individual sales runs before grouping. It can remove records that should contribute to a qualifying total.",
+      "Group the records by category. Then test the combined sales total after aggregation.",
+      "The first query returns nothing. The second keeps the qualifying group. The source data stays the same.",
+      "Filter individual records before aggregation. Filter grouped results after aggregation. Choose the stage that matches the goal."
+    ]
+  },
+  {
+    "id": "chain_compare",
+    "day": "2026-12-05",
+    "format": "short",
+    "title": "Python chained comparisons are not left grouped comparisons",
+    "aliases": [
+      "chained comparison",
+      "comparison chain",
+      "python comparison chain"
+    ],
+    "source_url": "https://docs.python.org/3.11/reference/expressions.html#comparisons",
+    "score": [
+      5,
+      5,
+      5
+    ],
+    "input": [
+      3,
+      2,
+      1
+    ],
+    "op": "chain_compare",
+    "head": [
+      "These are different",
+      "The three values",
+      "Chained meaning",
+      "Explicit logical check",
+      "Compare outcomes",
+      "Read chains correctly"
+    ],
+    "spoken": [
+      "These tests disagree.",
+      "The values are descending.",
+      "A chain checks both comparisons.",
+      "Write the logical check explicitly.",
+      "The results now match.",
+      "Read the chain as separate checks."
+    ],
+    "notes": [
+      "A chain is not left grouping.",
+      "The inputs are three, two, one.",
+      "Left grouping compares a Boolean to one.",
+      "The chain is equivalent to a logical conjunction here.",
+      "Both explicit and chained checks are false.",
+      "Middle expressions are evaluated once in a chain."
+    ],
+    "alternatives": [
+      "The tests are different.",
+      "The values decrease.",
+      "Both comparisons must pass.",
+      "Write both checks.",
+      "The answers agree.",
+      "Read each comparison separately."
+    ]
+  }
+]

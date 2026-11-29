@@ -1,0 +1,32 @@
+{
+  "schema": "FLOWMINUTE_RC19_MULTI_SCENE_REPAIR_V1",
+  "day": "2026-12-04",
+  "topic": "sort_numeric_text",
+  "source_sha256": "d799ec03192a8307352d2bfc197ea2d9bd2eac0f6dede3d35ea8d65ad5d78100",
+  "selection_sha256": "f94b488f806f93427fe5f4b9754dac7cce51b1574d0fd0844b88753f5774fea8",
+  "original_report_sha256": "716e599b9a79a2953dcaf6bc2a57898599c4b784968883085c827318c4d7ae89",
+  "topic_sha256": "033dc79b360a78cb882ebf416b307f96bd66fdb1eb553769f733678360543ea2",
+  "spec_sha256": "502ebd52cc2ff256e51cf276617fe0bc888e167e2c0cc5d8d5030beb198e0334",
+  "derived_report_sha256": "1d1e20cf45386805a8efd898bae0ed799e5ad9161f263e39e168355b0ea554a0",
+  "repairs": [
+    {
+      "index": 2,
+      "role": "cause",
+      "text": "Characters determine the order.",
+      "report_sha256": "87b499576c9055d66775122035ec746ea6129e8f18b30f26505820ac2f0c22b5"
+    },
+    {
+      "index": 5,
+      "role": "takeaway",
+      "text": "The values remain text.",
+      "report_sha256": "bacd816c65628190d18c584ea030abe2fead6ae7aabc9e4a6de5220ff10d601c"
+    }
+  ],
+  "preserved_scene_hashes": [
+    "9b927f136ef0a17331ffeade422e083bc0bc9e2fe34c59bd7f7031f9de4baae1",
+    "0b3a00dc0a76e64ada946c64bb30bce00f7164043b28de23235f35b580dda0e3",
+    "13df2f069ee4d2d674924fa4c62f001a3b24fe4e6f6da027d4a8e6c9c343f342",
+    "1163da5a704ff25602f2faef6c54085cbe48ffade4dd4a7011104b990b21b6a0"
+  ],
+  "release_authorized": false
+}

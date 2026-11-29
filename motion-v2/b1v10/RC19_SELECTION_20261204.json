@@ -1,0 +1,186 @@
+{
+  "version": "1.0.0-rc19",
+  "day": "2026-12-04",
+  "history_rows": 197,
+  "historical_duplicates": 0,
+  "source_sha256": "98f2626dcd8f73954982c8285bc1cbfaa919c65452ca6e0d7429566f062ff7c0",
+  "bank_sha256": "86241960a80a619c63943ca3b556b4d0ae3fac6de66bb68205a9e60ef8fc0e21",
+  "selected": [
+    {
+      "topic": "sort_numeric_text",
+      "title": "Python sorted puts 10 before 2 when values are text",
+      "format": "short",
+      "slot": "short_am",
+      "source_url": "https://docs.python.org/3.11/howto/sorting.html",
+      "topic_sha256": "a5f456f98d3e1d44338fa71020987f14fb18b673eed845ce0e9b2033480c214d",
+      "spec_sha256": "7aead88ea342341b937a6cbb4ff0c5f82d8e8c7a04ce676632225e41d796a968",
+      "experiment_sha256": "b297a7c9d6eee5390f3d4813fb02f5375836a7a9abc6c84d2687d4939a0bc8cb",
+      "experiment": [
+        {
+          "command": "sorted(x)",
+          "result": [
+            "1",
+            "10",
+            "2"
+          ]
+        },
+        {
+          "command": "x",
+          "result": [
+            "2",
+            "10",
+            "1"
+          ]
+        },
+        {
+          "command": "'10' < '2'",
+          "result": true
+        },
+        {
+          "command": "sorted(x,key=int)",
+          "result": [
+            "1",
+            "2",
+            "10"
+          ]
+        },
+        {
+          "command": "text / numeric order",
+          "result": [
+            [
+              "1",
+              "10",
+              "2"
+            ],
+            [
+              "1",
+              "2",
+              "10"
+            ]
+          ]
+        },
+        {
+          "command": "type(sorted(x,key=int)[0]).__name__",
+          "result": "str"
+        }
+      ]
+    },
+    {
+      "topic": "not_in_null",
+      "title": "SQL NOT IN with NULL can return no records",
+      "format": "long",
+      "slot": "long",
+      "source_url": "https://www.sqlite.org/lang_expr.html",
+      "topic_sha256": "8ba38fd91ed6f020cc3a9af8629d7a586d51f193bc4ba8a97b689ec95bf79b8b",
+      "spec_sha256": "39e74aa12f9e0816ee60a5274e28993f02f9dff91849dfff9665bcfdbfdddf3a",
+      "experiment_sha256": "76f97e3788404c109a4f16b7dc519d306a4199ff0b4ba2d73f7bd95f2d1848f2",
+      "experiment": [
+        {
+          "command": "SELECT id FROM c WHERE id NOT IN (SELECT id FROM e)",
+          "result": []
+        },
+        {
+          "command": "SELECT id FROM e",
+          "result": [
+            [
+              "A"
+            ],
+            [
+              null
+            ]
+          ]
+        },
+        {
+          "command": "SELECT 'B' NOT IN (SELECT id FROM e)",
+          "result": null
+        },
+        {
+          "command": "SELECT id FROM c WHERE NOT EXISTS (SELECT 1 FROM e WHERE e.id=c.id)",
+          "result": [
+            [
+              "B"
+            ]
+          ]
+        },
+        {
+          "command": "NOT IN / NOT EXISTS",
+          "result": [
+            [],
+            [
+              [
+                "B"
+              ]
+            ]
+          ]
+        },
+        {
+          "command": "SELECT id FROM c",
+          "result": [
+            [
+              "A"
+            ],
+            [
+              "B"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "round_even",
+      "title": "Python round chooses even integer at exact ties",
+      "format": "short",
+      "slot": "short_pm",
+      "source_url": "https://docs.python.org/3.11/library/functions.html#round",
+      "topic_sha256": "c211009501e5ff5a3625123776ae804a805addea327b7c1b000f4a2e5830a622",
+      "spec_sha256": "8d0898ca869f0bb8aa2694cb0274e9163a8589a986234c25e7b6a18e1d9c0e0c",
+      "experiment_sha256": "7057726ad9e88dd52de6e26eb0c1f6d5fc1a1f478f65f542a2e82e1f7ebddc2a",
+      "experiment": [
+        {
+          "command": "[round(v) for v in x]",
+          "result": [
+            2,
+            4
+          ]
+        },
+        {
+          "command": "x",
+          "result": [
+            2.5,
+            3.5
+          ]
+        },
+        {
+          "command": "all(v%2==0 for v in rounded)",
+          "result": true
+        },
+        {
+          "command": "Decimal: ROUND_HALF_UP",
+          "result": [
+            3,
+            4
+          ]
+        },
+        {
+          "command": "even / half up",
+          "result": [
+            [
+              2,
+              4
+            ],
+            [
+              3,
+              4
+            ]
+          ]
+        },
+        {
+          "command": "round(4.5)",
+          "result": 4
+        }
+      ]
+    }
+  ],
+  "live_inventory_complete": false,
+  "release_authorized": false
+}

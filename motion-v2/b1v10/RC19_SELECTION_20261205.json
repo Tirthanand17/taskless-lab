@@ -1,0 +1,167 @@
+{
+  "version": "1.0.0-rc19",
+  "day": "2026-12-05",
+  "history_rows": 200,
+  "historical_duplicates": 0,
+  "source_sha256": "98f2626dcd8f73954982c8285bc1cbfaa919c65452ca6e0d7429566f062ff7c0",
+  "bank_sha256": "86241960a80a619c63943ca3b556b4d0ae3fac6de66bb68205a9e60ef8fc0e21",
+  "selected": [
+    {
+      "topic": "eager_default",
+      "title": "Python setdefault evaluates its default early",
+      "format": "short",
+      "slot": "short_am",
+      "source_url": "https://docs.python.org/3.11/reference/expressions.html#calls",
+      "topic_sha256": "4a64e02687ac1ddce18d19d5aef8a1fe6bee5e5bd72d58e370d7e6dffd5015e2",
+      "spec_sha256": "afd58802ab9f28c3bda4dcfdf60f73f9108823e87a58ec50e01db9b7e416b790",
+      "experiment_sha256": "0b68ff8fb5566b42edb07471f718d411ad45145e93697c813dff34d81a24d26d",
+      "experiment": [
+        {
+          "command": "d.setdefault('A',build()); len(calls)",
+          "result": 1
+        },
+        {
+          "command": "list(d)",
+          "result": [
+            "A"
+          ]
+        },
+        {
+          "command": "returned value",
+          "result": 7
+        },
+        {
+          "command": "if 'A' not in d: d['A']=build()",
+          "result": 7
+        },
+        {
+          "command": "len(calls)",
+          "result": 0
+        },
+        {
+          "command": "d['A']",
+          "result": 7
+        }
+      ]
+    },
+    {
+      "topic": "having_groups",
+      "title": "SQL HAVING filters groups after aggregation",
+      "format": "long",
+      "slot": "long",
+      "source_url": "https://www.sqlite.org/lang_select.html",
+      "topic_sha256": "994c1df1f6a4ed0ed796d1cdd62cea08799b799ae156f4b55738808ab3a54824",
+      "spec_sha256": "68a9dda609a1efd4e0876c929ad3ae0a6970db46fd8f80c5974fbe57b7472847",
+      "experiment_sha256": "d883e9f527d8ce637454aeca306648050527995e1055f50601df61cccba8eeb5",
+      "experiment": [
+        {
+          "command": "SELECT k,sum(v) FROM s GROUP BY k",
+          "result": [
+            [
+              "A",
+              12
+            ],
+            [
+              "B",
+              5
+            ]
+          ]
+        },
+        {
+          "command": "SELECT * FROM s",
+          "result": [
+            [
+              "A",
+              6
+            ],
+            [
+              "A",
+              6
+            ],
+            [
+              "B",
+              5
+            ]
+          ]
+        },
+        {
+          "command": "SELECT k,sum(v) FROM s WHERE v>10 GROUP BY k",
+          "result": []
+        },
+        {
+          "command": "SELECT k,sum(v) FROM s GROUP BY k HAVING sum(v)>10",
+          "result": [
+            [
+              "A",
+              12
+            ]
+          ]
+        },
+        {
+          "command": "WHERE / HAVING",
+          "result": [
+            [],
+            [
+              [
+                "A",
+                12
+              ]
+            ]
+          ]
+        },
+        {
+          "command": "SELECT count(*) FROM s",
+          "result": 3
+        }
+      ]
+    },
+    {
+      "topic": "chain_compare",
+      "title": "Python chained comparisons are not left grouped comparisons",
+      "format": "short",
+      "slot": "short_pm",
+      "source_url": "https://docs.python.org/3.11/reference/expressions.html#comparisons",
+      "topic_sha256": "de390d97888bc07f20db61644a55b78f34ae80dc44ca85fe5b507022e3e6a484",
+      "spec_sha256": "9238c3392de904d36dd81d07be34f0aaf4cbc65d1f92cc846b011614abe835a6",
+      "experiment_sha256": "820baa8c9da6486a9ce9815ac5985ff2ae3b3678c59a8d5f4f5fec7c6d0def72",
+      "experiment": [
+        {
+          "command": "a<b<c, (a<b)<c",
+          "result": [
+            false,
+            true
+          ]
+        },
+        {
+          "command": "a,b,c",
+          "result": [
+            3,
+            2,
+            1
+          ]
+        },
+        {
+          "command": "a<b, b<c",
+          "result": [
+            false,
+            false
+          ]
+        },
+        {
+          "command": "a<b and b<c",
+          "result": false
+        },
+        {
+          "command": "chain equals explicit check",
+          "result": true
+        },
+        {
+          "command": "(a<b)<c",
+          "result": true
+        }
+      ]
+    }
+  ],
+  "live_inventory_complete": false,
+  "release_authorized": false
+}

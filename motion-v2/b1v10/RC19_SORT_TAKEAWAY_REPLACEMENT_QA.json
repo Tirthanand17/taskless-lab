@@ -1,0 +1,49 @@
+{
+  "version": "1.0.0-rc9",
+  "voice": "af_heart",
+  "synthetic": true,
+  "model_sha256": "6e742170d309016e5891a994e1ce1559c702a2ccd0075e67ef7157974f6406cb",
+  "voices_sha256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d",
+  "sample_rate": 48000,
+  "samples": 81600,
+  "duration_seconds": 1.7,
+  "frames_at_30fps": 51,
+  "narration_sha256": "5db37e42d3efd5af1f7833ff557b83b7782ebe911ed0f3ba0b67bbe4707739b7",
+  "captions_sha256": "91cada4d1b59c661afa299f9c8a2da655be5c1c3ccab3f36c3d8de1c2a6ee2c6",
+  "word_captions_sha256": "ac3082f25f54d2362cf79d914556928207d74f331e4a1eefed23ee9b2715c0c3",
+  "spec_sha256": "578220d8dbf7187ff5c2cb8513ce5e48a4872f7dcc3fac412045f73a46a6bd80",
+  "script_sha256": "dc4a83e3b93989b20060a0fed20b9ba17cded6e8bdeb65939b76a7d29c62f20a",
+  "scene_timeline": [
+    {
+      "id": "takeaway",
+      "start_frame": 0,
+      "end_frame": 51,
+      "expected": "The values remain text.",
+      "recognized": "The values remain text.",
+      "token_similarity": 1.0,
+      "exact_token_match": true,
+      "word_count": 4,
+      "first_word_seconds": 0,
+      "tail_seconds": 0.58,
+      "energy": {
+        "peak_dbfs": -2.04,
+        "rms_dbfs": -18.34,
+        "clipped_samples": 0
+      },
+      "wav_sha256": "5db37e42d3efd5af1f7833ff557b83b7782ebe911ed0f3ba0b67bbe4707739b7"
+    }
+  ],
+  "caption_cues": 1,
+  "recognized_words": 4,
+  "all_exact_token_matches": true,
+  "asr_screen_pass": true,
+  "energy": {
+    "peak_dbfs": -2.04,
+    "rms_dbfs": -18.34,
+    "clipped_samples": 0
+  },
+  "human_listening_approved": false,
+  "rights_approved": false,
+  "visual_sync_reviewed": false,
+  "release_authorized": false
+}
