@@ -1,0 +1,139 @@
+{
+  "version": "1.0.0-rc9",
+  "voice": "af_heart",
+  "synthetic": true,
+  "model_sha256": "6e742170d309016e5891a994e1ce1559c702a2ccd0075e67ef7157974f6406cb",
+  "voices_sha256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d",
+  "sample_rate": 48000,
+  "samples": 3931200,
+  "duration_seconds": 81.9,
+  "frames_at_30fps": 2457,
+  "narration_sha256": "c563deece04c5a3beeb4fc88cf05e4cc5b206fa74eacb9cda6a85478643b8805",
+  "captions_sha256": "6765528ada675d27106a37975b785234ab05daf65bbf719b886f7aa0acc81490",
+  "word_captions_sha256": "830653f300ddcfacc784325ad8a629f6f2b69555418cc54de3260e23ebea147d",
+  "spec_sha256": "57e1a26089efc2bcad2b86b087709d89de3b7012f1a83d76eac0464635e253ee",
+  "script_sha256": "dc4a83e3b93989b20060a0fed20b9ba17cded6e8bdeb65939b76a7d29c62f20a",
+  "scene_timeline": [
+    {
+      "id": "hook",
+      "start_frame": 0,
+      "end_frame": 39,
+      "expected": "Where did that row go?",
+      "recognized": "Where did that rogo?",
+      "token_similarity": 0.6667,
+      "exact_token_match": false,
+      "word_count": 4,
+      "first_word_seconds": 0,
+      "tail_seconds": 0.48,
+      "energy": {
+        "peak_dbfs": -2.0,
+        "rms_dbfs": -17.2,
+        "clipped_samples": 0
+      },
+      "wav_sha256": "b27118f3985e13d1a56b165d87db3c40dd2a34db16c37bc558f9599179728533"
+    },
+    {
+      "id": "demonstration",
+      "start_frame": 39,
+      "end_frame": 552,
+      "expected": "Imagine a small report with a list of customers and a separate list of orders. We want to include every customer, even if there are no orders. Our example has a customer with an order and a customer without one. The first result shows what can happen when we filter the combined data.",
+      "recognized": "Imagine a small report with a list of customers and a separate list of orders. We want to include every customer, even if there are no orders. Our example has a customer with an order and a customer without one. The first result shows what can happen when we filter the combined data.",
+      "token_similarity": 1.0,
+      "exact_token_match": true,
+      "word_count": 53,
+      "first_word_seconds": 0,
+      "tail_seconds": 0.42,
+      "energy": {
+        "peak_dbfs": -2.0,
+        "rms_dbfs": -16.62,
+        "clipped_samples": 0
+      },
+      "wav_sha256": "238f22b58ca6418dc7dc0200979de190c5c53097fbec16aa13d05d9c46b2210d"
+    },
+    {
+      "id": "cause",
+      "start_frame": 552,
+      "end_frame": 1096,
+      "expected": "A left join can preserve the customer without an order. But the filter in this example is applied to the combined result. The missing order does not satisfy the condition, so that customer disappears from the report. This is a real change in the result, not a problem with the original data.",
+      "recognized": "A left join can preserve the customer without an order, but the filter in this example is applied to the combined result. The missing order does not satisfy the condition, so that customer disappears from the report. This is a real change in the result, not a problem with the original data.",
+      "token_similarity": 1.0,
+      "exact_token_match": true,
+      "word_count": 52,
+      "first_word_seconds": 0,
+      "tail_seconds": 0.393,
+      "energy": {
+        "peak_dbfs": -2.0,
+        "rms_dbfs": -16.44,
+        "clipped_samples": 0
+      },
+      "wav_sha256": "6225fe4272a74ee90cd660ae442a4de02a849d3a86902467be4b6874a6ec0936"
+    },
+    {
+      "id": "fix",
+      "start_frame": 1096,
+      "end_frame": 1547,
+      "expected": "Move the condition into the join itself. The condition now determines which orders can match. The customer without a matching order can still remain in the result. Look at the recorded query and compare the rows returned by the two approaches.",
+      "recognized": "Move the condition into the join itself. The condition now determines which orders can match. The customer without a matching order can still remain in the result. Look at the recorded query and compare the rows returned by the two approaches.",
+      "token_similarity": 1.0,
+      "exact_token_match": true,
+      "word_count": 41,
+      "first_word_seconds": 0,
+      "tail_seconds": 0.533,
+      "energy": {
+        "peak_dbfs": -2.0,
+        "rms_dbfs": -16.58,
+        "clipped_samples": 0
+      },
+      "wav_sha256": "f91de34ed8234cb84cb85c6c6e5c495942a5518dd78d58ae235e82df72e81010"
+    },
+    {
+      "id": "payoff",
+      "start_frame": 1547,
+      "end_frame": 2023,
+      "expected": "The first result contains only the customer with an order. The second contains both customers. The difference matters when a report needs to include people who have no matching activity. We did not change either table. We changed where the condition was applied.",
+      "recognized": "The first result contains only the customer with an order. The second contains both customers. The difference matters when a report needs to include people who have no matching activity. We did not change either table. We changed where the condition was applied.",
+      "token_similarity": 1.0,
+      "exact_token_match": true,
+      "word_count": 43,
+      "first_word_seconds": 0,
+      "tail_seconds": 0.427,
+      "energy": {
+        "peak_dbfs": -2.0,
+        "rms_dbfs": -16.69,
+        "clipped_samples": 0
+      },
+      "wav_sha256": "da46f3dd2f71f13b0f98a651bae7729d624f0fd21a48517cfcc00d0639f1fda0"
+    },
+    {
+      "id": "takeaway",
+      "start_frame": 2023,
+      "end_frame": 2457,
+      "expected": "Choose the position of the condition based on what you want to keep. If you only want matching orders, a filter on the result can be useful. If you need to preserve every customer, check that your join does not remove the customers without orders.",
+      "recognized": "Choose the position of the condition based on what you want to keep. If you only want matching orders, a filter on the result can be useful. If you need to preserve every customer, check that your join does not remove the customers without orders.",
+      "token_similarity": 1.0,
+      "exact_token_match": true,
+      "word_count": 45,
+      "first_word_seconds": 0,
+      "tail_seconds": 0.487,
+      "energy": {
+        "peak_dbfs": -2.0,
+        "rms_dbfs": -16.38,
+        "clipped_samples": 0
+      },
+      "wav_sha256": "b75d5c07cd28c020defe28169b0ef64736d5e8e5d3f6d9ebfa17e41535004f37"
+    }
+  ],
+  "caption_cues": 50,
+  "recognized_words": 238,
+  "all_exact_token_matches": false,
+  "asr_screen_pass": false,
+  "energy": {
+    "peak_dbfs": -2.0,
+    "rms_dbfs": -16.55,
+    "clipped_samples": 0
+  },
+  "human_listening_approved": false,
+  "rights_approved": false,
+  "visual_sync_reviewed": false,
+  "release_authorized": false
+}

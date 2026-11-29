@@ -1,0 +1,15 @@
+{
+  "version": "1.0.0-rc17",
+  "day": "2026-12-03",
+  "config_sha256": "cf3259e40fcf4acca3d36b3827984d96f6ad0b059c20ed775d5fe766b9c9c75a",
+  "launcher_sha256": "745cf327d96a1fc1f04a1d9ffd0e6ffef429f08365a79072df55d86a06b92218",
+  "batch_source_sha256": "98aeaa92f47ede5f22a83605bf45e22fbf3045125dfbb6fff7ef9592e755995c",
+  "started_at_utc": "2026-11-29T12:44:16.241102+00:00",
+  "status": "COMPLETE",
+  "review_only": true,
+  "adopt_only": false,
+  "youtube_uploads": 0,
+  "youtube_schedules": 0,
+  "batch_sha256": "2eb1e524ca7cdb1c552e94dab8cd3b76ae0cfcee1128ee4cbf2c1034f1135c1b",
+  "finished_at_utc": "2026-11-29T12:56:43.074896+00:00"
+}

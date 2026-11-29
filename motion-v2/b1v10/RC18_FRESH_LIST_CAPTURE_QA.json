@@ -1,0 +1,196 @@
+{
+  "version": "1.0.0-rc17",
+  "method": "xvfb_xterm_xcb_monotonic_ffmpeg",
+  "capture_backend": "isolated Xvfb / xterm / Pillow XCB monotonic sampler",
+  "continuous": true,
+  "scripted_demo": true,
+  "dimensions": [
+    900,
+    540
+  ],
+  "fps": 6,
+  "frames": 70,
+  "capture_sha256": "7425606b464db03e63be6a48f99cbb6e43c9c7465956cd067ff005e7782f425f",
+  "events": [
+    {
+      "id": "hook",
+      "planned_seconds": 0.4,
+      "actual_seconds": 0.4845,
+      "result": [
+        [
+          9
+        ],
+        [
+          9
+        ]
+      ]
+    },
+    {
+      "id": "demonstration",
+      "planned_seconds": 2.0,
+      "actual_seconds": 2.0854,
+      "result": [
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ]
+    },
+    {
+      "id": "cause",
+      "planned_seconds": 3.8166666666666664,
+      "actual_seconds": 3.904,
+      "result": true
+    },
+    {
+      "id": "fix",
+      "planned_seconds": 5.683333333333334,
+      "actual_seconds": 5.7669,
+      "result": [
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ]
+    },
+    {
+      "id": "payoff",
+      "planned_seconds": 7.550000000000001,
+      "actual_seconds": 7.6373,
+      "result": [
+        [
+          9
+        ],
+        [
+          0
+        ]
+      ]
+    },
+    {
+      "id": "takeaway",
+      "planned_seconds": 9.516666666666667,
+      "actual_seconds": 9.6023,
+      "result": false
+    }
+  ],
+  "narration_report_sha256": "a2a20ed98bdfae0bcb68aa4b9c607c39a90918bf4cee521324809a82d62d34d9",
+  "topic": "list_shared_rows",
+  "topic_sha256": "6938b1797f524b0191141625557851be0df7ada4d0e591853ca4b6661710ee76",
+  "changes": [
+    {
+      "frame": 3,
+      "seconds": 0.5,
+      "delta": 2.1924
+    },
+    {
+      "frame": 13,
+      "seconds": 2.1666666666666665,
+      "delta": 1.51
+    },
+    {
+      "frame": 24,
+      "seconds": 4.0,
+      "delta": 1.9534
+    },
+    {
+      "frame": 35,
+      "seconds": 5.833333333333333,
+      "delta": 1.466
+    },
+    {
+      "frame": 46,
+      "seconds": 7.666666666666667,
+      "delta": 1.2228
+    },
+    {
+      "frame": 58,
+      "seconds": 9.666666666666666,
+      "delta": 1.827
+    }
+  ],
+  "capture_times_seconds": [
+    0.05817,
+    0.22238,
+    0.35593,
+    0.51657,
+    0.67276,
+    0.84054,
+    1.02108,
+    1.28976,
+    1.33991,
+    1.50753,
+    1.69957,
+    1.84411,
+    2.00912,
+    2.17637,
+    2.34133,
+    2.50712,
+    2.67292,
+    2.86204,
+    3.01932,
+    3.19357,
+    3.34037,
+    3.50573,
+    3.67176,
+    3.83863,
+    4.00598,
+    4.17186,
+    4.33883,
+    4.51251,
+    4.67243,
+    4.83843,
+    5.0052,
+    5.173,
+    5.33872,
+    5.50583,
+    5.67219,
+    5.83928,
+    6.00591,
+    6.17221,
+    6.33811,
+    6.50588,
+    6.67229,
+    6.83884,
+    7.00639,
+    7.17152,
+    7.33812,
+    7.50559,
+    7.67182,
+    7.84111,
+    8.00459,
+    8.17171,
+    8.33826,
+    8.50406,
+    8.67071,
+    8.8384,
+    9.00537,
+    9.17061,
+    9.33607,
+    9.50386,
+    9.67035,
+    9.83722,
+    10.00475,
+    10.17173,
+    10.33697,
+    10.50377,
+    10.67043,
+    10.85959,
+    11.00664,
+    11.17345,
+    11.33645,
+    11.50752
+  ],
+  "transient_blank_frames": [],
+  "grab_retries": [],
+  "max_sample_lag_seconds": 0.12309,
+  "source_sha256": {
+    "capture_monotonic_rc17.py": "72aaa74c313fc158659755bdefe7c3f3d32a5f1172bf4a6ae7a360a045144d5f",
+    "replenish_rc17.py": "839083fd41f9ea5fe3a7ad7af344fb1e6e471c4d7fcb5079a1ae5b14545ae7a6",
+    "select_topics_rc12.py": "ecb1b38f22df8a7c4479d49fb8341084ecdb3d667c91a0913bdf936dd7796d52"
+  },
+  "release_authorized": false
+}

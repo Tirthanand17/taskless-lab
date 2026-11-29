@@ -1,0 +1,11 @@
+{
+    "task_name":  "FlowMinuteRC18FreshReviewTest",
+    "task_report_sha256":  "f601032521a31e5992499c6568a9b6b5dc3fcd7a3f8da4d3888f1f8f8b709cc3",
+    "last_task_result":  0,
+    "last_run_local":  "2026-11-29T18:14:15",
+    "regression_only":  true,
+    "no_manual_repair":  true,
+    "youtube_schedules":  0,
+    "youtube_uploads":  0,
+    "review_only":  true
+}

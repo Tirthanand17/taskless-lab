@@ -1,0 +1,29 @@
+{
+  "schema": "FLOWMINUTE_RC17_SCENE_REPAIR_V1",
+  "day": "2026-12-03",
+  "topic": "list_shared_rows",
+  "role": "cause",
+  "source_sha256": "4f4c99acd8cfe63e9dc866efd817b7c33e08b95cd8638cee29b51e87bef7e155",
+  "selection_sha256": "1a9c9bbf982e3d888bd25d09c400f3fdda3adf88f2b60f1d63e3e02a00eaa81f",
+  "original_report_sha256": "90ac74dd7254adacefb35b3eb9f435c57d327a2ec69a5bfd1f3c5f1e7e696247",
+  "original_topic_sha256": "cd3637bbc5982d1f59742b73db931560d88bcc719b88d29e1694750051c97c42",
+  "topic_sha256": "6938b1797f524b0191141625557851be0df7ada4d0e591853ca4b6661710ee76",
+  "spec_sha256": "f2c3a938ae5a1b54bb8a3423f257d01dfc13ed6a152b51a61f92b23690ece46e",
+  "derived_report_sha256": "a2a20ed98bdfae0bcb68aa4b9c607c39a90918bf4cee521324809a82d62d34d9",
+  "attempts": [
+    {
+      "attempt": 1,
+      "text": "Both refer to one object.",
+      "report_sha256": "5fb4b8ae8b69c5bc887847dc36e558e3ff6a727ae75ad08d2f4ffa77cd42d40a",
+      "accepted": true
+    }
+  ],
+  "preserved_scene_hashes": [
+    "5ddf6cb7a48f2a2db34c0cfda07c64d077ef28e3ead3725d2f4a8dccdd2da76f",
+    "324bc80559d0b132bbab1c77dd0fb7c104c719c792729aa252da9ecc4b627032",
+    "139ce81b2d6b18b6b32b3e10b24e0785a214e8085fa789abb84083075b656417",
+    "d44157c858f0a4d8f2c5940929bd029d9e6d52a73cacf6622bd2d3e47799fe78",
+    "caa424bef385e1ce5fbb50a9a6240b60242d1a757a9eb45ed2905f40b5282c81"
+  ],
+  "release_authorized": false
+}
