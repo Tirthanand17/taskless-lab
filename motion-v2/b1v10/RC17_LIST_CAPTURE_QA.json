@@ -1,0 +1,196 @@
+{
+  "version": "1.0.0-rc17",
+  "method": "xvfb_xterm_xcb_monotonic_ffmpeg",
+  "capture_backend": "isolated Xvfb / xterm / Pillow XCB monotonic sampler",
+  "continuous": true,
+  "scripted_demo": true,
+  "dimensions": [
+    900,
+    540
+  ],
+  "fps": 6,
+  "frames": 70,
+  "capture_sha256": "905f7ba622fbca60c06028ff0946568f9e23eff6c7a1158cf657a6aa4705206b",
+  "events": [
+    {
+      "id": "hook",
+      "planned_seconds": 0.4,
+      "actual_seconds": 0.4109,
+      "result": [
+        [
+          9
+        ],
+        [
+          9
+        ]
+      ]
+    },
+    {
+      "id": "demonstration",
+      "planned_seconds": 2.0,
+      "actual_seconds": 2.014,
+      "result": [
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ]
+    },
+    {
+      "id": "cause",
+      "planned_seconds": 3.8166666666666664,
+      "actual_seconds": 3.8311,
+      "result": true
+    },
+    {
+      "id": "fix",
+      "planned_seconds": 5.683333333333334,
+      "actual_seconds": 5.6965,
+      "result": [
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ]
+    },
+    {
+      "id": "payoff",
+      "planned_seconds": 7.550000000000001,
+      "actual_seconds": 7.5628,
+      "result": [
+        [
+          9
+        ],
+        [
+          0
+        ]
+      ]
+    },
+    {
+      "id": "takeaway",
+      "planned_seconds": 9.516666666666667,
+      "actual_seconds": 9.5297,
+      "result": false
+    }
+  ],
+  "narration_report_sha256": "a2a20ed98bdfae0bcb68aa4b9c607c39a90918bf4cee521324809a82d62d34d9",
+  "topic": "list_shared_rows",
+  "topic_sha256": "6938b1797f524b0191141625557851be0df7ada4d0e591853ca4b6661710ee76",
+  "changes": [
+    {
+      "frame": 3,
+      "seconds": 0.5,
+      "delta": 2.1924
+    },
+    {
+      "frame": 13,
+      "seconds": 2.1666666666666665,
+      "delta": 1.51
+    },
+    {
+      "frame": 23,
+      "seconds": 3.8333333333333335,
+      "delta": 1.9534
+    },
+    {
+      "frame": 35,
+      "seconds": 5.833333333333333,
+      "delta": 1.466
+    },
+    {
+      "frame": 46,
+      "seconds": 7.666666666666667,
+      "delta": 1.2228
+    },
+    {
+      "frame": 58,
+      "seconds": 9.666666666666666,
+      "delta": 1.827
+    }
+  ],
+  "capture_times_seconds": [
+    0.03302,
+    0.18362,
+    0.33897,
+    0.51535,
+    0.67284,
+    0.89746,
+    1.00545,
+    1.17211,
+    1.33849,
+    1.50528,
+    1.67228,
+    1.83916,
+    2.0063,
+    2.17219,
+    2.33926,
+    2.50634,
+    2.67173,
+    2.83852,
+    3.00639,
+    3.17231,
+    3.33863,
+    3.5117,
+    3.6766,
+    3.8428,
+    4.0068,
+    4.17542,
+    4.33983,
+    4.50598,
+    4.67273,
+    4.83918,
+    5.00402,
+    5.17167,
+    5.33764,
+    5.50506,
+    5.67187,
+    5.83899,
+    6.00532,
+    6.17176,
+    6.33747,
+    6.50643,
+    6.67232,
+    6.84038,
+    7.00913,
+    7.1723,
+    7.33832,
+    7.50465,
+    7.67197,
+    7.83914,
+    8.00489,
+    8.17087,
+    8.33875,
+    8.50413,
+    8.67172,
+    8.8386,
+    9.00376,
+    9.17213,
+    9.33767,
+    9.51586,
+    9.67221,
+    9.83873,
+    10.00397,
+    10.17474,
+    10.34123,
+    10.50782,
+    10.6724,
+    10.84356,
+    11.01191,
+    11.17274,
+    11.3375,
+    11.50417
+  ],
+  "transient_blank_frames": [],
+  "grab_retries": [],
+  "max_sample_lag_seconds": 0.06413,
+  "source_sha256": {
+    "capture_monotonic_rc17.py": "72aaa74c313fc158659755bdefe7c3f3d32a5f1172bf4a6ae7a360a045144d5f",
+    "replenish_rc17.py": "839083fd41f9ea5fe3a7ad7af344fb1e6e471c4d7fcb5079a1ae5b14545ae7a6",
+    "select_topics_rc12.py": "ecb1b38f22df8a7c4479d49fb8341084ecdb3d667c91a0913bdf936dd7796d52"
+  },
+  "release_authorized": false
+}

@@ -1,0 +1,169 @@
+{
+  "version": "1.0.0-rc17",
+  "day": "2026-12-03",
+  "history_rows": 194,
+  "historical_duplicates": 0,
+  "source_sha256": "839083fd41f9ea5fe3a7ad7af344fb1e6e471c4d7fcb5079a1ae5b14545ae7a6",
+  "bank_sha256": "731b0246287f977c6bed5b5116d71b2c99c8a86c66ce4cfd91006c2a508df688",
+  "selected": [
+    {
+      "topic": "all_empty",
+      "title": "Python all returns True for empty input",
+      "format": "short",
+      "slot": "short_am",
+      "source_url": "https://docs.python.org/3.11/library/functions.html#all",
+      "topic_sha256": "55d340f96b9f305d216d63cbe65ddeec5347381ec955d3ed2c0d8ebb54f72d85",
+      "spec_sha256": "c7017d145440d6f89454684e8497db3632bb219ef7c0c9a0542380e4224e0de6",
+      "experiment_sha256": "388b3f4648461c918ef7617e418497ecd6130185c85af98775e7c012b8acdb5d",
+      "experiment": [
+        {
+          "command": "all([])",
+          "result": true
+        },
+        {
+          "command": "len([])",
+          "result": 0
+        },
+        {
+          "command": "any(not v for v in [])",
+          "result": false
+        },
+        {
+          "command": "bool([]) and all([])",
+          "result": false
+        },
+        {
+          "command": "check([]), check([True])",
+          "result": [
+            false,
+            true
+          ]
+        },
+        {
+          "command": "check([False])",
+          "result": false
+        }
+      ]
+    },
+    {
+      "topic": "left_join_filter",
+      "title": "SQL LEFT JOIN loses unmatched rows after WHERE",
+      "format": "long",
+      "slot": "long",
+      "source_url": "https://www.sqlite.org/lang_select.html",
+      "topic_sha256": "37b479c2860e16dd68ec2b1fc37af84fd3507e45efebc1d2c5dee9776a047ba5",
+      "spec_sha256": "57e1a26089efc2bcad2b86b087709d89de3b7012f1a83d76eac0464635e253ee",
+      "experiment_sha256": "d387d24cda926acb87d5a652c5f7eca6dc708a1db3c72fdde89b0c47c81b3c82",
+      "experiment": [
+        {
+          "command": "SELECT c.id FROM c LEFT JOIN o ON c.id=o.id WHERE o.ok=1 ORDER BY c.id",
+          "result": [
+            "A"
+          ]
+        },
+        {
+          "command": "SELECT id FROM c ORDER BY id",
+          "result": [
+            "A",
+            "B"
+          ]
+        },
+        {
+          "command": "SELECT id FROM o WHERE ok=1",
+          "result": [
+            "A"
+          ]
+        },
+        {
+          "command": "SELECT c.id FROM c LEFT JOIN o ON c.id=o.id AND o.ok=1 ORDER BY c.id",
+          "result": [
+            "A",
+            "B"
+          ]
+        },
+        {
+          "command": "WHERE / ON rows",
+          "result": [
+            [
+              "A"
+            ],
+            [
+              "A",
+              "B"
+            ]
+          ]
+        },
+        {
+          "command": "B in ON result",
+          "result": true
+        }
+      ]
+    },
+    {
+      "topic": "list_shared_rows",
+      "title": "Python list multiplication shares nested rows",
+      "format": "short",
+      "slot": "short_pm",
+      "source_url": "https://docs.python.org/3.12/library/stdtypes.html#common-sequence-operations",
+      "topic_sha256": "cd3637bbc5982d1f59742b73db931560d88bcc719b88d29e1694750051c97c42",
+      "spec_sha256": "2b45d96c9227265bf24be515afee4fc4981bc57085b78619ea1a879a2b40063a",
+      "experiment_sha256": "4de0ba1445a0ad14d6ec112cc1c1d036a915fa35408b1575dfe9ff7fadecbd5c",
+      "experiment": [
+        {
+          "command": "a=[[0]]*2; a[0][0]=9",
+          "result": [
+            [
+              9
+            ],
+            [
+              9
+            ]
+          ]
+        },
+        {
+          "command": "before",
+          "result": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        {
+          "command": "a[0] is a[1]",
+          "result": true
+        },
+        {
+          "command": "b=[[0] for _ in range(2)]",
+          "result": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        {
+          "command": "b[0][0]=9",
+          "result": [
+            [
+              9
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        {
+          "command": "b[0] is b[1]",
+          "result": false
+        }
+      ]
+    }
+  ],
+  "live_inventory_complete": false,
+  "release_authorized": false
+}

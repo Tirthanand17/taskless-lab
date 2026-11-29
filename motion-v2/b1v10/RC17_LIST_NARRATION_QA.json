@@ -1,0 +1,143 @@
+{
+  "version": "1.0.0-rc9",
+  "voice": "af_heart",
+  "synthetic": true,
+  "model_sha256": "6e742170d309016e5891a994e1ce1559c702a2ccd0075e67ef7157974f6406cb",
+  "voices_sha256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d",
+  "sample_rate": 48000,
+  "samples": 560000,
+  "duration_seconds": 11.666666666666666,
+  "frames_at_30fps": 350,
+  "narration_sha256": "6f06c351bb6394fe9d30d8b12230cbd7b6c0c98884cf57795982bad35d17b60e",
+  "captions_sha256": "ce5475eb6d15d75726574403b5ec8ac9c86cc7e49a6780045424565ae8dbbfb3",
+  "word_captions_sha256": "bd0e8fa64364914be413bbb312a53fa20fef092e7744d3504af765bf065fc872",
+  "spec_sha256": "f2c3a938ae5a1b54bb8a3423f257d01dfc13ed6a152b51a61f92b23690ece46e",
+  "script_sha256": "dc4a83e3b93989b20060a0fed20b9ba17cded6e8bdeb65939b76a7d29c62f20a",
+  "scene_timeline": [
+    {
+      "id": "hook",
+      "start_frame": 0,
+      "end_frame": 50,
+      "expected": "Why did both rows change?",
+      "recognized": "Why did both rows change?",
+      "token_similarity": 1.0,
+      "exact_token_match": true,
+      "word_count": 5,
+      "first_word_seconds": 0,
+      "tail_seconds": 0.447,
+      "energy": {
+        "peak_dbfs": -2.03,
+        "rms_dbfs": -17.84,
+        "clipped_samples": 0
+      },
+      "wav_sha256": "5ddf6cb7a48f2a2db34c0cfda07c64d077ef28e3ead3725d2f4a8dccdd2da76f"
+    },
+    {
+      "id": "demonstration",
+      "start_frame": 50,
+      "end_frame": 110,
+      "expected": "We start with identical rows.",
+      "recognized": "We start with identical rows.",
+      "token_similarity": 1.0,
+      "exact_token_match": true,
+      "word_count": 5,
+      "first_word_seconds": 0,
+      "tail_seconds": 0.5,
+      "energy": {
+        "peak_dbfs": -2.02,
+        "rms_dbfs": -18.66,
+        "clipped_samples": 0
+      },
+      "wav_sha256": "324bc80559d0b132bbab1c77dd0fb7c104c719c792729aa252da9ecc4b627032"
+    },
+    {
+      "id": "cause",
+      "start_frame": 110,
+      "end_frame": 166,
+      "expected": "Both refer to one object.",
+      "recognized": "both refer to one object.",
+      "token_similarity": 1.0,
+      "exact_token_match": true,
+      "word_count": 5,
+      "first_word_seconds": 0,
+      "tail_seconds": 0.507,
+      "energy": {
+        "peak_dbfs": -2.07,
+        "rms_dbfs": -17.37,
+        "clipped_samples": 0
+      },
+      "wav_sha256": "a5f8c7bfc15c9124cfdcbcb7381f5fa36892c6a575e92ec08518c9f01c2417af"
+    },
+    {
+      "id": "fix",
+      "start_frame": 166,
+      "end_frame": 222,
+      "expected": "Create each row separately.",
+      "recognized": "Create each row separately.",
+      "token_similarity": 1.0,
+      "exact_token_match": true,
+      "word_count": 4,
+      "first_word_seconds": 0,
+      "tail_seconds": 0.587,
+      "energy": {
+        "peak_dbfs": -2.03,
+        "rms_dbfs": -18.19,
+        "clipped_samples": 0
+      },
+      "wav_sha256": "139ce81b2d6b18b6b32b3e10b24e0785a214e8085fa789abb84083075b656417"
+    },
+    {
+      "id": "payoff",
+      "start_frame": 222,
+      "end_frame": 281,
+      "expected": "Now only one row changes.",
+      "recognized": "Now only one row changes.",
+      "token_similarity": 1.0,
+      "exact_token_match": true,
+      "word_count": 5,
+      "first_word_seconds": 0,
+      "tail_seconds": 0.547,
+      "energy": {
+        "peak_dbfs": -2.03,
+        "rms_dbfs": -17.05,
+        "clipped_samples": 0
+      },
+      "wav_sha256": "d44157c858f0a4d8f2c5940929bd029d9e6d52a73cacf6622bd2d3e47799fe78"
+    },
+    {
+      "id": "takeaway",
+      "start_frame": 281,
+      "end_frame": 350,
+      "expected": "Use separate rows for mutable data.",
+      "recognized": "Use separate rows for mutable data.",
+      "token_similarity": 1.0,
+      "exact_token_match": true,
+      "word_count": 6,
+      "first_word_seconds": 0,
+      "tail_seconds": 0.44,
+      "energy": {
+        "peak_dbfs": -2.02,
+        "rms_dbfs": -17.63,
+        "clipped_samples": 0
+      },
+      "wav_sha256": "caa424bef385e1ce5fbb50a9a6240b60242d1a757a9eb45ed2905f40b5282c81"
+    }
+  ],
+  "caption_cues": 7,
+  "recognized_words": 30,
+  "all_exact_token_matches": true,
+  "asr_screen_pass": true,
+  "energy": {
+    "peak_dbfs": -2.02,
+    "rms_dbfs": -17.76,
+    "clipped_samples": 0
+  },
+  "human_listening_approved": false,
+  "rights_approved": false,
+  "visual_sync_reviewed": false,
+  "release_authorized": false,
+  "review_derivation": "actual_single_scene_regeneration_with_original_observed_words_rebased",
+  "original_report_sha256": "90ac74dd7254adacefb35b3eb9f435c57d327a2ec69a5bfd1f3c5f1e7e696247",
+  "replacement_report_sha256": "5fb4b8ae8b69c5bc887847dc36e558e3ff6a727ae75ad08d2f4ffa77cd42d40a",
+  "derivation_source_sha256": "4f4c99acd8cfe63e9dc866efd817b7c33e08b95cd8638cee29b51e87bef7e155"
+}

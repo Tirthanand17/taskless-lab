@@ -1,0 +1,75 @@
+{
+  "schema": "FLOWMINUTE_B1_RETENTION_FIRST_V1",
+  "episode_id": "fm_20261203_all_empty_short",
+  "format": "short",
+  "series": "python_automation",
+  "duration_seconds": 10.433333333333334,
+  "title": "Python all returns True for empty input",
+  "viewer_problem": "Unexpected result from a real software operation",
+  "viewer_promise": "See the actual operation and verify its effect",
+  "source_url": "https://docs.python.org/3.11/library/functions.html#all",
+  "demo": {
+    "mode": "real_software_capture",
+    "application": "Python terminal",
+    "fixture_only": true,
+    "recording_provenance": "first_party_executed_software",
+    "local_only": true
+  },
+  "approval": {
+    "owner_watched_exact_video": false,
+    "rights_reviewed": false,
+    "facts_reviewed": false,
+    "release_signed": false,
+    "youtube_scheduled": false
+  },
+  "beats": [
+    {
+      "role": "hook",
+      "start_seconds": 0.0,
+      "end_seconds": 1.5666666666666667,
+      "visual_evidence": "actual_executed_software_frame",
+      "spoken_purpose": "The empty iterable passes all().",
+      "action_or_result": "Inspect hook result."
+    },
+    {
+      "role": "demonstration",
+      "start_seconds": 1.5666666666666667,
+      "end_seconds": 3.3666666666666667,
+      "visual_evidence": "actual_executed_software_frame",
+      "spoken_purpose": "There are no items.",
+      "action_or_result": "Inspect demonstration result."
+    },
+    {
+      "role": "cause",
+      "start_seconds": 3.3666666666666667,
+      "end_seconds": 5.166666666666667,
+      "visual_evidence": "actual_executed_software_frame",
+      "spoken_purpose": "No element is false.",
+      "action_or_result": "Inspect cause result."
+    },
+    {
+      "role": "fix",
+      "start_seconds": 5.166666666666667,
+      "end_seconds": 6.8,
+      "visual_evidence": "actual_executed_software_frame",
+      "spoken_purpose": "Combine bool and all.",
+      "action_or_result": "Inspect fix result."
+    },
+    {
+      "role": "payoff",
+      "start_seconds": 6.8,
+      "end_seconds": 8.5,
+      "visual_evidence": "actual_executed_software_frame",
+      "spoken_purpose": "Empty fails; valid data passes.",
+      "action_or_result": "Inspect payoff result."
+    },
+    {
+      "role": "takeaway",
+      "start_seconds": 8.5,
+      "end_seconds": 10.433333333333334,
+      "visual_evidence": "actual_executed_software_frame",
+      "spoken_purpose": "Check the size as well as the values.",
+      "action_or_result": "Inspect takeaway result."
+    }
+  ]
+}

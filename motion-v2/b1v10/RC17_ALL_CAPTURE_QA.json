@@ -1,0 +1,164 @@
+{
+  "version": "1.0.0-rc17",
+  "method": "xvfb_xterm_xcb_monotonic_ffmpeg",
+  "capture_backend": "isolated Xvfb / xterm / Pillow XCB monotonic sampler",
+  "continuous": true,
+  "scripted_demo": true,
+  "dimensions": [
+    900,
+    540
+  ],
+  "fps": 6,
+  "frames": 63,
+  "capture_sha256": "c7fe032d31fa3bb4c5ec5541246ba28e3e59249a00fc54ef62a39693ead75711",
+  "events": [
+    {
+      "id": "hook",
+      "planned_seconds": 0.4,
+      "actual_seconds": 0.4084,
+      "result": true
+    },
+    {
+      "id": "demonstration",
+      "planned_seconds": 2.0,
+      "actual_seconds": 2.0119,
+      "result": 0
+    },
+    {
+      "id": "cause",
+      "planned_seconds": 3.5166666666666666,
+      "actual_seconds": 3.5277,
+      "result": false
+    },
+    {
+      "id": "fix",
+      "planned_seconds": 5.316666666666667,
+      "actual_seconds": 5.327,
+      "result": false
+    },
+    {
+      "id": "payoff",
+      "planned_seconds": 6.95,
+      "actual_seconds": 6.9616,
+      "result": [
+        false,
+        true
+      ]
+    },
+    {
+      "id": "takeaway",
+      "planned_seconds": 8.65,
+      "actual_seconds": 8.6608,
+      "result": false
+    }
+  ],
+  "narration_report_sha256": "f0a68ade5a5b65509c47fc4b281cd196d13e72d579f70be6cf0fc99361f8c948",
+  "topic": "all_empty",
+  "topic_sha256": "55d340f96b9f305d216d63cbe65ddeec5347381ec955d3ed2c0d8ebb54f72d85",
+  "changes": [
+    {
+      "frame": 3,
+      "seconds": 0.5,
+      "delta": 1.8122
+    },
+    {
+      "frame": 13,
+      "seconds": 2.1666666666666665,
+      "delta": 1.5575
+    },
+    {
+      "frame": 22,
+      "seconds": 3.6666666666666665,
+      "delta": 1.8778
+    },
+    {
+      "frame": 32,
+      "seconds": 5.333333333333333,
+      "delta": 1.5397
+    },
+    {
+      "frame": 42,
+      "seconds": 7.0,
+      "delta": 1.939
+    },
+    {
+      "frame": 52,
+      "seconds": 8.666666666666666,
+      "delta": 2.0405
+    }
+  ],
+  "capture_times_seconds": [
+    0.02502,
+    0.17649,
+    0.34749,
+    0.51016,
+    0.67541,
+    0.84175,
+    1.00824,
+    1.17583,
+    1.34355,
+    1.50561,
+    1.67106,
+    1.84016,
+    2.00439,
+    2.17984,
+    2.34442,
+    2.50592,
+    2.67079,
+    2.84001,
+    3.00403,
+    3.17075,
+    3.34059,
+    3.50523,
+    3.67203,
+    3.85106,
+    4.00437,
+    4.17707,
+    4.34216,
+    4.50678,
+    4.67756,
+    4.84472,
+    5.00792,
+    5.17474,
+    5.33938,
+    5.50541,
+    5.67154,
+    5.8404,
+    6.00412,
+    6.17095,
+    6.33674,
+    6.50469,
+    6.67086,
+    6.84061,
+    7.00424,
+    7.17061,
+    7.33734,
+    7.50462,
+    7.66995,
+    7.8381,
+    8.00298,
+    8.17454,
+    8.33864,
+    8.50872,
+    8.67038,
+    8.84168,
+    9.00423,
+    9.17109,
+    9.33781,
+    9.50729,
+    9.67399,
+    9.85134,
+    10.01347,
+    10.176,
+    10.3411
+  ],
+  "transient_blank_frames": [],
+  "grab_retries": [],
+  "max_sample_lag_seconds": 0.02502,
+  "source_sha256": {
+    "capture_monotonic_rc17.py": "72aaa74c313fc158659755bdefe7c3f3d32a5f1172bf4a6ae7a360a045144d5f",
+    "replenish_rc17.py": "839083fd41f9ea5fe3a7ad7af344fb1e6e471c4d7fcb5079a1ae5b14545ae7a6",
+    "select_topics_rc12.py": "ecb1b38f22df8a7c4479d49fb8341084ecdb3d667c91a0913bdf936dd7796d52"
+  },
+  "release_authorized": false
+}

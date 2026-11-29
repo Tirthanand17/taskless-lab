@@ -1,0 +1,14 @@
+{
+  "version": "1.0.0-rc17",
+  "day": "2026-12-03",
+  "config_sha256": "0482f8734b62261d787b0c5317f3f64764d343809b338515817be3b725fadf6e",
+  "runner_sha256": "3469f66adc5021375e679d58e57a2c563650122b9388373d5e83ded707a3226a",
+  "launcher_sha256": "65490e6635f24976dd6083b11e146eddd647b8903d414b0e04fb4a1ebf5ffbf7",
+  "started_at_utc": "2026-11-29T12:24:51.401296+00:00",
+  "status": "FAILED",
+  "review_only": true,
+  "youtube_uploads": 0,
+  "youtube_schedules": 0,
+  "error_type": "CalledProcessError",
+  "finished_at_utc": "2026-11-29T12:28:01.330184+00:00"
+}

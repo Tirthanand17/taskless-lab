@@ -152,3 +152,7 @@ Installed free WSL dependencies, verified two actual December 2 Shorts with head
 ## RC16 monotonic capture
 
 Full 90.9s SQL capture and landscape render verified; December 2 complete mixed-backend review batch, strict XCB receipt/tamper tests and runner journal/retry integration with actual Short smoke and identical restart. Unattended full-batch and scheduler activation, live inventory, owner release approval remain open. See RC16_BATCH_QA.json.
+
+## RC17 scheduled review and scene repair
+
+Actual Task Scheduler production failed closed on ASR after one accepted Short. Two explicit single-scene repairs and final scheduled recovery audit completed all three December 3 review videos. See RC17_BATCH_QA.json. No recurring activation or release.

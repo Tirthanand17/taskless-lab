@@ -1,0 +1,27 @@
+{
+  "identity": {
+    "day": "2026-12-03",
+    "selection_sha256": "1a9c9bbf982e3d888bd25d09c400f3fdda3adf88f2b60f1d63e3e02a00eaa81f",
+    "runner_sha256": "3469f66adc5021375e679d58e57a2c563650122b9388373d5e83ded707a3226a"
+  },
+  "stages": {
+    "all_empty/audio": {
+      "status": "COMPLETE",
+      "sha256": "f0a68ade5a5b65509c47fc4b281cd196d13e72d579f70be6cf0fc99361f8c948"
+    },
+    "all_empty/capture": {
+      "status": "COMPLETE",
+      "sha256": "d90390db390514c1a1b3c88496ea3576a892978e51ae5985767c6404b76fd4fb"
+    },
+    "all_empty/render": {
+      "status": "COMPLETE",
+      "sha256": "236f69ce955cab7a06e4fc05d3da9833e12dd0dcb2baa4f1ef70bbe70515dbda"
+    },
+    "left_join_filter/audio": {
+      "status": "FAILED"
+    },
+    "list_shared_rows/audio": {
+      "status": "FAILED"
+    }
+  }
+}

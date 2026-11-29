@@ -1,0 +1,135 @@
+[
+  {
+    "id": "all_empty",
+    "format": "short",
+    "title": "Python all returns True for empty input",
+    "aliases": [
+      "all empty",
+      "empty iterable",
+      "vacuous truth"
+    ],
+    "source_url": "https://docs.python.org/3.11/library/functions.html#all",
+    "score": [
+      5,
+      5,
+      5
+    ],
+    "input": [],
+    "op": "all_empty",
+    "head": [
+      "Empty input passes",
+      "No values to test",
+      "Why it passes",
+      "Require input too",
+      "Now empty fails",
+      "Validate both conditions"
+    ],
+    "spoken": [
+      "This empty list passes.",
+      "There are no values to test.",
+      "No value fails the test.",
+      "Check for input as well.",
+      "Now the empty list fails.",
+      "Require input when it matters."
+    ],
+    "notes": [
+      "The empty iterable passes all().",
+      "There are no items.",
+      "No element is false.",
+      "Combine bool and all.",
+      "Empty fails; valid data passes.",
+      "Check the size as well as the values."
+    ]
+  },
+  {
+    "id": "left_join_filter",
+    "format": "long",
+    "title": "SQL LEFT JOIN loses unmatched rows after WHERE",
+    "aliases": [
+      "left join where",
+      "left join filter",
+      "outer join filter",
+      "left join on"
+    ],
+    "source_url": "https://www.sqlite.org/lang_select.html",
+    "score": [
+      5,
+      5,
+      5
+    ],
+    "input": [
+      "A",
+      "B"
+    ],
+    "op": "left_join_filter",
+    "head": [
+      "Where did B go?",
+      "Meet the source tables",
+      "The filter removes a row",
+      "Move the right side filter",
+      "Compare the two results",
+      "Choose the intended result"
+    ],
+    "spoken": [
+      "Where did that row go?",
+      "Imagine a small report with a list of customers and a separate list of orders. We want to include every customer, even if there are no orders. Our example has a customer with an order and a customer without one. The first result shows what can happen when we filter the combined data.",
+      "A left join can preserve the customer without an order. But the filter in this example is applied to the combined result. The missing order does not satisfy the condition, so that customer disappears from the report. This is a real change in the result, not a problem with the original data.",
+      "Move the condition into the join itself. The condition now determines which orders can match. The customer without a matching order can still remain in the result. Look at the recorded query and compare the rows returned by the two approaches.",
+      "The first result contains only the customer with an order. The second contains both customers. The difference matters when a report needs to include people who have no matching activity. We did not change either table. We changed where the condition was applied.",
+      "Choose the position of the condition based on what you want to keep. If you only want matching orders, a filter on the result can be useful. If you need to preserve every customer, check that your join does not remove the customers without orders."
+    ],
+    "notes": [
+      "A WHERE predicate can discard unmatched rows.",
+      "A has an order; B has none.",
+      "The WHERE filter keeps only A.",
+      "Put the right-table condition in ON.",
+      "The second query preserves B.",
+      "Choose the filter position for the goal."
+    ]
+  },
+  {
+    "id": "list_shared_rows",
+    "format": "short",
+    "title": "Python list multiplication shares nested rows",
+    "aliases": [
+      "list multiplication",
+      "nested list alias",
+      "list repetition",
+      "shared rows"
+    ],
+    "source_url": "https://docs.python.org/3.12/library/stdtypes.html#common-sequence-operations",
+    "score": [
+      5,
+      5,
+      5
+    ],
+    "input": [
+      0
+    ],
+    "op": "list_shared_rows",
+    "head": [
+      "Both rows changed",
+      "The original grid",
+      "Shared row reference",
+      "Create separate rows",
+      "Only one row changes",
+      "Avoid shared mutable rows"
+    ],
+    "spoken": [
+      "Why did both rows change?",
+      "We start with identical rows.",
+      "The rows share one object.",
+      "Create each row separately.",
+      "Now only one row changes.",
+      "Use separate rows for mutable data."
+    ],
+    "notes": [
+      "One edit changes both rows.",
+      "Repeating a list repeats references.",
+      "Both rows refer to one object.",
+      "Create each inner list independently.",
+      "Only the first row changes.",
+      "Test object identity when needed."
+    ]
+  }
+]

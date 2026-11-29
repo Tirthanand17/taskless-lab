@@ -1,0 +1,29 @@
+{
+  "schema": "FLOWMINUTE_RC17_SCENE_REPAIR_V1",
+  "day": "2026-12-03",
+  "topic": "left_join_filter",
+  "role": "hook",
+  "source_sha256": "4f4c99acd8cfe63e9dc866efd817b7c33e08b95cd8638cee29b51e87bef7e155",
+  "selection_sha256": "1a9c9bbf982e3d888bd25d09c400f3fdda3adf88f2b60f1d63e3e02a00eaa81f",
+  "original_report_sha256": "54ab56c5a2aba1ea525364a14cd565b830747b2c91320d8562ab8116ae64033c",
+  "original_topic_sha256": "37b479c2860e16dd68ec2b1fc37af84fd3507e45efebc1d2c5dee9776a047ba5",
+  "topic_sha256": "bf3a2ca7f0d30ff952f4b4862e27884b382d514e9481bd63b78030b681266c48",
+  "spec_sha256": "b1a1b74d99acdd0c101bdfec67bfdacccde70e19cf59db708a2549e750842f98",
+  "derived_report_sha256": "e1a2ef51ffe78f996d7afd6dcd81580c723faa59cae223babde0f4cf72a9bebe",
+  "attempts": [
+    {
+      "attempt": 1,
+      "text": "A customer disappeared.",
+      "report_sha256": "7c8170af1e6537d62538216aad8aa8ce3a3c28bea5d12c5e29e13a9231c4e8c3",
+      "accepted": true
+    }
+  ],
+  "preserved_scene_hashes": [
+    "238f22b58ca6418dc7dc0200979de190c5c53097fbec16aa13d05d9c46b2210d",
+    "6225fe4272a74ee90cd660ae442a4de02a849d3a86902467be4b6874a6ec0936",
+    "f91de34ed8234cb84cb85c6c6e5c495942a5518dd78d58ae235e82df72e81010",
+    "da46f3dd2f71f13b0f98a651bae7729d624f0fd21a48517cfcc00d0639f1fda0",
+    "b75d5c07cd28c020defe28169b0ef64736d5e8e5d3f6d9ebfa17e41535004f37"
+  ],
+  "release_authorized": false
+}

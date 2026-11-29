@@ -1,0 +1,12 @@
+{
+  "schema": "FLOWMINUTE_B1_MONOTONIC_XCB_CAPTURE_V2",
+  "episode_id": "fm_20261203_all_empty_short",
+  "capture_method": "xvfb_xterm_xcb_monotonic_ffmpeg",
+  "capture_sha256": "c7fe032d31fa3bb4c5ec5541246ba28e3e59249a00fc54ef62a39693ead75711",
+  "capture_bytes": 142032,
+  "fixture_sha256": "388b3f4648461c918ef7617e418497ecd6130185c85af98775e7c012b8acdb5d",
+  "evidence_sha256": "d90390db390514c1a1b3c88496ea3576a892978e51ae5985767c6404b76fd4fb",
+  "private_data": false,
+  "release_approved": false,
+  "youtube_uploads": 0
+}

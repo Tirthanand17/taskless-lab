@@ -1,0 +1,49 @@
+{
+  "version": "1.0.0-rc9",
+  "voice": "af_heart",
+  "synthetic": true,
+  "model_sha256": "6e742170d309016e5891a994e1ce1559c702a2ccd0075e67ef7157974f6406cb",
+  "voices_sha256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d",
+  "sample_rate": 48000,
+  "samples": 89600,
+  "duration_seconds": 1.8666666666666667,
+  "frames_at_30fps": 56,
+  "narration_sha256": "a5f8c7bfc15c9124cfdcbcb7381f5fa36892c6a575e92ec08518c9f01c2417af",
+  "captions_sha256": "fed7a1c15eaddc33475306df8879ba85acfe9986cfbe043575005c627c0c8ea1",
+  "word_captions_sha256": "c13e0f4f722ce75e5ccb021d3d04ee596f81b9dae534d2e81283b790701dfee4",
+  "spec_sha256": "178aecd2f03768e0babe947189444074b87b082c1def16693c475142d4fa1270",
+  "script_sha256": "dc4a83e3b93989b20060a0fed20b9ba17cded6e8bdeb65939b76a7d29c62f20a",
+  "scene_timeline": [
+    {
+      "id": "cause",
+      "start_frame": 0,
+      "end_frame": 56,
+      "expected": "Both refer to one object.",
+      "recognized": "both refer to one object.",
+      "token_similarity": 1.0,
+      "exact_token_match": true,
+      "word_count": 5,
+      "first_word_seconds": 0,
+      "tail_seconds": 0.507,
+      "energy": {
+        "peak_dbfs": -2.07,
+        "rms_dbfs": -17.37,
+        "clipped_samples": 0
+      },
+      "wav_sha256": "a5f8c7bfc15c9124cfdcbcb7381f5fa36892c6a575e92ec08518c9f01c2417af"
+    }
+  ],
+  "caption_cues": 1,
+  "recognized_words": 5,
+  "all_exact_token_matches": true,
+  "asr_screen_pass": true,
+  "energy": {
+    "peak_dbfs": -2.07,
+    "rms_dbfs": -17.37,
+    "clipped_samples": 0
+  },
+  "human_listening_approved": false,
+  "rights_approved": false,
+  "visual_sync_reviewed": false,
+  "release_authorized": false
+}
