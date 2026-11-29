@@ -148,3 +148,7 @@ Exact December 1 review packages, protected owner inventory guard, bounded captu
 ## RC15 isolated capture
 
 Installed free WSL dependencies, verified two actual December 2 Shorts with headless capture and date-driven runner, accepted numeric representation-only SUM narration correction. Long capture rejected twice around 32s; no complete unattended batch or release. See RC15_SHORTS_REVIEW_QA.json.
+
+## RC16 monotonic capture
+
+Full 90.9s SQL capture and landscape render verified; December 2 complete mixed-backend review batch, strict XCB receipt/tamper tests and runner journal/retry integration with actual Short smoke and identical restart. Unattended full-batch and scheduler activation, live inventory, owner release approval remain open. See RC16_BATCH_QA.json.

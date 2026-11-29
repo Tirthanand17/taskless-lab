@@ -1,0 +1,21 @@
+{
+  "identity": {
+    "day": "2026-12-02",
+    "selection_sha256": "0032b877448d875c1b2ee4312950971d5101ab3dc36ae6fee38f62bd36a2030a",
+    "runner_sha256": "dd92ffe9b6d0618d625c1d9b276d3f6db49db090d132a163409b09957f216333"
+  },
+  "stages": {
+    "zip_mismatch/audio": {
+      "status": "COMPLETE",
+      "sha256": "af819f32f4ffc73e6ce99384d45a1653c440ab5bae451a55ba26ea0b894d5731"
+    },
+    "zip_mismatch/capture": {
+      "status": "COMPLETE",
+      "sha256": "12110d8e6f6dbfe67391afaeecf9c3ef2c45a14624a295fad83d919596ff1bbe"
+    },
+    "zip_mismatch/render": {
+      "status": "COMPLETE",
+      "sha256": "b9804be84537a8f7bbf67be1ad1f87cea06edb73a6f126b34ce65667697047ac"
+    }
+  }
+}

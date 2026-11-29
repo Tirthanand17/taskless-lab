@@ -1,0 +1,19 @@
+{
+  "version": "1.0.0-rc16",
+  "source_sha256": "bfbfabfe2ab6641e70aa836ae59846c59fdf0e54ae97efc3750438c83d8529b5",
+  "capture_report_sha256": "343aa52ee05516685dcd342373c051da5dc4dc875aec2409c41db4252ed9e1fb",
+  "receipt_sha256": "7fa25c4d114d4d58ea786b2722da4f6288b595f161caaec88e0b291263390ab3",
+  "actual_media_positive_check": true,
+  "rejections": {
+    "clock": "XCB_CLOCK",
+    "clock_order": "XCB_CLOCK",
+    "event": "XCB_EVENT_RESULT",
+    "source": "XCB_SOURCE_HASH",
+    "approval": "XCB_RECEIPT_SCOPE",
+    "method": "XCB_RECEIPT_SCOPE",
+    "frame_count": "XCB_FRAME_SCOPE",
+    "fixture_hash": "XCB_EXACT_BYTES",
+    "unknown_field": "XCB_RECEIPT_SCHEMA"
+  },
+  "release_authorized": false
+}

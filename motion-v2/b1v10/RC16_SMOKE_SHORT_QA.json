@@ -1,0 +1,173 @@
+{
+  "version": "1.0.0-rc16",
+  "topic": "zip_mismatch",
+  "episode_id": "fm_20261202_zip_mismatch_short",
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 30,
+  "frames": 378,
+  "duration_seconds": 12.6,
+  "voice": "af_heart",
+  "audio": {
+    "decoded_samples": 604800,
+    "clipped_samples": 0,
+    "loudness": {
+      "input_i": -19.57,
+      "input_tp": -1.35,
+      "input_lra": 4.6
+    }
+  },
+  "pre_master_loudness": {
+    "input_i": -20.2,
+    "input_tp": -1.98,
+    "input_lra": 4.6
+  },
+  "master_gain_db": 0.63,
+  "capture_sha256": "cdd5ac814254f07e6191496b27662c8ecec6c01c26a805b3616fb57583b03845",
+  "capture_report_sha256": "12110d8e6f6dbfe67391afaeecf9c3ef2c45a14624a295fad83d919596ff1bbe",
+  "narration_report_sha256": "af819f32f4ffc73e6ce99384d45a1653c440ab5bae451a55ba26ea0b894d5731",
+  "spec_sha256": "f3b40063e8e34b783ddf43d516182613b26c766b405eb88189411a6a17fbc55a",
+  "mp4_sha256": "dcb84268bb76f564acfb8bffb7d94dfe61ab6708408330b07b4427413756033d",
+  "render_source_sha256": "95149e5fb872669b187d4418c2ea4d7eebfe9ef738f88adb4829f015e1588624",
+  "capture_validator_sha256": "6942dcd83de49380d65cc2469dabf7d1f5d043e0ae9185cef93a362c759e77f2",
+  "topic_sha256": "de06fea8d176b483192499d7f37c3f78c7f0d2e09e2cfdd1bfdc03d1abacb932",
+  "design_dependency_sha256": "b0f5eb8e61672850234e8d2e93874f1f599dbccd1be003a808d0411849dd7ab7",
+  "event_starts_frames": [
+    0,
+    23,
+    68,
+    113,
+    193,
+    253,
+    318
+  ],
+  "source_crop": [
+    0,
+    0,
+    482,
+    248
+  ],
+  "display_rect": [
+    84,
+    902,
+    800,
+    412
+  ],
+  "panel_rect": [
+    72,
+    354,
+    824,
+    390
+  ],
+  "motion_checks": [
+    {
+      "start_frame": 23,
+      "delta": 9.0183
+    },
+    {
+      "start_frame": 68,
+      "delta": 17.5918
+    },
+    {
+      "start_frame": 113,
+      "delta": 3.2973
+    },
+    {
+      "start_frame": 193,
+      "delta": 4.7923
+    },
+    {
+      "start_frame": 253,
+      "delta": 10.7313
+    },
+    {
+      "start_frame": 318,
+      "delta": 3.6946
+    }
+  ],
+  "caption_font_px": 58,
+  "visual_source_sha256": "9e27971630a333d1d564e530a0b802a7f23b8cc3873fc8fcf0585defad321ea7",
+  "animation_dependency_sha256": "e526ab9e1c2f6dd27c82146cc42e129e3790ac428bf1c44cb9b760f7f23361be",
+  "landscape_caption_source_sha256": "fe659f72bdddc29a7fd833b0f60af4aaa00fba6f8e908a4cbc7d0763928a9863",
+  "creative_brief_sha256": "3883e58af45ad8490117278ed3c316e697e946b39d56466af4882ba8f9fe0c3d",
+  "receipt_sha256": "629047c785fbdfc0a0c1e7fc523933954cf7fe1ab841b5b2a70e6530257100ce",
+  "identity": {
+    "status": "CREATIVE_BRIEF_VALIDATED_NOT_RELEASE_APPROVED",
+    "episode_id": "fm_20261202_zip_mismatch_short",
+    "format": "short",
+    "series": "python_automation",
+    "duration_seconds": 12.6,
+    "opening_proof_by_seconds": 1.6666666666666667,
+    "first_real_action_at_seconds": 1.6666666666666667,
+    "visible_payoff_at_seconds": 7.966666666666667,
+    "narrative_beats": 6,
+    "owner_approval": false,
+    "youtube_uploads": 0,
+    "capture_status": "MONOTONIC_XCB_HASH_VERIFIED_REVIEW_ONLY",
+    "capture_sha256": "cdd5ac814254f07e6191496b27662c8ecec6c01c26a805b3616fb57583b03845"
+  },
+  "observed": [
+    {
+      "frame": 0,
+      "source_frame": 0,
+      "error": 0.3521
+    },
+    {
+      "frame": 25,
+      "source_frame": 5,
+      "error": 0.3352
+    },
+    {
+      "frame": 30,
+      "source_frame": 6,
+      "error": 0.3295
+    },
+    {
+      "frame": 75,
+      "source_frame": 15,
+      "error": 0.325
+    },
+    {
+      "frame": 140,
+      "source_frame": 28,
+      "error": 0.2538
+    },
+    {
+      "frame": 209,
+      "source_frame": 41,
+      "error": 0.3112
+    },
+    {
+      "frame": 272,
+      "source_frame": 54,
+      "error": 0.385
+    },
+    {
+      "frame": 342,
+      "source_frame": 68,
+      "error": 0.2832
+    },
+    {
+      "frame": 377,
+      "source_frame": 74,
+      "error": 0.2827
+    }
+  ],
+  "opening_changes": [
+    {
+      "frame": 20,
+      "seconds": 0.6666666666666666,
+      "delta": 11.888
+    },
+    {
+      "frame": 65,
+      "seconds": 2.1666666666666665,
+      "delta": 9.1641
+    }
+  ],
+  "full_decode_pass": true,
+  "human_playback_approved": false,
+  "release_authorized": false
+}
