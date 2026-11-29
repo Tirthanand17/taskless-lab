@@ -421,3 +421,10 @@ batch_recovery_rc20.py -text
 review_queue_rc20.py -text
 test_rc20_recovery.py -text
 RC20_DEC04_BATCH_QA.json -text
+
+reconcile_queue_rc21.py -text
+test_rc21_reconciliation.py -text
+queue_health_rc21.py -text
+release_handoff_rc21.py -text
+RC21_DEC04_HANDOFF_QA.json -text
+RC21_DEC04_RECONCILIATION_QA.json -text

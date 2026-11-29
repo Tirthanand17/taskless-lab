@@ -170,3 +170,7 @@ Two date-bound research selections registered, actual nonempty scheduled job lau
 ## RC20 recovery preflight
 
 December 4 scheduled job verified two of three outputs; 291-frame repaired narration failed the existing capture minimum. Versioned multi-scene recovery now checks duration before capture and uses equivalent longer sorting narration. Eight targeted tests passed. Full recovered batch, queue reconciliation, live OAuth and signed handoff remain open until independently verified. No release.
+
+## RC21 reconciliation and review handoff
+
+Recovered Dec 4 queue reconciled with exact media hashes and original failure evidence, repeat invocation verified. Three unsigned review packages generated; queue health reports one remaining fresh registered date. Twelve targeted regression tests passed. Continuous replenishment, fresh unattended queue completion, live inventory and protected approval/release remain open.

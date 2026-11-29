@@ -1,0 +1,21 @@
+{
+  "schema": "FLOWMINUTE_RC21_RECONCILIATION_V1",
+  "day": "2026-12-04",
+  "before": {
+    "anchor_sha256": "f94b488f806f93427fe5f4b9754dac7cce51b1574d0fd0844b88753f5774fea8",
+    "status": "FAILED",
+    "error_type": "RecoveryRefused"
+  },
+  "after": {
+    "anchor_sha256": "f94b488f806f93427fe5f4b9754dac7cce51b1574d0fd0844b88753f5774fea8",
+    "status": "COMPLETE",
+    "batch_sha256": "fb9a16a895241ec177c92a66ffd2a02e46ac210f055b1d795c3ac9f5ae1542f0",
+    "recovered": true,
+    "original_failure_sha256": "5a84de438d2e97398ce9f2a2e6560cba78b18f34c5586bac303f829c1179df07"
+  },
+  "old_ledger_sha256": "7df3821d1532fe58be12fba2352cd4c7e9509d3da99e7e4f8364ca93ae5b923e",
+  "review_only": true,
+  "release_authorized": false,
+  "youtube_uploads": 0,
+  "youtube_schedules": 0
+}

@@ -1,0 +1,89 @@
+{
+  "schema": "FLOWMINUTE_RC21_REVIEW_HANDOFF_V1",
+  "day": "2026-12-04",
+  "channel_id": "UCCcL9Q_jqVq6LJmnYUSAFZA",
+  "source_batch_sha256": "fb9a16a895241ec177c92a66ffd2a02e46ac210f055b1d795c3ac9f5ae1542f0",
+  "source_sha256": "8c936001e4a93866ae9a0e3a1c4c0de20ff3e0b821b02aa3e378bc35610936a5",
+  "items": [
+    {
+      "episode_id": "fm_20261204_sort_numeric_text_short",
+      "topic": "sort_numeric_text",
+      "title": "Python sorted: Why 10 Comes Before 2 #Shorts",
+      "format": "short",
+      "proposed_publish_at_utc": "2026-12-04T05:30:00Z",
+      "files": {
+        "video.mp4": "1cc7c233c4660e0eb6adf7a6289888afd4b39941bbd7b151647a9de421386f8f",
+        "captions.srt": "95de8624b03f5ef9e637503fd8c025a8370b6ce7fa5373da7734a6834f822bee",
+        "thumbnail.jpg": "c03d8bf88ec3de736ccd04fd3a1432a0e813a406c22509b7cc3cd618c4b44893",
+        "episode.json": "55921869c589298929624118122cf26b21c9d2f9b1e5fc63bd0bfb0f142da251"
+      },
+      "caption_cues": 8,
+      "audio": {
+        "decoded_samples": 547200,
+        "clipped_samples": 0,
+        "loudness": {
+          "input_i": -17.75,
+          "input_tp": -1.97,
+          "input_lra": 2.4
+        }
+      },
+      "approval_template_sha256": "8aef1c7b83c751f5151a9ce66855932d2c48cf5f58bf9884fdb320589034fc7f",
+      "release_authorized": false
+    },
+    {
+      "episode_id": "fm_20261204_not_in_null_long",
+      "topic": "not_in_null",
+      "title": "SQL NOT IN: Why Did Every Row Vanish?",
+      "format": "long",
+      "proposed_publish_at_utc": "2026-12-04T10:30:00Z",
+      "files": {
+        "video.mp4": "a1eaabdfa046949de4a36f75987bad29f6149f08fef516d388ffdef4b6824902",
+        "captions.srt": "a3ec55e39f05fe1011f8540295a917768f1396c6441d9f26bbdbed2b3dea1c03",
+        "thumbnail.jpg": "ca8155d5938cb2fe6f6071c31bee3e4633b273b18c1af437d077cf338f1eeb36",
+        "episode.json": "b65b5695b488d949e8a59c455bf333a148885b70a49b60840271d272b4bd3bd2"
+      },
+      "caption_cues": 48,
+      "audio": {
+        "decoded_samples": 4004800,
+        "clipped_samples": 0,
+        "loudness": {
+          "input_i": -16.38,
+          "input_tp": -1.96,
+          "input_lra": 2.6
+        }
+      },
+      "approval_template_sha256": "798e28e246724edca512938997f3cef50bed60eb917a72771ef6962944047c05",
+      "release_authorized": false
+    },
+    {
+      "episode_id": "fm_20261204_round_even_short",
+      "topic": "round_even",
+      "title": "Python round: Why 2.5 Becomes 2 #Shorts",
+      "format": "short",
+      "proposed_publish_at_utc": "2026-12-04T15:00:00Z",
+      "files": {
+        "video.mp4": "fd35b731a609c2bfed9e1ffe1519d1da62d52353f42f9583e42d0da2b8d40524",
+        "captions.srt": "f98ead43ac9d6df3e0b65bf128a69abeec42299622dcd3240c15a631323cfbe3",
+        "thumbnail.jpg": "bf6be532a2fa7494b97da2b52b6bb32342fbe07a6df13ee01bb632717e012b83",
+        "episode.json": "74ce1998cf96b588c7376369c0c72b42ae53e6f36ff56af10993d2b2c62d8f49"
+      },
+      "caption_cues": 6,
+      "audio": {
+        "decoded_samples": 542400,
+        "clipped_samples": 0,
+        "loudness": {
+          "input_i": -18.65,
+          "input_tp": -1.99,
+          "input_lra": 1.9
+        }
+      },
+      "approval_template_sha256": "3f29770bbeb123f20c65130da1fbae1c24b8de8e8087e72f91c74d1aaedab6f8",
+      "release_authorized": false
+    }
+  ],
+  "release_ready_count": 0,
+  "owner_inventory_complete": false,
+  "protected_main_artifact_available": false,
+  "youtube_uploads": 0,
+  "youtube_schedules": 0
+}
