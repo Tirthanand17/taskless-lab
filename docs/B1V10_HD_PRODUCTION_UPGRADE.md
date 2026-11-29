@@ -128,3 +128,7 @@ Complete November 30 generic review batch, explicit narration revisions, restart
 ## RC13 phase 1
 
 Animated results on all three November 30 review exports; exact audio retained, 18 entrance-motion and 21 sampled source/caption checks passed. Corrected RC12 overlay-coordinate metadata in new reports only. RC13_ANIMATED_BATCH_QA.json. New renderer integration, richer pacing, live inventory, unattended scheduling and release approval remain open.
+
+## RC13 phase 2
+
+Direct animated renderer supports six topic layouts and correct overlay metadata; portrait export passed. New 96.57s UNION narration passed, but two Windows capture attempts failed; landscape output and unattended production remain held. No release.

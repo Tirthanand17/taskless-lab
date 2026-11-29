@@ -1,0 +1,13 @@
+{
+  "day": "2026-12-01",
+  "topic": "union_duplicates",
+  "selection_sha256": "86b99ea60f8be470f6420da950ba8d707c5e80fd78a536d10cb12c1cecc5e152",
+  "original_topic_sha256": "7048f83262db61e61bf8d868cfa84a1e3446cd13ec186ab87097abf4a97f76cb",
+  "original_spec_sha256": "2c886f0c48660024a36244e7add79c30c1a0ba2873309a8cfbd8c7a815794a71",
+  "topic_sha256": "60571ea7e716179f7deb6a8c5fa8c674cb57f4c19aa015d76f11e509997917bd",
+  "spec_sha256": "5bc6f8be8b87ddb6a8a5a97e6df54093849c3f8703069400b09dde85690d199e",
+  "experiment_sha256": "e46acacbc3a754a4943b51ad37bbf24a051d02cb6e45e1ff4801fa50ab8a62f6",
+  "script_source_sha256": "d9546d3cf16b7a34656870a7e16002859a3c773acab4c5f7c0be5e224515fb71",
+  "word_count": 268,
+  "release_authorized": false
+}

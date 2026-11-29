@@ -1,0 +1,139 @@
+{
+  "version": "1.0.0-rc9",
+  "voice": "af_heart",
+  "synthetic": true,
+  "model_sha256": "6e742170d309016e5891a994e1ce1559c702a2ccd0075e67ef7157974f6406cb",
+  "voices_sha256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d",
+  "sample_rate": 48000,
+  "samples": 4635200,
+  "duration_seconds": 96.56666666666666,
+  "frames_at_30fps": 2897,
+  "narration_sha256": "ac57aec3f50e230e64cda0b4abf2314eebb6bdab7d9e2baa935754f1728972f4",
+  "captions_sha256": "f2a3f6e1930a3ee2a11ced687ecfabc9b81a2f9ea72b904074bc105e74a65129",
+  "word_captions_sha256": "250238e501957028ee757f05c395ab3ee5dbb202d857cfb53cbe6ae52a6f7298",
+  "spec_sha256": "5bc6f8be8b87ddb6a8a5a97e6df54093849c3f8703069400b09dde85690d199e",
+  "script_sha256": "dc4a83e3b93989b20060a0fed20b9ba17cded6e8bdeb65939b76a7d29c62f20a",
+  "scene_timeline": [
+    {
+      "id": "hook",
+      "start_frame": 0,
+      "end_frame": 55,
+      "expected": "Where did that extra record go?",
+      "recognized": "Where did that extra record go?",
+      "token_similarity": 1.0,
+      "exact_token_match": true,
+      "word_count": 6,
+      "first_word_seconds": 0,
+      "tail_seconds": 0.373,
+      "energy": {
+        "peak_dbfs": -2.0,
+        "rms_dbfs": -21.12,
+        "clipped_samples": 0
+      },
+      "wav_sha256": "c682e1b57da6029760d5c5cb9203d9889beaf7d50d861d720eb8a3957250ace9"
+    },
+    {
+      "id": "demonstration",
+      "start_frame": 55,
+      "end_frame": 619,
+      "expected": "Imagine a report that combines activity from separate sources. We have a small local database with a pair of tables. Each contains a pair of entries. The same value appears in both tables. For this example, each entry represents a separate event, even when the displayed value happens to be identical.",
+      "recognized": "Imagine a report that combines activity from separate sources. We have a small local database with a pair of tables. Each contains a pair of entries. The same value appears in both tables. For this example, each entry represents a separate event, even when the displayed value happens to be identical.",
+      "token_similarity": 1.0,
+      "exact_token_match": true,
+      "word_count": 51,
+      "first_word_seconds": 0,
+      "tail_seconds": 0.48,
+      "energy": {
+        "peak_dbfs": -2.0,
+        "rms_dbfs": -16.53,
+        "clipped_samples": 0
+      },
+      "wav_sha256": "e2f76056b10fcfd863f194fd1ccd7d528b8be384a5f31addd3ee0bed90e98ae1"
+    },
+    {
+      "id": "cause",
+      "start_frame": 619,
+      "end_frame": 1222,
+      "expected": "The first query uses union. This operation combines the result rows and removes duplicates. Look at the repeated value. It appears just once in the result. That is useful when you need a list of distinct values, but it can hide events when the result contains only a label. The database is following the instruction we gave it.",
+      "recognized": "The first query uses union. This operation combines the result rows and removes duplicates. Look at the repeated value. It appears just once in the result. That is useful when you need a list of distinct values, but it can hide events when the result contains only a label. The database is following the instruction we gave it.",
+      "token_similarity": 1.0,
+      "exact_token_match": true,
+      "word_count": 58,
+      "first_word_seconds": 0,
+      "tail_seconds": 0.34,
+      "energy": {
+        "peak_dbfs": -2.0,
+        "rms_dbfs": -16.79,
+        "clipped_samples": 0
+      },
+      "wav_sha256": "da6ded7a19476220d2f11bb6077efa5fe203a87985e58cac31d05d476479af68"
+    },
+    {
+      "id": "fix",
+      "start_frame": 1222,
+      "end_frame": 1778,
+      "expected": "Now use union all, as shown in the recording. This operation retains the rows from both queries. It does not perform duplicate removal. The repeated value appears again, because both source rows are included. Notice that we are using the same source data. Only the operation has changed.",
+      "recognized": "Now use Union All as shown in the recording. This operation retains the rows from both queries. It does not perform duplicate removal. The repeated value appears again because both source rows are included. Notice that we are using the same source data. Only the operation has changed.",
+      "token_similarity": 1.0,
+      "exact_token_match": true,
+      "word_count": 48,
+      "first_word_seconds": 0,
+      "tail_seconds": 0.393,
+      "energy": {
+        "peak_dbfs": -2.0,
+        "rms_dbfs": -16.7,
+        "clipped_samples": 0
+      },
+      "wav_sha256": "30b499a982cb0f13e0abfb1e9ebed227df1c5a248f70fc6efeaa7596a2b59e72"
+    },
+    {
+      "id": "payoff",
+      "start_frame": 1778,
+      "end_frame": 2243,
+      "expected": "Compare the results carefully. The distinct list has fewer rows than the full list. We can check this by counting the output of each query. The count alone tells us there is a difference, but inspecting the actual values also shows which value was repeated.",
+      "recognized": "Compare the results carefully. The distinct list has fewer rows than the full list. We can check this by counting the output of each query. The count alone tells us there is a difference, but inspecting the actual values also shows which value was repeated.",
+      "token_similarity": 1.0,
+      "exact_token_match": true,
+      "word_count": 45,
+      "first_word_seconds": 0,
+      "tail_seconds": 0.46,
+      "energy": {
+        "peak_dbfs": -2.0,
+        "rms_dbfs": -16.46,
+        "clipped_samples": 0
+      },
+      "wav_sha256": "abb4f682c12cc11f8ca527ad08d9e190b19dc41cb2911920ffcafa6b6bfedbf2"
+    },
+    {
+      "id": "takeaway",
+      "start_frame": 2243,
+      "end_frame": 2897,
+      "expected": "Think about what your report is supposed to represent. For a list of unique labels, removing duplicate values can be correct. For an event log, preserving every event may be essential. Include a suitable identifier when you need to distinguish individual events. Choose the operation based on the meaning of the data, rather than assuming that repeated values are mistakes.",
+      "recognized": "Think about what your report is supposed to represent. For a list of unique labels, removing duplicate values can be correct. For an event log, preserving every event may be essential. Include a suitable identifier when you need to distinguish individual events. Choose the operation based on the meaning of the data, rather than assuming that repeated values are mistakes.",
+      "token_similarity": 1.0,
+      "exact_token_match": true,
+      "word_count": 60,
+      "first_word_seconds": 0,
+      "tail_seconds": 0.58,
+      "energy": {
+        "peak_dbfs": -1.99,
+        "rms_dbfs": -16.24,
+        "clipped_samples": 0
+      },
+      "wav_sha256": "a33b50d6d7ff32688ca904b38ba48663e90bda43a7bc2877b8728bc1181d2c29"
+    }
+  ],
+  "caption_cues": 57,
+  "recognized_words": 268,
+  "all_exact_token_matches": true,
+  "asr_screen_pass": true,
+  "energy": {
+    "peak_dbfs": -1.99,
+    "rms_dbfs": -16.59,
+    "clipped_samples": 0
+  },
+  "human_listening_approved": false,
+  "rights_approved": false,
+  "visual_sync_reviewed": false,
+  "release_authorized": false
+}

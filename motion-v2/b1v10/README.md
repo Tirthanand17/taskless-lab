@@ -440,3 +440,13 @@ python animate_results_rc13.py --workspace C:\path\to\rc12-nov30-r2 --topic boun
 python audit_animation_rc13.py --workspace C:\path\to\rc12-nov30-r2 --output C:\path\to\new-report.json
 ```
 Repeat animation for strip_chars and count_missing. The audit expects animation-rc13 folders under each selected topic. See RC13_ANIMATED_BATCH_QA.json. No uploads or schedule changes.
+
+## RC13 phase 2 — direct animated rendering and extended narration
+
+The new renderer render_generic_rc13p2.py integrates the native result panel during initial rendering, eliminating the separate post-process animation encode. The visual adapter supports all six registered RC12 operations; 126 sampled layout states passed. Long-format caption style is 56px, using the existing RC11 measured caption layout; portrait remains 58px. The contact-sheet coordinate variable is separate from the actual overlay coordinate, and the report now bounds-checks the display rectangle. Existing RC12 and RC13 phase 1 evidence is unchanged.
+
+Actual direct portrait test: strip_chars re-rendered using existing verified narration and capture, 415 frames, 1080x1920 at 30fps, 664000 decoded audio samples, zero clipped samples, six animation-motion checks and sampled source comparisons passed. The corrected display rectangle is [118,902,730,414]. The soundtrack was remixed and encoded by the direct renderer; exact audio identity with earlier exports is not claimed. The long layout and caption code are implemented, but full direct landscape media verification remains open.
+
+The December 1 UNION lesson was extended separately from the immutable selection receipt, with 268 recognized words, all six normalized scenes exact, 57 caption cues and 96.5667 seconds of new af_heart narration. Its original six executed fixture results are unchanged. First attempted capture rejected at 0.641s maximum timing deviation against the unchanged 0.35s gate; the second failed repeated Windows window grabs after 60s. Both attempts are held locally; no accepted new UNION capture or final video. The separate extended-lesson audit is compiled but not exercised end to end. Do not publish an incomplete lesson. Live inventory, unattended daily execution, full daily runner integration and human release approval remain open. No uploads or schedule changes.
+
+Reproduce the direct portrait renderer with existing RC12 artifacts: python render_generic_rc13p2.py --topic strip_chars --day 2026-11-30 --folder <topic-folder> --capture <topic-folder>/capture --out <new-review-folder> --ffmpeg <ffmpeg>. The extended lesson can be prepared with extend_union_rc13.py --source <December-1-selection> --out <new-folder>. The capture gate remains unchanged.

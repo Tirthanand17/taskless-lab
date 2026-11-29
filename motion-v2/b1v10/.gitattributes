@@ -230,3 +230,14 @@ RC13_STRIP_ANIMATION_QA.json -text
 RC13_COUNT_ANIMATION_QA.json -text
 RC13_DEQUE_ANIMATION_QA.json -text
 RC13_ANIMATED_BATCH_QA.json -text
+audit_extended_union_rc13.py -text
+extend_union_rc13.py -text
+render_generic_rc13p2.py -text
+test_direct_render_rc13.py -text
+visual_rc13p2.py -text
+RC13_UNION_EXTENSION_QA.json -text
+RC13_UNION_NARRATION_QA.json -text
+RC13_UNION_REJECTED_TIMING_QA.json -text
+RC13_DIRECT_STRIP_SHORT_QA.json -text
+RC13_DIRECT_STRIP_CREATIVE_BRIEF.json -text
+RC13_DIRECT_STRIP_CAPTURE_RECEIPT.json -text
