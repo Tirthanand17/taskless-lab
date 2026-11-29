@@ -1,0 +1,27 @@
+{
+  "version": "1.0.0-rc13-phase3",
+  "topic": "union_duplicates",
+  "rejected_original_lag_seconds": 0.6410000000000053,
+  "rejected_original_report_sha256": "fd21cf81f14b522dfd6d59b7b0af2440af2bf3460578a2d468f7132e989f54e1",
+  "minimized_window_error": "window size changed from (888, 542) to (199, 34)",
+  "rejected_geometry_report_sha256": "68a7ebf6544d56378eae779530624c3dca028dfa89a2a09c7dfc83f45353f5b2",
+  "accepted_capture_report_sha256": "070843ea83f801a9106ae5e828fc0ea8099ad2732c37686b03a866c27c6f64d0",
+  "accepted_capture_sha256": "0b8759a4e1abf33e7f44c456835e66e6ea72393257018c871a8014264df64995",
+  "accepted_frames": 580,
+  "accepted_dimensions": [
+    888,
+    542
+  ],
+  "accepted_max_sample_lag_seconds": 0.125,
+  "blank_frames": 0,
+  "grab_retries": 0,
+  "unchanged_max_lag_gate_seconds": 0.35,
+  "backend": "DPI-aware dedicated HWND PrintWindow, preallocated spool, restore before capture",
+  "source_sha256": {
+    "live_generic_rc12.py": "f72b10feb9cc1b20caa1a0c1f3b9a0eedea3926e87c426f578cef59d1ed4852c",
+    "capture_gdi_rc13.py": "ef47527d8341bf2e68b807bd3321152f94e54f1904a7a1f76546290c764b6671",
+    "select_topics_rc12.py": "ecb1b38f22df8a7c4479d49fb8341084ecdb3d667c91a0913bdf936dd7796d52",
+    "window_bitmap_rc13.py": "b131cef87e94d0b15f58a366bbd140163c8015b7c036ad6866e467073132f801"
+  },
+  "release_authorized": false
+}

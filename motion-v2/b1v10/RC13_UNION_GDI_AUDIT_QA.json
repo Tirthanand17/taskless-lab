@@ -1,0 +1,31 @@
+{
+  "version": "1.0.0-rc13-phase3",
+  "day": "2026-12-01",
+  "topic": "union_duplicates",
+  "selection_sha256": "86b99ea60f8be470f6420da950ba8d707c5e80fd78a536d10cb12c1cecc5e152",
+  "extension_sha256": "9a8b866a219a0597fbaf998836f875b76acecdf5387f3d507313946883227653",
+  "render_report_sha256": "a0918844503c2fd10b28a76ffb7a04e17fbb09092b0c99235a09061e9362c95a",
+  "audit_source_sha256": "061b413118ecbf7e7b3958c9d8b43dfe519a2c7c6ccb48244927e7df0d231ee7",
+  "video_sha256": "b785cc5b06b2abef1bebbf95aa8b5f6756167014e2bebcb3c61e4e965dd91e67",
+  "capture_report_sha256": "070843ea83f801a9106ae5e828fc0ea8099ad2732c37686b03a866c27c6f64d0",
+  "capture_backend": "Win32 PrintWindow dedicated HWND; reusable bitmap; raw spool then encode",
+  "capture_frames": 580,
+  "max_sample_lag_seconds": 0.125,
+  "duration_seconds": 96.56666666666666,
+  "frames": 2897,
+  "caption_font_px": 56,
+  "display_rect": [
+    124,
+    350,
+    944,
+    420
+  ],
+  "motion_checks": 6,
+  "prior_review_files_unchanged": true,
+  "fresh_narration_and_capture": true,
+  "live_inventory_complete": false,
+  "human_playback_approved": false,
+  "release_authorized": false,
+  "youtube_uploads": 0,
+  "youtube_schedules": 0
+}

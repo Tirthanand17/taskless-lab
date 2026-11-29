@@ -132,3 +132,7 @@ Animated results on all three November 30 review exports; exact audio retained, 
 ## RC13 phase 2
 
 Direct animated renderer supports six topic layouts and correct overlay metadata; portrait export passed. New 96.57s UNION narration passed, but two Windows capture attempts failed; landscape output and unattended production remain held. No release.
+
+## RC13 phase 3
+
+Recovered long-duration Windows recording using DPI-aware dedicated bitmap and delayed compression; fresh 96.57s UNION landscape export and audit passed. RC13_UNION_GDI_AUDIT_QA.json. Daily integration, December 1 Shorts, live inventory, unattended scheduling and approval remain open.

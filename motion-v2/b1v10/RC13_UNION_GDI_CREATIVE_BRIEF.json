@@ -1,0 +1,75 @@
+{
+  "schema": "FLOWMINUTE_B1_RETENTION_FIRST_V1",
+  "episode_id": "fm_20261201_union_duplicates_long",
+  "format": "long",
+  "series": "python_automation",
+  "duration_seconds": 96.56666666666666,
+  "title": "SQL UNION Can Remove Real Transactions",
+  "viewer_problem": "Unexpected result from a real software operation",
+  "viewer_promise": "See the actual operation and verify its effect",
+  "source_url": "https://www.sqlite.org/lang_select.html",
+  "demo": {
+    "mode": "real_software_capture",
+    "application": "Python terminal",
+    "fixture_only": true,
+    "recording_provenance": "first_party_executed_software",
+    "local_only": true
+  },
+  "approval": {
+    "owner_watched_exact_video": false,
+    "rights_reviewed": false,
+    "facts_reviewed": false,
+    "release_signed": false,
+    "youtube_scheduled": false
+  },
+  "beats": [
+    {
+      "role": "hook",
+      "start_seconds": 0.0,
+      "end_seconds": 1.8333333333333333,
+      "visual_evidence": "actual_executed_software_frame",
+      "spoken_purpose": "One duplicate value is removed.",
+      "action_or_result": "Inspect hook result."
+    },
+    {
+      "role": "demonstration",
+      "start_seconds": 1.8333333333333333,
+      "end_seconds": 20.633333333333333,
+      "visual_evidence": "actual_executed_software_frame",
+      "spoken_purpose": "Two lists of two values.",
+      "action_or_result": "Inspect demonstration result."
+    },
+    {
+      "role": "cause",
+      "start_seconds": 20.633333333333333,
+      "end_seconds": 40.733333333333334,
+      "visual_evidence": "actual_executed_software_frame",
+      "spoken_purpose": "UNION removes duplicate result rows.",
+      "action_or_result": "Inspect cause result."
+    },
+    {
+      "role": "fix",
+      "start_seconds": 40.733333333333334,
+      "end_seconds": 59.266666666666666,
+      "visual_evidence": "actual_executed_software_frame",
+      "spoken_purpose": "UNION ALL retains every row.",
+      "action_or_result": "Inspect fix result."
+    },
+    {
+      "role": "payoff",
+      "start_seconds": 59.266666666666666,
+      "end_seconds": 74.76666666666667,
+      "visual_evidence": "actual_executed_software_frame",
+      "spoken_purpose": "Three unique rows; four total rows.",
+      "action_or_result": "Inspect payoff result."
+    },
+    {
+      "role": "takeaway",
+      "start_seconds": 74.76666666666667,
+      "end_seconds": 96.56666666666666,
+      "visual_evidence": "actual_executed_software_frame",
+      "spoken_purpose": "Different queries serve different goals.",
+      "action_or_result": "Inspect takeaway result."
+    }
+  ]
+}

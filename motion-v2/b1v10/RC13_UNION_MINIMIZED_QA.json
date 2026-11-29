@@ -1,0 +1,28 @@
+{
+  "error": "window grab repeatedly failed",
+  "times": [],
+  "blank": [],
+  "retries": [
+    {
+      "frame": 0,
+      "attempt": 1,
+      "error": "window size changed from (888, 542) to (199, 34)"
+    },
+    {
+      "frame": 0,
+      "attempt": 2,
+      "error": "window size changed from (888, 542) to (199, 34)"
+    },
+    {
+      "frame": 0,
+      "attempt": 3,
+      "error": "window size changed from (888, 542) to (199, 34)"
+    },
+    {
+      "frame": 0,
+      "attempt": 4,
+      "error": "window size changed from (888, 542) to (199, 34)"
+    }
+  ],
+  "release_authorized": false
+}
