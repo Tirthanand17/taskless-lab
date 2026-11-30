@@ -1,0 +1,152 @@
+{
+  "version": "1.0.0-rc27",
+  "day": "2026-12-07",
+  "history_rows": 206,
+  "historical_duplicates": 0,
+  "source_sha256": "de9b73f34037c096138002167beb49e110d5bc3802777e3399ed6067d4014b16",
+  "bank_sha256": "af6ed97a034c451968624fca6600e51a787722b4b414c2d443ca4cbcdb340693",
+  "selected": [
+    {
+      "topic": "sort_returns_none",
+      "title": "Python list.sort changes the list but returns None",
+      "format": "short",
+      "slot": "short_am",
+      "source_url": "https://docs.python.org/3.11/howto/sorting.html",
+      "topic_sha256": "958a7989f63d29dfa5424c024755deb1eab7bc40ecb6ed15ae63dbfd94fd8cef",
+      "spec_sha256": "0602376d8dd7c16c5745c113ac126941c2eb87da727babb900c7ad1da16a3eb9",
+      "experiment_sha256": "2e2f882626de37c9bebc0101dbd039f96311c8507af4d69575c9fc3b072311fe",
+      "experiment": [
+        {
+          "command": "y.sort()",
+          "result": null
+        },
+        {
+          "command": "x",
+          "result": [
+            3,
+            1,
+            2
+          ]
+        },
+        {
+          "command": "y after sort",
+          "result": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "command": "sorted(x)",
+          "result": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "command": "return values",
+          "result": [
+            null,
+            [
+              1,
+              2,
+              3
+            ]
+          ]
+        },
+        {
+          "command": "original x",
+          "result": [
+            3,
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "sqlite_int_division",
+      "title": "SQLite integer division can truncate a calculated ratio",
+      "format": "long",
+      "slot": "long",
+      "source_url": "https://www.sqlite.org/lang_expr.html",
+      "topic_sha256": "55600fef910ebea0ea3ccb016d895050664935d218b02576e7188e3f01706b87",
+      "spec_sha256": "c0f35c4ffe48bf5f458905d6d8ec4b749b67227956cf5b4bd3eb0911682e0262",
+      "experiment_sha256": "dead3f4e18d5a53c335e5dc6f9f06b84bcfbc9e2da737aa2865532fecc39f646",
+      "experiment": [
+        {
+          "command": "SELECT 3/2",
+          "result": 1
+        },
+        {
+          "command": "SELECT 3, 2",
+          "result": [
+            3,
+            2
+          ]
+        },
+        {
+          "command": "SELECT typeof(3/2)",
+          "result": "integer"
+        },
+        {
+          "command": "SELECT CAST(3 AS REAL)/2",
+          "result": 1.5
+        },
+        {
+          "command": "integer / real",
+          "result": [
+            1,
+            1.5
+          ]
+        },
+        {
+          "command": "SELECT typeof(CAST(3 AS REAL)/2)",
+          "result": "real"
+        }
+      ]
+    },
+    {
+      "topic": "text_false_truth",
+      "title": "Python bool treats the text False as true",
+      "format": "short",
+      "slot": "short_pm",
+      "source_url": "https://docs.python.org/3.11/library/stdtypes.html#truth-value-testing",
+      "topic_sha256": "20dd2c2c579fe29a60a2e01b0096cc7bc78ee8ea491fc484ee822649c24e4f9d",
+      "spec_sha256": "9c3d0100cea5e69698ac847d334210bdb97d25ea0008aeddd8ec0330780a1740",
+      "experiment_sha256": "5f415f8ab010b30cdf4880cfce73106d25332bb3299abd4a0c470241de70e69f",
+      "experiment": [
+        {
+          "command": "bool(x)",
+          "result": true
+        },
+        {
+          "command": "repr(x)",
+          "result": "'False'"
+        },
+        {
+          "command": "len(x)",
+          "result": 5
+        },
+        {
+          "command": "x.lower() == 'true'",
+          "result": false
+        },
+        {
+          "command": "bool / comparison",
+          "result": [
+            true,
+            false
+          ]
+        },
+        {
+          "command": "x.lower() in ('true','false')",
+          "result": true
+        }
+      ]
+    }
+  ],
+  "live_inventory_complete": false,
+  "release_authorized": false
+}

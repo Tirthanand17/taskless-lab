@@ -1,0 +1,162 @@
+[
+  {
+    "id": "sort_returns_none",
+    "day": "2026-12-07",
+    "format": "short",
+    "title": "Python list.sort changes the list but returns None",
+    "aliases": [
+      "in place sort return",
+      "list sort none",
+      "sort assignment bug"
+    ],
+    "source_url": "https://docs.python.org/3.11/howto/sorting.html",
+    "score": [
+      5,
+      5,
+      5
+    ],
+    "input": [
+      3,
+      1,
+      2
+    ],
+    "op": "sort_returns_none",
+    "head": [
+      "Where did the list go?",
+      "Original list",
+      "Changed in place",
+      "Make a new list",
+      "Compare both outputs",
+      "Choose the right method"
+    ],
+    "spoken": [
+      "The result is not a list.",
+      "Start with these three numbers.",
+      "Sorting changes the original list.",
+      "Use a function that returns a list.",
+      "Both results are shown here.",
+      "Keep the original when needed."
+    ],
+    "notes": [
+      "The method returns None.",
+      "Three values in unsorted order.",
+      "The source list is now sorted.",
+      "The sorted function returns a new list.",
+      "Compare the method and function.",
+      "Choose mutation or a new result."
+    ],
+    "alternatives": [
+      "Watch the missing result.",
+      "Here are the original numbers.",
+      "The method changes the list itself.",
+      "Get a new sorted list instead.",
+      "Compare the two return values.",
+      "Choose the method that fits."
+    ]
+  },
+  {
+    "id": "sqlite_int_division",
+    "day": "2026-12-07",
+    "format": "long",
+    "title": "SQLite integer division can truncate a calculated ratio",
+    "aliases": [
+      "sqlite integer division",
+      "sql ratio truncation",
+      "sqlite cast real division"
+    ],
+    "source_url": "https://www.sqlite.org/lang_expr.html",
+    "score": [
+      5,
+      5,
+      5
+    ],
+    "input": [
+      3,
+      2
+    ],
+    "op": "sqlite_int_division",
+    "head": [
+      "Missing decimal",
+      "Two integers",
+      "Integer result",
+      "Convert one operand",
+      "Compare ratios",
+      "Check result type"
+    ],
+    "spoken": [
+      "The decimal part disappears.",
+      "Imagine a report that divides three completed units by two batches. We expect a ratio with a fractional part. Let us run the expression in a local database and inspect what it returns.",
+      "Both operands are integers. In this database, dividing integers produces an integer result. The fractional part is dropped toward zero. This can silently distort a calculated ratio.",
+      "Convert one operand to a real number before dividing. Now the expression uses real arithmetic and preserves the fractional part. The underlying numbers are still exactly the same.",
+      "The first expression returns one. The second returns one point five. We can inspect both results side by side. Notice that the conversion happens before division, not after the fractional part has disappeared.",
+      "Always check the numeric types in your ratio. Convert an operand before division when you need a fractional result. Be aware that other database systems may follow different rules."
+    ],
+    "notes": [
+      "Integer division truncates the fraction.",
+      "The operands are three and two.",
+      "The result is an integer.",
+      "Cast before dividing, not afterward.",
+      "The real result keeps the fraction.",
+      "This demonstration is specific to SQLite."
+    ],
+    "alternatives": [
+      "Watch the missing fraction.",
+      "Take three units and two batches. Run the calculation in a local database and examine its numeric result.",
+      "Two integer values produce integer division here. The fractional portion is removed toward zero.",
+      "Convert one value to a real number before the operation. The fractional portion can now survive.",
+      "Compare the integer result with the real result. The same inputs produce different numeric types.",
+      "Check the operand types before calculating a ratio. Convert before division when a fraction matters."
+    ]
+  },
+  {
+    "id": "text_false_truth",
+    "day": "2026-12-07",
+    "format": "short",
+    "title": "Python bool treats the text False as true",
+    "aliases": [
+      "bool false string",
+      "nonempty string truth",
+      "parse boolean text"
+    ],
+    "source_url": "https://docs.python.org/3.11/library/stdtypes.html#truth-value-testing",
+    "score": [
+      5,
+      5,
+      5
+    ],
+    "input": "False",
+    "op": "text_false_truth",
+    "head": [
+      "True or false?",
+      "Text not Boolean",
+      "Nonempty text",
+      "Check the value",
+      "Compare results",
+      "Parse explicitly"
+    ],
+    "spoken": [
+      "This text is treated as true.",
+      "The input is a string.",
+      "Any nonempty string is truthy.",
+      "Compare the text with an expected value.",
+      "Now the result is false.",
+      "Parse text instead of guessing."
+    ],
+    "notes": [
+      "The word False is not a Boolean.",
+      "The input has five characters.",
+      "Nonempty strings test true.",
+      "This example accepts an exact true value.",
+      "The explicit comparison returns false.",
+      "Validate accepted input values."
+    ],
+    "alternatives": [
+      "The result may surprise you.",
+      "This value is stored as text.",
+      "A string with characters tests true.",
+      "Check for the expected word instead.",
+      "The comparison produces false.",
+      "Validate the text before using it."
+    ]
+  }
+]

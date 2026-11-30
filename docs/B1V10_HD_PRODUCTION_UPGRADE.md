@@ -194,3 +194,7 @@ Public repository confirmed; encrypted artifact bridge and owner-operated read-o
 ## RC26 audience feedback
 
 Private registry and timestamped age-matched intake implemented, 8 tests passed. Actual empty intake yields waiting status and no metrics; vidIQ zero credits. No audience gain claimed. Real Studio observations and operational release gates remain required.
+
+## RC27 acceptance checkpoint
+
+New Dec 7 fixture-backed selection and expanded queue/inventory guard tested, two future review batches registered and verified. Natural clock trigger, real RC27 render, live authorization, protected publishing and real audience data remain outstanding. 56 targeted tests passed. No release authorized.
