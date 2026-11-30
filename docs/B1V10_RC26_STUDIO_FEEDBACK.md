@@ -1,0 +1,16 @@
+# RC26 private Studio feedback intake
+
+Owner data only; never substitute public view counters, synthetic observations, scheduled timestamps, or zero for unavailable metrics. The connected vidIQ balance checked Nov 30 was zero, with renewal reported Dec 2. No paid call was made. The local folder scan found no matching Studio CSV in the checked locations. This does not prove no export exists elsewhere.
+
+## Local collection workflow
+
+1. Open the correct FlowMinute Lab YouTube Studio channel. In a private local folder outside Git, use video_registry.csv and studio_observations.csv created by python -m autopilot.branch1_feedback_rc26 templates --folder NEW_PRIVATE_FOLDER. The initial templates contain headers only.
+2. For every actually public video, record its confirmed video ID, actual public UTC time (not scheduled time), duration, format, series, and preassigned baseline or pilot cohort. Assign cohorts before inspecting performance; compare similar content/format/series. Do not change cohorts retrospectively. Do not enter review-only videos. No viewer-level or personal data.
+3. At ages 24h (+/-6h), 72h (+/-12h), 168h (+/-24h), record a cumulative since-publication Studio snapshot. Use whole-second UTC observation time and age in hours (up to five decimals). Preserve missing optional metrics as blank, never inferred zeros. If a window was missed and a genuine archived age-specific snapshot is unavailable, leave it missing. A modern lifetime export cannot reconstruct an earlier snapshot.
+4. Shorts: views, engaged views, shown in feed, stayed-to-watch percentage, average view duration seconds, 3-second retention when available and subscribers gained. Long: views, engaged views where genuinely available and compatible with the legacy schema, impressions, impressions CTR, average view duration, 30-second retention, subscribers gained. Do not substitute one metric for another. If mandatory data is unavailable, leave that row out until the schema is explicitly extended and validated.
+5. Run python -m autopilot.branch1_feedback_rc26 analyze --registry PATH --observations PATH --out NEW_PRIVATE_REPORT.json. Input and output must remain outside the repo. It validates actual age against the owner-supplied clock, fixed cohort and duration, one observation per age, numeric/format metrics, cumulative counters, and coverage. All observations are owner-curated, not independently authenticated by this tool. Reports contain aggregates, not video IDs.
+6. Interpret only sample-eligible comparisons within identical format and series. Two eligible ages with consistent direction produce a review hypothesis (test hook/first frame or first 30 seconds; retain and replicate if positive). These are repeated observations, not independent experiments or causal proof. No automatic title, thumbnail, cadence or publishing changes.
+
+Actual RC26 run with empty templates yielded WAITING_FOR_OWNER_STUDIO_OBSERVATIONS, zero input rows, null analytics, no recommendations. This is absence of data, not measured zero audience. The eight synthetic regression tests do not demonstrate channel growth.
+
+Remaining blocker: actual owner Studio exports or authorized analytics connection; natural scheduler trigger and protected release activation still outstanding.

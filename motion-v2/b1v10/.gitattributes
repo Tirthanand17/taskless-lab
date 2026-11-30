@@ -459,3 +459,4 @@ test_rc24_bundle.py -text
 RC24_DEC04_BUNDLE_QA.json -text
 RC24_DEC05_BUNDLE_QA.json -text
 RC25_LOCAL_TRANSPORT_QA.json -text
+RC26_FEEDBACK_STATUS_QA.json -text

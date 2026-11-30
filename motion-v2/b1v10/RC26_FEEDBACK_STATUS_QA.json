@@ -1,0 +1,20 @@
+{
+  "schema": "FLOWMINUTE_RC26_FEEDBACK_V1",
+  "as_of_utc": "2026-11-30T13:59:28Z",
+  "status": "WAITING_FOR_OWNER_STUDIO_OBSERVATIONS",
+  "registered_videos": 0,
+  "observations": 0,
+  "coverage": {
+    "captured": 0,
+    "due": 0,
+    "missed": 0,
+    "upcoming": 0
+  },
+  "source_authenticated_by_tool": false,
+  "analytics": null,
+  "recommendations": [],
+  "change_cadence": false,
+  "audience_recovery_proven": false,
+  "youtube_uploads": 0,
+  "youtube_schedules": 0
+}

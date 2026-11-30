@@ -190,3 +190,7 @@ Actual fresh Dec 5 scheduler demand run and independent media audit passed, thre
 ## RC25 protected transport and read-only OAuth renewal
 
 Public repository confirmed; encrypted artifact bridge and owner-operated read-only credential renewal implemented. Six real videos roundtrip verified locally, 20 focused tests passed. Protected main activation, owner consent, natural schedule, further topic replenishment and real Studio observations remain open. No publication or spending.
+
+## RC26 audience feedback
+
+Private registry and timestamped age-matched intake implemented, 8 tests passed. Actual empty intake yields waiting status and no metrics; vidIQ zero credits. No audience gain claimed. Real Studio observations and operational release gates remain required.
