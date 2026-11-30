@@ -178,3 +178,7 @@ Recovered Dec 4 queue reconciled with exact media hashes and original failure ev
 ## RC22 replenishment and credential recovery path
 
 Three new source-backed December 6 topics registered, 203 historical/reserved records screened, actual first Short recovered from ASR rejection and technically verified. Two fresh queue batches, six topics. 31 targeted and inventory tests passed. Protected read-only RC22 OAuth diagnostic workflow and owner runbook added; actual reauthorization, main integration and full unattended production remain open. No publishing.
+
+## RC23 scheduler recovery checkpoint
+
+Actual Windows task failed before pipeline entry; original task backed up, missed-run recovery enabled and console-free logged launcher installed. Demand-start entered fresh Dec 5 production; first audio accepted six exact scenes. New audit and 23 targeted tests passed; no full batch or automatic clock-trigger completion claimed. Remaining owner OAuth, protected release and real analytics held.

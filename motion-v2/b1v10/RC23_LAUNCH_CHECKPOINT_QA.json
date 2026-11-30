@@ -1,0 +1,23 @@
+{
+  "schema": "FLOWMINUTE_RC23_LAUNCH_CHECKPOINT_V1",
+  "original_scheduled_result": 2147946720,
+  "original_result_hex": "0x800710E0",
+  "task_event_log_enabled_at_diagnosis": false,
+  "start_when_available_enabled": true,
+  "original_task_config_preserved_locally": true,
+  "trigger_type": "manual Task Scheduler demand start",
+  "task_automatic_trigger_verified": false,
+  "launch_status": "RUNNING",
+  "queue_status": "RUNNING",
+  "started_at_utc": "2026-11-30T09:09:50.580757+00:00",
+  "day": "2026-12-05",
+  "queue_policy_sha256": "8eb118053ce8f09f096ecfae3d49ecc1776b275bfa0e78a787cb50d74a952bd6",
+  "launcher_sha256": "dbdc4e59d5c37a45b2b3dfa8efae1b5340247e93735e16a0192e01ec75aaae3b",
+  "first_audio_sha256": "4cfcad77466afba756b8cb0160122bab5a426fda9458cc80d3092d5709eb738d",
+  "first_audio_exact_scenes": 6,
+  "first_audio_frames": 307,
+  "review_only": true,
+  "release_authorized": false,
+  "youtube_uploads": 0,
+  "youtube_schedules": 0
+}

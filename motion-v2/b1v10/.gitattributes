@@ -446,3 +446,7 @@ scheduled_queue_rc22.py -text
 RC22_SHORT_SMOKE_QA.json -text
 RC22_SHORT_REPAIR_QA.json -text
 RC22_SHORT_RENDER_QA.json -text
+audit_scheduled_rc23.py -text
+test_rc23_scheduled.py -text
+launch_review_rc23.py -text
+RC23_LAUNCH_CHECKPOINT_QA.json -text
