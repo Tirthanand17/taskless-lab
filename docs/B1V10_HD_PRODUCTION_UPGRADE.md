@@ -186,3 +186,7 @@ Actual Windows task failed before pipeline entry; original task backed up, misse
 ## RC23 acceptance and RC24 transport preparation
 
 Actual fresh Dec 5 scheduler demand run and independent media audit passed, three unsigned handoffs and two verified local portable review archives created. 25 targeted regression tests passed. Natural daily trigger, research replenishment, live OAuth authorization, protected artifact transport and audience feedback remain open. No YouTube changes.
+
+## RC25 protected transport and read-only OAuth renewal
+
+Public repository confirmed; encrypted artifact bridge and owner-operated read-only credential renewal implemented. Six real videos roundtrip verified locally, 20 focused tests passed. Protected main activation, owner consent, natural schedule, further topic replenishment and real Studio observations remain open. No publication or spending.

@@ -1,0 +1,66 @@
+name: FlowMinute RC25 Import Sealed Review (NO YOUTUBE)
+on:
+  workflow_dispatch:
+    inputs:
+      day:
+        description: Registered review date
+        type: choice
+        required: true
+        options:
+          - "2026-12-04"
+          - "2026-12-05"
+      private_repository:
+        description: Owner-controlled private staging repository (owner/name)
+        type: string
+        required: true
+      asset_id:
+        description: Numeric ID of sealed release asset
+        type: string
+        required: true
+permissions:
+  contents: read
+concurrency:
+  group: flowminute-rc25-import
+  cancel-in-progress: false
+jobs:
+  import:
+    if: github.repository == 'Tirthanand17/taskless-lab' && github.ref == 'refs/heads/main' && vars.FLOWMINUTE_REVIEW_TRANSPORT_ENABLED == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    environment: youtube-production
+    env:
+      PUBLISH_ENABLED: "false"
+      REVIEW_DAY: ${{ inputs.day }}
+      STAGE_REPO: ${{ inputs.private_repository }}
+      ASSET_ID: ${{ inputs.asset_id }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install cryptography==50.0.2
+      - name: Fetch ciphertext only from verified private staging repository
+        env:
+          GH_TOKEN: ${{ secrets.FLOWMINUTE_REVIEW_STAGING_READ_TOKEN }}
+        run: |
+          set -euo pipefail
+          [[ "$STAGE_REPO" =~ ^Tirthanand17/[A-Za-z0-9_.-]{1,100}$ ]]
+          [[ "$ASSET_ID" =~ ^[1-9][0-9]{0,19}$ ]]
+          [[ "$(gh repo view "$STAGE_REPO" --json isPrivate --jq .isPrivate)" == true ]]
+          mkdir sealed
+          gh api "repos/$STAGE_REPO/releases/assets/$ASSET_ID" --jq '.size' | python -c 'import sys; n=int(sys.stdin.read()); assert 0<n<=200000064'
+          gh api "repos/$STAGE_REPO/releases/assets/$ASSET_ID" -H "Accept: application/octet-stream" > sealed/review.sealed
+      - name: Authenticate ciphertext and verify all exact review hashes
+        env:
+          FLOWMINUTE_REVIEW_TRANSPORT_KEY_HEX: ${{ secrets.FLOWMINUTE_REVIEW_TRANSPORT_KEY_HEX }}
+        run: python -m scripts.rc25_sealed_review verify --day "$REVIEW_DAY" --sealed sealed/review.sealed
+      - uses: actions/upload-artifact@v4
+        with:
+          name: flowminute-rc25-sealed-${{ inputs.day }}
+          path: sealed/review.sealed
+          retention-days: 7
+          if-no-files-found: error
+      - if: always()
+        run: rm -rf sealed

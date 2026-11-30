@@ -111,6 +111,20 @@ jobs:
             --repo "$GITHUB_REPOSITORY" \
             --name "$FM_ARTIFACT_NAME" \
             --dir incoming
+          if [[ "$FM_ARTIFACT_NAME" != flowminute-rc25-sealed-* ]]; then
+            python -m scripts.validate_publish_dispatch_b4f0 files
+          fi
+
+      - name: Verify sealed artifact source workflow and decrypt exact media
+        if: startsWith(inputs.artifact_name, 'flowminute-rc25-sealed-')
+        env:
+          GH_TOKEN: ${{ github.token }}
+          FLOWMINUTE_REVIEW_TRANSPORT_KEY_HEX: ${{ secrets.FLOWMINUTE_REVIEW_TRANSPORT_KEY_HEX }}
+        run: |
+          set -euo pipefail
+          [[ "$(gh run view "$FM_SOURCE_RUN_ID" --repo "$GITHUB_REPOSITORY" --json workflowName --jq .workflowName)" == 'FlowMinute RC25 Import Sealed Review (NO YOUTUBE)' ]]
+          python -m pip install cryptography==50.0.2
+          python -m scripts.rc25_sealed_review dispatch-extract
           python -m scripts.validate_publish_dispatch_b4f0 files
 
       - name: Validate release metadata

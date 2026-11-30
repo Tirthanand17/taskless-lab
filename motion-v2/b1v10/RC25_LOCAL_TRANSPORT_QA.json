@@ -1,0 +1,31 @@
+{
+  "schema": "FLOWMINUTE_RC25_ACTUAL_TRANSPORT_QA_V1",
+  "batches": [
+    {
+      "day": "2026-12-04",
+      "bundle_sha256": "f47bfff4242d70e87406454f527fe31c1dd588ea169289e57355e7ae8c2608e8",
+      "files_verified": 16,
+      "episode_media_files_verified": 9,
+      "episodes": 3,
+      "ephemeral_key_roundtrip": true,
+      "review_only": true,
+      "release_authorized": false
+    },
+    {
+      "day": "2026-12-05",
+      "bundle_sha256": "e2244258a174403e0cafea357d859a376506a60e52fbe2733d733f9f1c0967b1",
+      "files_verified": 16,
+      "episode_media_files_verified": 9,
+      "episodes": 3,
+      "ephemeral_key_roundtrip": true,
+      "review_only": true,
+      "release_authorized": false
+    }
+  ],
+  "actual_video_count": 6,
+  "private_staging_configured": false,
+  "main_workflow_run": false,
+  "live_key_enrolled": false,
+  "youtube_uploads": 0,
+  "youtube_schedules": 0
+}

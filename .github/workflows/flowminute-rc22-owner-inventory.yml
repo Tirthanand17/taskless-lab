@@ -31,7 +31,7 @@ jobs:
       - name: Read owner inventory without mutations
         env:
           REVIEW_DAY: ${{ inputs.review_day }}
-          YOUTUBE_TOKEN_JSON: ${{ secrets.YOUTUBE_TOKEN_JSON }}
+          YOUTUBE_TOKEN_JSON: ${{ secrets.FLOWMINUTE_READONLY_TOKEN_JSON }}
         run: python -m scripts.branch1_ops_inventory_rc22 --day "$REVIEW_DAY"
       - uses: actions/upload-artifact@v4
         with:
