@@ -1,0 +1,11 @@
+{
+  "schema": "FLOWMINUTE_RC24_REVIEW_BUNDLE_V1",
+  "day": "2026-12-05",
+  "files_verified": 16,
+  "bundle_sha256": "e2244258a174403e0cafea357d859a376506a60e52fbe2733d733f9f1c0967b1",
+  "bundle_bytes": 8398590,
+  "handoff_sha256": "09787ac65b1f498af164d4c0ad632419238b6a5f282e26b863d7a3e0f4eb6dc6",
+  "review_only": true,
+  "protected_main_artifact_available": false,
+  "release_authorized": false
+}

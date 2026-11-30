@@ -1,0 +1,20 @@
+{
+  "schema": "FLOWMINUTE_RC23_FRESH_TASK_AUDIT_V1",
+  "day": "2026-12-05",
+  "checked_at_utc": "2026-11-30T13:36:02.647365+00:00",
+  "scheduler_result_supplied": 0,
+  "launcher_trace_sha256": "8b27e1e24f90269bce5357c338bda37f7607e21dc4e8fa061bcf840f87b6b251",
+  "launcher_log_sha256": "cdb850adce40f3515441ae81b49aacabde329e64835813d2b8b467effb37cb83",
+  "started_at_utc": "2026-11-30T09:09:50.580757+00:00",
+  "finished_at_utc": "2026-11-30T09:23:55.319800+00:00",
+  "selection_sha256": "ffbdef28c6487a58ca9ee7da2fc4242b5768a0f59278b449db339f5faefbb2cd",
+  "batch_sha256": "baba8572e66473b9ed6397d79d3c80d13842a2d827897a9e8a641aab87102f8e",
+  "verified_frames": 2766,
+  "capture_frames": 554,
+  "verified_videos": 3,
+  "fresh_production": true,
+  "review_only": true,
+  "release_authorized": false,
+  "youtube_uploads": 0,
+  "youtube_schedules": 0
+}

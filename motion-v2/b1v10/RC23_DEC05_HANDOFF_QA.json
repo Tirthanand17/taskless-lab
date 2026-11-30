@@ -1,0 +1,89 @@
+{
+  "schema": "FLOWMINUTE_RC23_REVIEW_HANDOFF_V1",
+  "day": "2026-12-05",
+  "channel_id": "UCCcL9Q_jqVq6LJmnYUSAFZA",
+  "source_batch_sha256": "baba8572e66473b9ed6397d79d3c80d13842a2d827897a9e8a641aab87102f8e",
+  "source_sha256": "c04fc98815ce562cef9819c8da952078bc0bdd9ad8d5a4a51a81043856ea67d5",
+  "items": [
+    {
+      "episode_id": "fm_20261205_eager_default_short",
+      "topic": "eager_default",
+      "title": "Python setdefault: Why Did This Function Run? #Shorts",
+      "format": "short",
+      "proposed_publish_at_utc": "2026-12-05T05:30:00Z",
+      "files": {
+        "video.mp4": "e9f8170a17c5e0789bcaac23a09fa660494ecaee8172b38df624e41715bfb5fc",
+        "captions.srt": "81ffbe9f0c5aab1e14d212554ade070d08d9b60c781a198855b03eaebeedae21",
+        "thumbnail.jpg": "80ddef6b760c0600ac15fbb6fbe0968b379cc760f4522bb898e83b14ef8dd41f",
+        "episode.json": "597fc222e414a1f00de9e08827810489c4bcf6751667a14198086a53a8706e4f"
+      },
+      "caption_cues": 7,
+      "audio": {
+        "decoded_samples": 491200,
+        "clipped_samples": 0,
+        "loudness": {
+          "input_i": -19.53,
+          "input_tp": -1.96,
+          "input_lra": 3.2
+        }
+      },
+      "approval_template_sha256": "cf1ab51d9215f07ba9061e624adb14908044fc9407400b4f36ca10d87427cbe3",
+      "release_authorized": false
+    },
+    {
+      "episode_id": "fm_20261205_having_groups_long",
+      "topic": "having_groups",
+      "title": "SQL HAVING: Filter the Group, Not the Row",
+      "format": "long",
+      "proposed_publish_at_utc": "2026-12-05T10:30:00Z",
+      "files": {
+        "video.mp4": "a5eec1b11aa343f79a807f89f18fd79ad2c8e5e54ca31cc7c7bb7d8b3e54230e",
+        "captions.srt": "7b5eedfd576d6aa258e0564728003ac7a0214153204fdd0a0fe67d51ce7a771a",
+        "thumbnail.jpg": "bc3a6fbef1ba4424d7fd81c8ef9c60167ed001040741c626d5320593f32f46c7",
+        "episode.json": "f25fa026f3bd6a8b02e464058e6f3fb4119cfae1b9f9ea295ff88641f2e2655e"
+      },
+      "caption_cues": 42,
+      "audio": {
+        "decoded_samples": 3406400,
+        "clipped_samples": 0,
+        "loudness": {
+          "input_i": -16.44,
+          "input_tp": -1.92,
+          "input_lra": 2.2
+        }
+      },
+      "approval_template_sha256": "265a1d0189881fcb84111cc9f0f7d615808040e4177dfec7413801b9dbb1ae30",
+      "release_authorized": false
+    },
+    {
+      "episode_id": "fm_20261205_chain_compare_short",
+      "topic": "chain_compare",
+      "title": "Python Comparisons: Why Parentheses Change Results #Shorts",
+      "format": "short",
+      "proposed_publish_at_utc": "2026-12-05T15:00:00Z",
+      "files": {
+        "video.mp4": "b8dc008f8eb6f565b3ed9acac56402d11e0878e08486c5fd535079feaf64b92a",
+        "captions.srt": "33d5a56c3ee1b7b9e300bb7b8a29634ee70e8c1cda95b65e4e1ebc9823b6f74d",
+        "thumbnail.jpg": "1a1c7b998bd8b540c6622857e7fe2c55e856f36fdd024ca547ea39753a5f48eb",
+        "episode.json": "4bdfcf7fc48250c84b83fc56b3fd3cbd108f232dec7c99b0185e1371a5f775f8"
+      },
+      "caption_cues": 6,
+      "audio": {
+        "decoded_samples": 528000,
+        "clipped_samples": 0,
+        "loudness": {
+          "input_i": -18.35,
+          "input_tp": -1.97,
+          "input_lra": 1.8
+        }
+      },
+      "approval_template_sha256": "4d7bcc3329f5a99aee1934b7d501a72b34b91e2b58e3e3f71c5d9de18ecc207b",
+      "release_authorized": false
+    }
+  ],
+  "release_ready_count": 0,
+  "owner_inventory_complete": false,
+  "protected_main_artifact_available": false,
+  "youtube_uploads": 0,
+  "youtube_schedules": 0
+}
